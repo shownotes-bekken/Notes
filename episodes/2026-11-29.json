@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-29",
+  "title": "Bekken – søndag 29. november 2026",
+  "description": "Fremskrittspartiet la fredag fram et alternativt statsbudsjett med kutt i skatter og avgifter på 54 milliarder kroner, som partiet sier dekkes av kutt på 63 milliarder. Oljefondet vil stemme mot lederlønningene i Tesla, inkludert Elon Musks lønnspakke, på generalforsamlingen 3. desember. Trump-administrasjonen har lagt ut «USAID-filene», rundt 250 interne dokumenter, i hovedsak om byråets arbeid mot desinformasjon. Kontoen leahfiles har sammenlignet utgiftene under Biden og Trumps første periode; tallene stemmer mot den amerikanske databasen USAspending, og mer enn halvparten av økningen gikk til Ukraina. I Indiana er United Fidelity Bank stengt, den største bankkollapsen i USA siden 2024, ifølge NPR. Sveriges EU-avgift kan øke med 57 prosent etter kompromissforslaget om unionens langtidsbudsjett, ifølge den svenske regjeringens beregninger. I Storbritannia flyttet flere britiske statsborgere ut enn inn i året fram til juni, viser foreløpige tall fra ONS. Rosatom sier at det som det første i verden har lukket brenselssyklusen i en kommersiell hurtigreaktor. På Stortinget: det var ikke møte lørdag, og det ble heller ikke sendt ut svar på skriftlige spørsmål.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Frp legger fram alternativt statsbudsjett",
+      "start": 4.37,
+      "sources": [
+        {
+          "name": "X: @DocumentNo",
+          "url": "https://x.com/DocumentNo/status/2126736265404191011"
+        },
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/her-er-frp-kuttene-vraker-stoltenbergs-skattelotteri-1534195"
+        },
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/frp-vil-kutte-63-milliarder-_-lover-billigere-mat_-strom-og-drivstoff-1.18088139"
+        },
+        {
+          "name": "Fremskrittspartiet",
+          "url": "https://www.frp.no/files/Statsbudsjett/alternativt-statsbudsjett-2027-web.pdf"
+        },
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/politikk/2026/11/24/8398201/listhaug-slakter-skatteforlik-med-sv-og-rodt-som-a-tro-pa-julenissen"
+        }
+      ]
+    },
+    {
+      "title": "Oljefondet stemmer mot Teslas lederlønn",
+      "start": 67.03,
+      "sources": [
+        {
+          "name": "X: @EricLDaugh",
+          "url": "https://x.com/EricLDaugh/status/2126677664131924001"
+        },
+        {
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/okonomi/oljefondet-sier-igjen-nei-til-forslag-om-elon-musks-lonn/s/80-95-289217"
+        },
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/oljefondet-1.11083934"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280"
+        },
+        {
+          "name": "Teslanorth",
+          "url": "https://teslanorth.com/2026/11/28/norway-wealth-fund-tesla-executive-pay-vote-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 116.5,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-28_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-28_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-28_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-28_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-28_NO5.json"
+        }
+      ]
+    },
+    {
+      "title": "USAID-filene",
+      "start": 136.97,
+      "sources": [
+        {
+          "name": "X: @leahfiles",
+          "url": "https://x.com/leahfiles/status/2126515487144091840"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2126621539009175846"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2126501770126045516"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2126584449483870508"
+        },
+        {
+          "name": "USAspending",
+          "url": "https://api.usaspending.gov/api/v2/"
+        },
+        {
+          "name": "USAID Files",
+          "url": "https://usaid-files.vercel.app/files/"
+        },
+        {
+          "name": "Lacuna Project",
+          "url": "https://www.lacunaproject.org/information/the-usaid-files/"
+        },
+        {
+          "name": "USAs justisdepartement",
+          "url": "https://www.justice.gov/opa/pr/usaid-official-and-three-corporate-executives-plead-guilty-decade-long-bribery-scheme"
+        },
+        {
+          "name": "USAs justisdepartement",
+          "url": "https://www.justice.gov/criminal/media/1413961/dl?inline="
+        },
+        {
+          "name": "USAID OIG",
+          "url": "https://oig.usaid.gov/sites/default/files/2025-04/Final%20Audit%20Report%20-%20Ukraine%20Response__Action%20Needed%20to%20Enhance%20Oversight%20of%20Energy%20Procurements%20-%208-121-25-002-P.pdf"
+        },
+        {
+          "name": "GAO",
+          "url": "https://files.gao.gov/reports/GAO-25-107057/index.html"
+        },
+        {
+          "name": "Verdensbanken",
+          "url": "https://www.worldbank.org/en/news/factsheet/2025/09/25/the-peace-project-factsheet"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/top-moldovan-court-recognises-eu-referendum-results-2024-10-31/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-plans-550-million-aid-ukraine-moldova-energy-security-2023-02-24/"
+        },
+        {
+          "name": "ReliefWeb",
+          "url": "https://reliefweb.int/report/moldova/united-states-plans-provide-300-million-strengthen-moldovas-energy-security"
+        },
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/usaid-files-the-georgia-model-for-getting-accounts-taken-down"
+        },
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/usaid-files/injunction-and-content-moderation-talking-points-for-the-committee-folks-6210bbd4bce2"
+        },
+        {
+          "name": "The Media Now",
+          "url": "https://themedianow.net/feature-b-usaid-files-legal-limits/"
+        },
+        {
+          "name": "Reportere uten grenser",
+          "url": "https://rsf.org/en/usa-trump-s-foreign-aid-freeze-throws-journalism-around-world-chaos"
+        },
+        {
+          "name": "USAID Online",
+          "url": "https://www.usaid.online/funding.html"
+        },
+        {
+          "name": "View from the Gallery",
+          "url": "https://viewfromthegallery.com/breakdown/usaid-files-disinformation"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/11/27/trump-administration-reboots-usaid-website-with-unredacted-memos-emails/"
+        }
+      ]
+    },
+    {
+      "title": "United Fidelity Bank stengt i Indiana",
+      "start": 454.38,
+      "sources": [
+        {
+          "name": "X: @NicoCabrera92",
+          "url": "https://x.com/NicoCabrera92/status/2126610248987288051"
+        },
+        {
+          "name": "FDIC",
+          "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+        },
+        {
+          "name": "FDIC",
+          "url": "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+        },
+        {
+          "name": "OCC",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+        },
+        {
+          "name": "BankRegReports",
+          "url": "https://www.bankregreports.com/banks/united-fidelity-bank-fsb-391575/credit-quality/"
+        },
+        {
+          "name": "Heyday",
+          "url": "https://heyday.news/articles/united-fidelity-troubled-apartment-loans-increase-96ff9ca5"
+        }
+      ]
+    },
+    {
+      "title": "Sveriges EU-avgift kan øke",
+      "start": 496.79,
+      "sources": [
+        {
+          "name": "X: @HWLinvest",
+          "url": "https://x.com/HWLinvest/status/2126209510867894534"
+        },
+        {
+          "name": "SVT",
+          "url": "https://www.svt.se/nyheter/utrikes/fiasko-for-budgetmote-sverige-vagrade-vara-med"
+        }
+      ]
+    },
+    {
+      "title": "Flere briter flytter ut enn inn",
+      "start": 547.12,
+      "sources": [
+        {
+          "name": "X: @espenteigen",
+          "url": "https://x.com/espenteigen/status/2126224263648887101"
+        },
+        {
+          "name": "ONS",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026"
+        },
+        {
+          "name": "ONS",
+          "url": "https://blog.ons.gov.uk/2026/11/26/behind-the-numbers-what-is-driving-the-latest-fall-in-net-migration/"
+        }
+      ]
+    },
+    {
+      "title": "Rosatom sier de har lukket brenselssyklusen",
+      "start": 590.89,
+      "sources": [
+        {
+          "name": "X: @TomatkaP",
+          "url": "https://x.com/TomatkaP/status/2126452873366282729"
+        },
+        {
+          "name": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
+        },
+        {
+          "name": "Nuclear Engineering International",
+          "url": "https://www.neimagazine.com/news/beloyarsk-4-closes-fuel-cycle/"
+        },
+        {
+          "name": "RIA Novosti",
+          "url": "https://ria.ru/20261125/rosatom-2133867615.html"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 632.42,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/delegasjonreiser?fradato=2026-11-20&tildato=2026-12-05&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/horinger?sesjonid=2026-2027&format=json"
+        }
+      ]
+    }
+  ]
+}
