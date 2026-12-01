@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-01",
+  "title": "Bekken – tirsdag 1. desember 2026",
+  "description": "Kurser og Oljefondet klokken 06. En rapport fra NTAES viser at selskaper med koblinger til kriminelle nettverk har vunnet offentlige kontrakter og fått offentlig støtte. Høyeste strømpris mandag var 266,2 øre/kWh i Midt-Norge. I Sandefjord oppholder en far seg på Breidablikk ungdomsskole etter at sønnen skal ha blitt utsatt for vold. Iran sier tre oljetankskip gikk på miner i Hormuzstredet. Den mistenkte hjernen bak et planlagt angrep mot RAF Fairford forlot Storbritannia mens han var løslatt mot vilkår. Rosatom foreslår en lokal våpenhvile for å reparere en strømlinje til atomkraftverket i Zaporizjzja. En arbeidsgruppe i Representantenes hus har lagt fram en rapport om JFK-dokumentene. Melania Trump ber 22 demokratiske guvernører bli med i ordningen med sparekontoer for fosterbarn. På Stortinget: ingen møte mandag.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Kurser og Oljefondet",
+      "start": 4.08,
+      "sources": []
+    },
+    {
+      "title": "Kriminelle nettverk har fått offentlige midler",
+      "start": 26.0,
+      "sources": [
+        {
+          "name": "NTAES",
+          "url": "https://ntaes.no/ntaes-reports/NTAES-Utnyttelse-av-offentlige-ordninger.pdf"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/mMRv1O/rapport-kriminelle-nettverk-faar-milliarder-fra-det-offentlige"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/ez8AJ9/kriminelle-faar-offentlige-milliarder-viktig-aa-reagere-paa-roede-flagg"
+        },
+        {
+          "name": "Anskaffelser24",
+          "url": "https://anskaffelser24.no/2026/11/23/selskaper-med-kriminelle-koblinger-vant-60-offentlige-kontrakter/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 119.7,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-30_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-30_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-30_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-30_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/11-30_NO5.json"
+        }
+      ]
+    },
+    {
+      "title": "Far oppholder seg på skole i Sandefjord",
+      "start": 140.47,
+      "sources": [
+        {
+          "name": "Sandefjords Blad",
+          "url": "https://www.sb.no/frykter-for-sonnens-sikkerhet-jeg-kommer-nok-til-a-vare-pa-skolen-her-hver-dag/s/80-73-48972"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/historier/odelagt-i-klasserommet-sjokkmeldingene"
+        }
+      ]
+    },
+    {
+      "title": "Iran sier tankskip gikk på miner i Hormuzstredet",
+      "start": 172.2,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
+        }
+      ]
+    },
+    {
+      "title": "Mistenkt hjerne bak angrep mot RAF Fairford forlot Storbritannia",
+      "start": 237.56,
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "url": "https://www.dailymail.com/news/article-16331683/RAF-Fairford-mastermind-fled-Iran.html"
+        },
+        {
+          "name": "USAs justisdepartement",
+          "url": "https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and"
+        }
+      ]
+    },
+    {
+      "title": "Rosatom foreslår våpenhvile ved Zaporizjzja",
+      "start": 326.11,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057"
+        }
+      ]
+    },
+    {
+      "title": "Rapport om JFK-dokumentene",
+      "start": 378.45,
+      "sources": [
+        {
+          "name": "Representantenes hus",
+          "url": "https://oversight.house.gov/release/task-force-on-the-declassification-of-federal-secrets-releases-report-on-status-of-jfk-assassination-files/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+        }
+      ]
+    },
+    {
+      "title": "Melania Trump ber guvernører bli med i sparekontoer",
+      "start": 451.11,
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative"
+        },
+        {
+          "name": "IBTimes",
+          "url": "https://www.ibtimes.co.uk/melania-trump-foster-care-savings-programme-governors-1835559"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 497.58,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/delegasjonreiser?fradato=2026-11-25&tildato=2026-12-05&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/horinger?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Overstortinget",
+          "url": "https://www.overstortinget.no/sporsmal/131452"
+        },
+        {
+          "name": "Overstortinget",
+          "url": "https://www.overstortinget.no/sporsmal/131423"
+        },
+        {
+          "name": "Overstortinget",
+          "url": "https://www.overstortinget.no/sporsmal/131476"
+        },
+        {
+          "name": "Overstortinget",
+          "url": "https://www.overstortinget.no/sporsmal/131431"
+        }
+      ]
+    }
+  ]
+}
