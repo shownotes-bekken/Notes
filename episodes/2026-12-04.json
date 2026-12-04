@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-04",
+  "title": "Bekken – fredag 4. desember 2026",
+  "description": "Budsjettkrisen på Stortinget: MDG står utenfor avtalen, og avstanden er fortsatt stor før avstemningen mandag. Spotprisen i Sør-Norge er den høyeste siden 2022, med døgnpris på 4,06 kr/kWh. Oslo-ordfører Anne Lindboe får kritikk etter et besøk i Rabita-moskeen. En 21-åring er tiltalt for drapsforsøk etter et macheteangrep ved Bjørnholt. Skattelistene viser økt inntekt for Terje Rød-Larsen og Mona Juul. 330 norske selskaper gikk konkurs i november. Russland sier luftvernet skjøt ned 852 ukrainske droner. I Mecklenburg-Vorpommern er to statssekretærer sendt i midlertidig pensjon. EU-kommisjonens interne datasystemer var nede torsdag. Christine Lagarde ligger an til å bli valgt som styreleder i Verdens økonomiske forum. I Bristol har rettssaken startet mot fem menn tiltalt for overgrep. Israelske bosettere satte fyr på kirker i Taybeh på Vestbredden. President Trump skrev under en lov som skal gjøre det raskere å få tillatelse til energi- og infrastrukturprosjekter. Poul Thorsen er dømt til 27 måneders fengsel for misbruk av forskningsmidler. I Minnesota har en kvinne inngått avtale om å erkjenne svindel for 19 millioner dollar i et autismeprogram, og et omsorgsfirma knyttet til Ilhan Omars tidligere ektemann har fått nesten 2,8 millioner dollar. Melania Trumps kontor avviser at et hologram-juletre ble slått av ved en feil. Kari Lake ber senatorene fjerne en paragraf om Det åpne teknologifondet. Trump opphevet restriksjonene på bistand til Aserbajdsjan. Nvidia og SpaceX har lagt fram en AI-datamaskin for datasentre i bane. En canadisk lege har fortalt om rundt 1000 tilfeller av assistert død. Styrker fra El Salvador har tatt kontroll over anlegg i Carrefour i Haiti, og i Ilopango åpnet president Bukele et kinesisk-finansiert renseanlegg. På Stortinget: nei til KrFs forslag om læreres ytringsfrihet, nei til å stanse nikotingrense i snus, og ja til kommunalt overvannsgebyr.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Budsjettkrisen på Stortinget",
+      "start": 3.83,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/toppmote-om-budsjettkrisen-avstanden-fortsatt-stor-1534924"
+        },
+        {
+          "name": "ABC Nyheter",
+          "url": "https://www.abcnyheter.no/nyheter/mdg-gir-opp-klimakrav-etter-hastemote-fortsatt-stor-avstand/1754201"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/nyheter/mottes-om-budsjettkrisen-vi-er-langt-unna/19501143/"
+        },
+        {
+          "name": "Dagbladet",
+          "url": "https://www.dagbladet.no/nyheter/har-snakket-med-store/85497838"
+        },
+        {
+          "name": "Dagsavisen",
+          "url": "https://www.dagsavisen.no/nyheter/klimaministeren-frykter-frp-regjering-mest-opptatt-av-a-fjerne-klimatiltak/10663110"
+        }
+      ]
+    },
+    {
+      "title": "Høyeste strømpris i Sør-Norge siden 2022",
+      "start": 99.05,
+      "sources": [
+        {
+          "name": "E24",
+          "url": "https://e24.no/energi-og-klima/i/6Pz5x0/stroemprisen-skyter-opp-heftig"
+        },
+        {
+          "name": "Europower",
+          "url": "https://www.europower.no/kraftmarked/derfor-blir-prisene-de-hoyeste-pa-fire-ar-kan-vare-frem-til-mandag/2-1-2083689"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html"
+        },
+        {
+          "name": "World Power Monitor",
+          "url": "https://worldpowermonitor.com/prices/de-lu/"
+        },
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-03_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-03_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-03_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-03_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-03_NO5.json"
+        }
+      ]
+    },
+    {
+      "title": "Lindboe får kritikk etter besøk i Rabita-moskeen",
+      "start": 208.64,
+      "sources": [
+        {
+          "name": "iNyheter",
+          "url": "https://inyheter.no/02/12/2026/lindboe-roser-terrorlistet-moske-som-har-invitert-femaringer-til-hijabaktiviteter/"
+        },
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/egypt-set-norsk-moske-pa-terrorliste-1532805"
+        },
+        {
+          "name": "Rights.no",
+          "url": "https://www.rights.no/2026/11/jeg-er-glad-i-dere-sier-ordforer-lindboe-i-brorskapets-fremste-moske-i-norge/"
+        }
+      ]
+    },
+    {
+      "title": "Tiltale for drapsforsøk etter macheteangrep ved Bjørnholt",
+      "start": 285.17,
+      "sources": []
+    },
+    {
+      "title": "Skattelistene: Rød-Larsen og Juul",
+      "start": 332.08,
+      "sources": []
+    },
+    {
+      "title": "330 selskaper gikk konkurs i november",
+      "start": 384.09,
+      "sources": []
+    },
+    {
+      "title": "Russland sier de skjøt ned 852 ukrainske droner",
+      "start": 411.12,
+      "sources": []
+    },
+    {
+      "title": "To statssekretærer i midlertidig pensjon i Tyskland",
+      "start": 437.76,
+      "sources": []
+    },
+    {
+      "title": "EU-kommisjonens datasystemer var nede",
+      "start": 483.91,
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/thousands-of-eu-commission-officials-unable-to-work-as-internal-system-shuts-down"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.eu/article/eu-commission-networks-down-leaving-officials-without-emails/"
+        }
+      ]
+    },
+    {
+      "title": "Lagarde ligger an til å bli styreleder i WEF",
+      "start": 522.66,
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/wef-board-aims-to-elect-lagarde-chair-on-dec-4-source-says"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say"
+        }
+      ]
+    },
+    {
+      "title": "Rettssak mot fem menn i Bristol",
+      "start": 569.56,
+      "sources": []
+    },
+    {
+      "title": "Bosettere satte fyr på kirker i Taybeh",
+      "start": 596.76,
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/three-west-bank-churches-including-ancient-monastery-attacked-by-settlers-overnight/"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-settler-arson-attacks-on-2-churches-monastery-in-west-bank-are-a-national-problem-for-israel-no-arrests/"
+        },
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/israel-frees-settlers-following-burning-palestinian-churches"
+        }
+      ]
+    },
+    {
+      "title": "Trump skrev under lov om raskere tillatelser",
+      "start": 632.21,
+      "sources": [
+        {
+          "name": "X: @SecScottBessent",
+          "url": "https://x.com/SecScottBessent/status/2128508669641822496"
+        },
+        {
+          "name": "Det hvite hus",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+        }
+      ]
+    },
+    {
+      "title": "Poul Thorsen dømt til 27 måneders fengsel",
+      "start": 688.6,
+      "sources": []
+    },
+    {
+      "title": "Avtale om skyld i autisme-svindel i Minnesota",
+      "start": 739.46,
+      "sources": []
+    },
+    {
+      "title": "Omsorgsfirma knyttet til Omars tidligere ektemann",
+      "start": 772.13,
+      "sources": [
+        {
+          "name": "X: @AlphaNews",
+          "url": "https://x.com/AlphaNews/status/2128255921738420608"
+        },
+        {
+          "name": "Alpha News",
+          "url": "https://alphanews.org/exclusive-healthcare-business-with-apparent-ties-to-omars-ex-husband-gets-2-7m-lists-disconnected-phone-invalid-email/"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/ilhan-omars-ex-husbands-business-under-scrutiny-after-2-7m-funding-12790720"
+        },
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/healthcare/4822360/ilhan-omar-ex-husband-received-nearly-3-million-in-medicaid-payments/"
+        }
+      ]
+    },
+    {
+      "title": "Melanias kontor avviser feil med hologram-juletre",
+      "start": 839.22,
+      "sources": [
+        {
+          "name": "X: @ImMeme0",
+          "url": "https://x.com/ImMeme0/status/2128160623318237388"
+        },
+        {
+          "name": "BTimes",
+          "url": "https://www.btimesonline.com/articles/178653/20261202/melania-trump-s-office-blasts-fake-stories-over-christmas-hologram-as-video-shows-planned-switch-off.htm"
+        },
+        {
+          "name": "IBTimes",
+          "url": "https://www.ibtimes.co.uk/melania-trump-white-house-holographic-christmas-tree-1836284"
+        }
+      ]
+    },
+    {
+      "title": "Lake ber senatorene fjerne paragraf om teknologifondet",
+      "start": 865.55,
+      "sources": [
+        {
+          "name": "Kongressen",
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/5841/text"
+        }
+      ]
+    },
+    {
+      "title": "Trump opphevet restriksjoner på bistand til Aserbajdsjan",
+      "start": 922.12,
+      "sources": []
+    },
+    {
+      "title": "Nvidia og SpaceX legger fram datamaskin for bane",
+      "start": 976.25,
+      "sources": []
+    },
+    {
+      "title": "Kanadisk lege om rundt 1000 tilfeller av assistert død",
+      "start": 1018.74,
+      "sources": []
+    },
+    {
+      "title": "Salvadoranske styrker tok kontroll i Carrefour",
+      "start": 1061.26,
+      "sources": [
+        {
+          "name": "X: @nayibbukele",
+          "url": "https://x.com/nayibbukele/status/2128606310879162774"
+        },
+        {
+          "name": "CNN",
+          "url": "https://cnnespanol.cnn.com/2026/12/03/latinoamerica/fuerzas-salvador-haiti-central-electrica-cuartel-guardia-costera-operativo-orix"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/5f374b32b07b/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/haiti-pandillas-salvador-bukele-79b238fddcff1dbcbbbb23422a179b8f"
+        }
+      ]
+    },
+    {
+      "title": "Bukele åpnet renseanlegg i Ilopango",
+      "start": 1107.29,
+      "sources": []
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 1133.4,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/dagsorden?moteid=11695&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200366"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200344"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200339"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200230"
+        },
+        {
+          "name": "Utdanningsnytt",
+          "url": "https://www.utdanningsnytt.no/barnehage-ytringsfrihet/stortinget-sa-nei-til-lovforslag-om-laereres-ytringsfrihet/511086"
+        },
+        {
+          "name": "Folkebladet",
+          "url": "https://www.folkebladet.no/norgeogverden/n/pMAVnE/forgjeves-protest-mot-regjeringens-forslag-om-maksgrense-for-nikotin-i-snus"
+        },
+        {
+          "name": "ABC Nyheter",
+          "url": "https://www.abcnyheter.no/stemmer/pa-tide-med-strengere-snusregulering/1752502"
+        },
+        {
+          "name": "Formot",
+          "url": "https://www.formot.no/sak/200230"
+        }
+      ]
+    }
+  ]
+}
