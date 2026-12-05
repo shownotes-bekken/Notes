@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-05",
+  "title": "Bekken – lørdag 5. desember 2026",
+  "description": "Det er fortsatt ikke flertall for neste års statsbudsjett: MDG står utenfor avtalen, og et nytt møte fredag ga ingen enighet. I går var den høyeste spotprisen i Sør-Norge 607,8 øre/kWh. I Polen har rettssaken startet mot fire svenske statsborgere tiltalt for å ha ranet en norsk turist i Gdańsk. Ungarns nye regjering har sluttet seg til EUs solidaritetordning, uten å ta imot asylsøkere. Fra 1. januar stanser EU all import av flytende naturgass fra Russland. Rosatom tester brensel med gjenvunnet plutonium ved Belojarsk i Ural. Det amerikanske Senatet stemte for å gå videre med 103 av Trumps nominasjoner. Nvidia-sjef Jensen Huang ble konfrontert med at selskapets chiper ble brukt til å trene kunstig intelligens på en kinesisk satellitt som Iran brukte mot amerikanske baser. Det amerikanske landbruksdepartementet foreslår nye regler for skolemat. I Nord-Carolina skyldtes en positiv meslingtest en nylig MMR-vaksine. Kraftig regn førte til flom i Los Angeles tirsdag; meteorolog Chris Martz viser til en større flom i 1938. Innlandsisen på Grønland har fått tilført uvanlig mye snø og is denne høsten. På Stortinget: skriftlige svar om oljepengebruken i budsjettavtalen, kraftbehov mot 2050, renter på ferjeforskudd, og statsminister Frederiksens uttalelse om befolkningsutskiftning.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Budsjettkrisen på Stortinget",
+      "start": 4.29,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/nye-signaler-fra-mdg-apner-for-a-droppe-utslippskutt-i-2027-1534924"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/nyheter/nye-moter-fredag-kveld-kan-bli-utsettelser/19501143/"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/JnJR4X/budsjettstriden-roedt-leder-marie-sneve-martinussen-ber-om-samling"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 68.5,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-04_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-04_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-04_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-04_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-04_NO5.json"
+        },
+        {
+          "name": "Elpriset just nu (SE4)",
+          "url": "https://www.elprisetjustnu.se/api/v1/prices/2026/12-04_SE4.json"
+        }
+      ]
+    },
+    {
+      "title": "Rettssak mot fire svensker i Gdańsk",
+      "start": 103.37,
+      "sources": [
+        {
+          "name": "Dziennik Bałtycki",
+          "url": "https://dziennikbaltycki.pl/noz-bicie-grozby-a-za-kare-nawet-30-lat-wiezienia-ruszyl-proces-obywateli-szwecji-za-napad-na-norweskiego-turyste/ar/c1p2-29570029"
+        },
+        {
+          "name": "Moja Norwegia",
+          "url": "https://www.mojanorwegia.pl/no/nordmann-angrepet-i-gdansk-svenske-gjerningsmenn-ma-mote-i-retten-31204.html"
+        },
+        {
+          "name": "Bulletin",
+          "url": "https://bulletin.nu/gangkopplad-24-aring-riskerar-30-ar-efter-knivran-i-gda-sk"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/nyheter/fire-svensker-tatt-for-knivran-av-nordmann-i-polen/18836171/"
+        }
+      ]
+    },
+    {
+      "title": "Ungarn slutter seg til EUs solidaritetsordning",
+      "start": 148.09,
+      "sources": [
+        {
+          "name": "EUs ministerråd",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+        },
+        {
+          "name": "HVG",
+          "url": "https://hvg.hu/eurologus/20261203_menekultek-migracio-szolidaritas"
+        },
+        {
+          "name": "VG.hu",
+          "url": "https://www.vg.hu/kozelet/2026/12/migracios-alap-eu-tamogatas-tisza-kormany-hozzajarulas"
+        },
+        {
+          "name": "Origo",
+          "url": "https://www.origo.hu/belpol/2026/12/migracios-paktum-fidesz-magyar-peter"
+        }
+      ]
+    },
+    {
+      "title": "EU stanser import av russisk flytende naturgass",
+      "start": 199.72,
+      "sources": [
+        {
+          "name": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng"
+        },
+        {
+          "name": "EUs ministerråd",
+          "url": "https://www.consilium.europa.eu/en/infographics/gas-storage-capacity/"
+        },
+        {
+          "name": "EU-kommisjonen",
+          "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en"
+        }
+      ]
+    },
+    {
+      "title": "Rosatom tester brensel med gjenvunnet plutonium",
+      "start": 221.54,
+      "sources": [
+        {
+          "name": "Rosatom",
+          "url": "https://strana-rosatom.ru/2026/12/01/na-bn-800-nachali-ispytyvat-toplivo-s-pov/"
+        },
+        {
+          "name": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
+        },
+        {
+          "name": "Nuclear Engineering International",
+          "url": "https://www.neimagazine.com/news/beloyarsk-4-closes-fuel-cycle/"
+        }
+      ]
+    },
+    {
+      "title": "Senatet går videre med 103 av Trumps nominasjoner",
+      "start": 250.21,
+      "sources": [
+        {
+          "name": "Senatet",
+          "url": "https://www.dailypress.senate.gov/thursday-december-3-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Huang konfrontert med Nvidia-chiper i iransk satellitt",
+      "start": 272.91,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+        },
+        {
+          "name": "Senatet",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+        }
+      ]
+    },
+    {
+      "title": "Nye regler for skolemat i USA",
+      "start": 330.61,
+      "sources": [
+        {
+          "name": "School Nutrition Association",
+          "url": "https://schoolnutrition.org/sna-news/sna-responds-to-usda-proposed-rule-with-financial-reality-check/"
+        },
+        {
+          "name": "USDA",
+          "url": "https://www.fna.usda.gov/newsroom/usda-0162.26"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434"
+        }
+      ]
+    },
+    {
+      "title": "Positiv meslingtest skyldtes MMR-vaksine",
+      "start": 384.77,
+      "sources": [
+        {
+          "name": "WFAE",
+          "url": "https://www.wfae.org/health/2026-11-30/measles-scare-in-catawba-county-was-vaccine-related-officials-say"
+        },
+        {
+          "name": "WSOC-TV",
+          "url": "https://www.wsoctv.com/news/local/hickory-child-cleared-measles/XVEHJ62EDFBDZPXD5IBK6C5D34/"
+        },
+        {
+          "name": "NCDHHS",
+          "url": "https://www.dph.ncdhhs.gov/programs/epidemiology/communicable-disease/infectious-respiratory-diseases/measles-rubeola/measles-cases-and-outbreaks-north-carolina"
+        }
+      ]
+    },
+    {
+      "title": "Flom i Los Angeles og flommen i 1938",
+      "start": 418.4,
+      "sources": [
+        {
+          "name": "FOX LA",
+          "url": "https://www.foxla.com/news/rainfall-totals-la-storm-december-2026"
+        },
+        {
+          "name": "LAist",
+          "url": "https://laist.com/brief/news/climate-environment/rain-records-long-beach-and-lancaster"
+        },
+        {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/live/southern-california-flash-flooding-2026"
+        }
+      ]
+    },
+    {
+      "title": "Uvanlig mye snø og is på Grønland",
+      "start": 484.78,
+      "sources": [
+        {
+          "name": "DMI",
+          "url": "https://download.dmi.dk/Research_Projects/polarportal/PP_GSMB/GSMB_2027.txt"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 505.66,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027&format=json"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131562"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131550"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131507"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131509"
+        }
+      ]
+    }
+  ]
+}
