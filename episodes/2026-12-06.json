@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-06",
+  "title": "Bekken – søndag 6. desember 2026",
+  "description": "Det er fortsatt ikke flertall for neste års statsbudsjett: MDG står utenfor avtalen, og partiene ble heller ikke enige lørdag. De møtes igjen søndag. I går var den høyeste spotprisen i Sør-Norge 270,3 øre/kWh. Regjeringen gir 70 millioner kroner til å hjelpe minst 95 000 husstander i Moldova med strøm- og gassregninger. I Nederland nådde strømprisen torsdag det høyeste nivået siden mai 2007. På tirsdag velger delstatsparlamentet i Sachsen-Anhalt ministerpresident; AfD ble største parti, men mangler flertall. Delstatens Verfassungsschutz forbereder seg ifølge Wirtschaftswoche og New York Times på at AfD kan få regjeringsmakt. Det britiske Forsvarsdepartementet har bedt tidligere soldater i den strategiske reserven om å oppdatere kontaktopplysningene sine. Den tidligere hærmajoren Nidal Hasan ble henrettet av en skytetropp på Fort Hood i Texas lørdag. Emylee Thai, tidligere laboratorieeier i Houston, er brakt tilbake fra Vietnam og tiltalt for falske krav på rundt 142 millioner dollar til Medicare. Et amerikansk F-16-fly gikk ned nær Hormuzstredet fredag; piloten ble reddet. På Stortinget: det var ikke plenumsmøte lørdag, og det kom ingen nye svar på skriftlige spørsmål. Stortinget møtes igjen mandag til finansdebatt.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Budsjettkrisen på Stortinget",
+      "start": 3.58,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/sondagens-budsjettmote-et-kritisk-dogn-vi-gar-inn-i-1535059"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/g3WKP1/budsjettkameratene-moetes-igjen-klokken-9"
+        },
+        {
+          "name": "Dagbladet",
+          "url": "https://www.dagbladet.no/nyheter/fortsatt-ingen-losning/85514159"
+        },
+        {
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/nyheter/nettavisen-erfarer-mdg-kan-fa-oljeseier-pa-overtid/s/80-95-312476"
+        }
+      ]
+    },
+    {
+      "title": "Partiene møtes igjen søndag",
+      "start": 72.2,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/sondagens-budsjettmote-et-kritisk-dogn-vi-gar-inn-i-1535059"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/g3WKP1/budsjettkameratene-moetes-igjen-klokken-9"
+        }
+      ]
+    },
+    {
+      "title": "Norge gir 70 millioner til energiregninger i Moldova",
+      "start": 101.43,
+      "sources": [
+        {
+          "name": "Regjeringen",
+          "url": "https://www.regjeringen.no/no/aktuelt/vinterstotte-til-vanskeligstilte-i-moldova/id3195672/"
+        },
+        {
+          "name": "Document",
+          "url": "https://www.document.no/2026/12/04/store-blar-opp-70-mill-til-stromregninger-i-moldova"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-041s/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 172.69,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-05_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-05_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-05_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-05_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-05_NO5.json"
+        }
+      ]
+    },
+    {
+      "title": "Nederland hadde høyeste strømpris siden 2007",
+      "start": 197.66,
+      "sources": [
+        {
+          "name": "Reformatorisch Dagblad",
+          "url": "https://www.rd.nl/artikel/stroomprijs-piekt-tot-hoogste-niveau-in-jaren-op-windstille-dag"
+        }
+      ]
+    },
+    {
+      "title": "Sachsen-Anhalt velger ministerpresident tirsdag",
+      "start": 269.22,
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "url": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html"
+        },
+        {
+          "name": "Landtag Sachsen-Anhalt",
+          "url": "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026-1"
+        }
+      ]
+    },
+    {
+      "title": "Verfassungsschutz forbereder seg på AfD i regjering",
+      "start": 345.62,
+      "sources": [
+        {
+          "name": "Welt",
+          "url": "https://www.welt.de/politik/deutschland/article6b1295e85dd56e60f2c8cd55/afd-in-sachsen-anhalt-verfassungsschutz-will-laut-bericht-v-leute-abziehen.html"
+        }
+      ]
+    },
+    {
+      "title": "Britiske veteraner bedt om å oppdatere kontaktopplysninger",
+      "start": 395.87,
+      "sources": [
+        {
+          "name": "GB News",
+          "url": "https://www.gbnews.com/news/british-army-veterans-respond-mod-prepares-retired-servicemen-for-war"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/05/only-fifth-reservists-answer-mod-call-to-arms/"
+        }
+      ]
+    },
+    {
+      "title": "Nidal Hasan henrettet på Fort Hood",
+      "start": 435.79,
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/hegseth-fort-hood-shooter-execution-public-nidal-hasan/"
+        }
+      ]
+    },
+    {
+      "title": "Emylee Thai brakt tilbake fra Vietnam",
+      "start": 488.29,
+      "sources": [
+        {
+          "name": "Justisdepartementet",
+          "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme"
+        }
+      ]
+    },
+    {
+      "title": "Amerikansk F-16 gikk ned nær Hormuzstredet",
+      "start": 559.84,
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 616.9,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
