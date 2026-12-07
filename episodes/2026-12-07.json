@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-07",
+  "title": "Bekken – mandag 7. desember 2026",
+  "description": "Natt til mandag var det fortsatt ikke enighet om statsbudsjettet: M-D-G står utenfor avtalen, og forhandlingene flyttet til Statsministerens kontor. I går var den høyeste spotprisen i Sør-Norge 295,7 øre/kWh. Felleskassen har ifølge Kapital brukt 1,79 millioner kroner på giverrekruttering og ført rundt 152 500 kroner til veldedige formål. Utenriksdepartementet vil ha klarhet i Egypts terrorlisting av Rabita-moskeen i Oslo. Centcom sier et amerikansk F-16 ved Hormuzstredet ble truffet av et annet amerikansk fly ved en feil. Zelenskyj er på besøk i Storbritannia, og europeiske land og Nato ber Russland sette dato for fredssamtaler. EU-kommisjonen vil slette over 300 millioner gamle filer, og solparken Erlasee i Bayern rives. På Stortinget var det ikke møte søndag.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Budsjettforhandlingene gikk gjennom natten",
+      "start": 4.351,
+      "sources": [
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/nLAr8J/budsjettforhandlingene-fortsetter"
+        }
+      ]
+    },
+    {
+      "title": "MDG forlot møtet og kom tilbake",
+      "start": 42.131,
+      "sources": [
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/lMEay9/opplysninger-til-vg-budsjettpartnerne-moetes-klokken-09"
+        },
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/politikk/2026/12/06/8401217/budsjettforhandlingene-i-stampe-mdg-har-forlatt-moterommet"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/nyheter/ikke-enighet-samles-pa-stores-kontor/19508807/"
+        },
+        {
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/politikk/i/z0gz1q/klokken-tikker-mdg-moetes-digitalt-etter-nye-moeter-paa-stortinget"
+        }
+      ]
+    },
+    {
+      "title": "KrF vil ikke gi flertall uten MDG",
+      "start": 100.361,
+      "sources": [
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/lMEay9/opplysninger-til-vg-budsjettpartnerne-moetes-klokken-09"
+        }
+      ]
+    },
+    {
+      "title": "Forhandlingene flyttet til Statsministerens kontor",
+      "start": 111.171,
+      "sources": [
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/nLAr8J/budsjettforhandlingene-fortsetter"
+        },
+        {
+          "name": "TV 2",
+          "url": "https://www.tv2.no/nyheter/ikke-enighet-samles-pa-stores-kontor/19508807/"
+        },
+        {
+          "name": "Dagbladet",
+          "url": "https://www.dagbladet.no/nyheter/full-brems-statsministeren-tar-over/85516777"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 146.861,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-06_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-06_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-06_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-06_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-06_NO5.json"
+        }
+      ]
+    },
+    {
+      "title": "Svenske reaktorer ute og lave norske magasiner",
+      "start": 169.151,
+      "sources": [
+        {
+          "name": "Svenska kraftnät",
+          "url": "https://www.svk.se/om-kraftsystemet/kraftsystemdata/information-fran-driften"
+        },
+        {
+          "name": "Kolla elpris",
+          "url": "https://kollaelpris.se/sv/data"
+        },
+        {
+          "name": "SVT",
+          "url": "https://www.svt.se/nyheter/lokalt/blekinge/karlshamnsverket-igang-efter-skenande-elpriserna"
+        }
+      ]
+    },
+    {
+      "title": "Felleskassen brukte mesteparten på giverrekruttering",
+      "start": 205.541,
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/samfunn/2026/12/05/8396450/samlet-inn-millioner-kun-en-brokdel-til-formalet"
+        }
+      ]
+    },
+    {
+      "title": "UD vil ha klarhet i Egypts listing av Rabita",
+      "start": 292.081,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/egypt-set-norsk-moske-pa-terrorliste-1532805"
+        },
+        {
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/i/JnJMKm/ud-vil-vite-hvorfor-egypt-satte-norsk-trossamfunn-paa-terrorliste"
+        },
+        {
+          "name": "Klassekampen",
+          "url": "https://klassekampen.no/utgave/2026-12-07/oslo-moskeen-rabita-satt-pa-egypts-terrorliste-en-anklage-det-er-umulig-a-forsvare-seg-mot"
+        }
+      ]
+    },
+    {
+      "title": "Centcom: et annet amerikansk fly traff F-16",
+      "start": 360.031,
+      "sources": [
+        {
+          "name": "MS Now",
+          "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+        }
+      ]
+    },
+    {
+      "title": "USA signaliserer samtaler om Hormuzstredet",
+      "start": 395.651,
+      "sources": [
+        {
+          "name": "MS Now",
+          "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+        }
+      ]
+    },
+    {
+      "title": "Zelenskyj på uanmeldt besøk i Storbritannia",
+      "start": 442.811,
+      "sources": [
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/06/europe-nato-ukraine-urge-russia-to-agree-date-for-peace-talks/"
+        }
+      ]
+    },
+    {
+      "title": "EU-kommisjonen vil slette gamle filer",
+      "start": 517.181,
+      "sources": [
+        {
+          "name": "EUobserver",
+          "url": "https://euobserver.com/252755/"
+        }
+      ]
+    },
+    {
+      "title": "Solparken Erlasee i Bayern rives",
+      "start": 559.421,
+      "sources": [
+        {
+          "name": "Mainpost",
+          "url": "https://www.mainpost.de/main-spessart/karlstadt/arnstein-rueckbau-solarpark-erlasee-bei-arnstein-was-passiert-mit-der-flaeche-und-was-sagen-die-mover-besitzer-112951094"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 593.631,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
