@@ -167,7 +167,14 @@ def load_episode(path: Path) -> dict:
             if url is None:
                 fail(f"{source_where}: url mangler")
             sources.append({"name": name, "url": url})
-        topics.append({"title": topic_title, "start": float(start), "sources": sources})
+        topics.append(
+            {
+                "title": topic_title,
+                "start": float(start),
+                "sources": sources,
+                "table": load_table(topic.get("table"), topic_where),
+            }
+        )
 
     return {
         "date": episode_date,
@@ -176,6 +183,66 @@ def load_episode(path: Path) -> dict:
         "links": links,
         "topics": topics,
     }
+
+
+def load_table(raw: object, where: str) -> dict | None:
+    if raw is None:
+        return None
+    table_where = f"{where}: tabell"
+    if not isinstance(raw, dict):
+        fail(f"{table_where}: må være et objekt")
+    caption = require_str(raw, "caption", table_where)
+    source = require_str(raw, "source", table_where)
+    columns = raw.get("columns")
+    rows = raw.get("rows")
+    if not isinstance(columns, list) or not columns:
+        fail(f"{table_where}: columns må være en ikke-tom liste")
+    if not isinstance(rows, list) or not rows:
+        fail(f"{table_where}: rows må være en ikke-tom liste")
+    clean_columns = []
+    for index, column in enumerate(columns, start=1):
+        if not isinstance(column, str) or not column.strip():
+            fail(f"{table_where}: kolonne {index} må være tekst")
+        clean_columns.append(column.strip())
+    width = len(clean_columns)
+    clean_rows = []
+    for row_index, row in enumerate(rows, start=1):
+        if not isinstance(row, list) or len(row) != width:
+            fail(f"{table_where}: rad {row_index} må ha {width} celler")
+        cells = []
+        for cell_index, cell in enumerate(row, start=1):
+            if not isinstance(cell, str) or not cell.strip():
+                fail(f"{table_where}: rad {row_index}, celle {cell_index} må være tekst")
+            cells.append(cell.strip())
+        clean_rows.append(cells)
+    return {"caption": caption, "source": source, "columns": clean_columns, "rows": clean_rows}
+
+
+def render_table(table: dict | None) -> str:
+    if not table:
+        return ""
+    heads = "".join(f"<th scope=\"col\">{esc(column)}</th>" for column in table["columns"])
+    body = []
+    for row in table["rows"]:
+        row_class = ' class="sum"' if row[0].casefold() == "sum" else ""
+        cells = "".join(f"<td>{esc(cell)}</td>" for cell in row)
+        body.append(f"<tr{row_class}>{cells}</tr>")
+    return "\n".join(
+        [
+            '<div class="tabell" tabindex="0">',
+            "<table>",
+            f"<caption>{esc(table['caption'])}</caption>",
+            "<thead>",
+            f"<tr>{heads}</tr>",
+            "</thead>",
+            "<tbody>",
+            "\n".join(body),
+            "</tbody>",
+            "</table>",
+            "</div>",
+            f'<p class="kilder"><span class="etikett">Kilde: </span>{esc(table["source"])}</p>',
+        ]
+    )
 
 
 def external_link(
@@ -220,21 +287,19 @@ def render_episode(episode: dict) -> str:
 
     topics = []
     for topic in episode["topics"]:
-        topics.append(
-            "\n".join(
-                [
-                    "<li>",
-                    '<div class="sak">',
-                    render_timestamp(topic["start"], links.get("youtube")),
-                    "<div>",
-                    f"<h3>{esc(topic['title'])}</h3>",
-                    render_sources(topic["sources"]),
-                    "</div>",
-                    "</div>",
-                    "</li>",
-                ]
-            )
-        )
+        parts = [
+            "<li>",
+            '<div class="sak">',
+            render_timestamp(topic["start"], links.get("youtube")),
+            "<div>",
+            f"<h3>{esc(topic['title'])}</h3>",
+            render_sources(topic["sources"]),
+            render_table(topic["table"]),
+            "</div>",
+            "</div>",
+            "</li>",
+        ]
+        topics.append("\n".join(part for part in parts if part))
 
     return "\n".join(
         [
@@ -389,6 +454,50 @@ h3 {{
   color: var(--muted);
   font-size: 0.95rem;
   line-height: 1.5;
+}}
+.tabell {{
+  margin-top: 0.75rem;
+  overflow-x: auto;
+}}
+.tabell table {{
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}}
+.tabell caption {{
+  caption-side: top;
+  margin: 0 0 0.4rem;
+  padding: 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+}}
+.tabell th,
+.tabell td {{
+  padding: 0.28rem 0.3rem;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  vertical-align: bottom;
+}}
+.tabell th:first-child,
+.tabell td:first-child {{
+  width: 2.6rem;
+  text-align: left;
+}}
+.tabell th {{
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: normal;
+}}
+.tabell td {{
+  white-space: nowrap;
+}}
+.tabell tr.sum td {{
+  font-weight: 700;
 }}
 a {{
   color: var(--link);
