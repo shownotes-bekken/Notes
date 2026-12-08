@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-08",
+  "title": "Bekken – tirsdag 8. desember 2026",
+  "description": "De rødgrønne partiene ble mandag enige om statsbudsjettet for 2027, og Stortinget vedtok det mandag kveld. M-D-G fikk gjennomslag for at iskantsonen i Barentshavet flyttes sørover, og oljenæringen reagerer. I går var den høyeste spotprisen i Sør-Norge 277,4 øre/kWh, og 100 % av eksporten kom fra vannmagasiner. Inger Støjberg sier at Danmark skal melde seg helt ut av Den europeiske menneskerettighetskonvensjonen. Delstatsparlamentet i Sachsen-Anhalt velger ministerpresident tirsdag, og delstatens forfatningsdomstol krever at det må være mulig å stemme nei i en eventuell tredje valgrunde. En hydrogenledning på Maasvlakte i Rotterdam har brent etter en lekkasje. Tyskland importerer i år trolig mer maskiner fra Kina enn det eksporterer dit, og visepresident J. D. Vance presenterte en tiltale mot 31 utenlandske statsborgere. På Stortinget var det finansdebatt, og kulturministeren svarte om to russiske skiløpere som skal delta i Granåsen.",
+  "links": {},
+  "topics": [
+    {
+      "title": "De rødgrønne ble enige om statsbudsjettet",
+      "start": 4.3,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/enige-om-et-statsbudsjett-for-2027-1535095"
+        },
+        {
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/politikk/i/9BOdvr/statsbudsjettet-for-2027-er-vedtatt-i-stortinget"
+        },
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/no-er-statsbudsjettet-vedteke-1.18094501"
+        }
+      ]
+    },
+    {
+      "title": "Iskantsonen i Barentshavet flyttes sørover",
+      "start": 39.1,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/enige-om-et-statsbudsjett-for-2027-1535095"
+        },
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/politikk/2026/12/07/8401299/mdg-snur-store-har-budsjettflertall"
+        },
+        {
+          "name": "E24",
+          "url": "https://e24.no/norsk-oekonomi/i/QrmBoq/flytter-iskantsonen-direkte-userioest"
+        },
+        {
+          "name": "Fagforbundet",
+          "url": "https://www.fagforbundet.no/a/391923/statsbudsjettet-i-havn-milliardloft-til-velferden/"
+        }
+      ]
+    },
+    {
+      "title": "Oljenæringen reagerer på iskantsonen",
+      "start": 138.46,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/enige-om-et-statsbudsjett-for-2027-1535095"
+        },
+        {
+          "name": "E24",
+          "url": "https://e24.no/norsk-oekonomi/i/QrmBoq/flytter-iskantsonen-direkte-userioest"
+        },
+        {
+          "name": "Offshore Norge",
+          "url": "https://www.offshorenorge.no/om-oss/nyheter/2026/12/offshore-norge-svart-skuffet/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 181.0,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-07_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-07_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-07_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-07_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-07_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 7. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "19 953",
+            "13 004",
+            "2 147",
+            "2 147"
+          ],
+          [
+            "01",
+            "19 170",
+            "12 260",
+            "1 923",
+            "1 923"
+          ],
+          [
+            "02",
+            "18 984",
+            "12 188",
+            "1 899",
+            "1 899"
+          ],
+          [
+            "03",
+            "18 585",
+            "11 762",
+            "1 556",
+            "1 556"
+          ],
+          [
+            "04",
+            "17 806",
+            "11 162",
+            "951",
+            "951"
+          ],
+          [
+            "05",
+            "18 125",
+            "11 586",
+            "1 181",
+            "1 181"
+          ],
+          [
+            "06",
+            "20 324",
+            "13 513",
+            "2 313",
+            "2 313"
+          ],
+          [
+            "07",
+            "23 585",
+            "16 552",
+            "3 896",
+            "3 896"
+          ],
+          [
+            "08",
+            "23 614",
+            "16 667",
+            "3 681",
+            "3 681"
+          ],
+          [
+            "09",
+            "23 812",
+            "17 081",
+            "3 761",
+            "3 761"
+          ],
+          [
+            "10",
+            "23 818",
+            "17 146",
+            "3 859",
+            "3 859"
+          ],
+          [
+            "11",
+            "23 540",
+            "16 773",
+            "3 563",
+            "3 563"
+          ],
+          [
+            "12",
+            "22 800",
+            "16 147",
+            "3 157",
+            "3 157"
+          ],
+          [
+            "13",
+            "22 816",
+            "16 166",
+            "3 185",
+            "3 185"
+          ],
+          [
+            "14",
+            "22 684",
+            "15 875",
+            "2 978",
+            "2 978"
+          ],
+          [
+            "15",
+            "22 878",
+            "15 753",
+            "3 017",
+            "3 017"
+          ],
+          [
+            "16",
+            "23 342",
+            "15 896",
+            "3 057",
+            "3 057"
+          ],
+          [
+            "17",
+            "22 481",
+            "15 163",
+            "2 355",
+            "2 355"
+          ],
+          [
+            "18",
+            "21 276",
+            "14 004",
+            "1 379",
+            "1 379"
+          ],
+          [
+            "19",
+            "20 416",
+            "13 041",
+            "372",
+            "372"
+          ],
+          [
+            "20",
+            "19 873",
+            "12 474",
+            "50",
+            "50"
+          ],
+          [
+            "21",
+            "19 214",
+            "11 977",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "17 427",
+            "10 357",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "15 153",
+            "8 180",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "501 676",
+            "334 727",
+            "50 279",
+            "50 279"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Støjberg vil melde Danmark ut av menneskerettighetskonvensjonen",
+      "start": 217.37,
+      "sources": [
+        {
+          "name": "Berlingske",
+          "url": "https://www.berlingske.dk/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen"
+        },
+        {
+          "name": "Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-07/news/round-up/far-right-leader-calls-for-denmark-to-leave-european-human-rights-convention/"
+        }
+      ]
+    },
+    {
+      "title": "Sachsen-Anhalt velger ministerpresident i dag",
+      "start": 290.96,
+      "sources": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/wahl-ministerpraesident-sachsen-anhalt-stimmzettel-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/ministerpraesidentenwahl-in-sachsen-anhalt-afd-politiker-siegmund-und-cdu-ministerin-zieschang-ohne--108.html"
+        }
+      ]
+    },
+    {
+      "title": "Hydrogenledning brant på Maasvlakte",
+      "start": 373.95,
+      "sources": [
+        {
+          "name": "NOS",
+          "url": "https://nos.nl/artikel/2642751-waterstofbrand-maasvlakte-nog-niet-uit-maar-verkeer-rijdt-weer"
+        },
+        {
+          "name": "NOS",
+          "url": "https://nos.nl/regio/zh-rijnmond/artikel/826739-lees-terug-pas-dinsdag-geen-waterstof-meer-in-leiding-schade-brand-loopt-in-de-miljoenen"
+        },
+        {
+          "name": "NOS",
+          "url": "https://nos.nl/regio/zh-rijnmond/artikel/826511-waterstofbrand-maasvlakte-veroorzaakt-door-graafwerkzaamheden"
+        }
+      ]
+    },
+    {
+      "title": "Tyskland importerer mer maskiner fra Kina",
+      "start": 439.78,
+      "sources": [
+        {
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/china-deutschland-importiert-mehr-maschinen-aus-china-als-umgekehrt-a-a00a4c59-5c62-4aed-b238-af6ab4c58034"
+        }
+      ]
+    },
+    {
+      "title": "Vance presenterte tiltale mot 31 utenlandske statsborgere",
+      "start": 482.87,
+      "sources": [
+        {
+          "name": "Justisdepartementet",
+          "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 543.27,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/enige-om-et-statsbudsjett-for-2027-1535095"
+        },
+        {
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/politikk/i/9BOdvr/statsbudsjettet-for-2027-er-vedtatt-i-stortinget"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/dagsorden?moteid=11696"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131528"
+        }
+      ]
+    }
+  ]
+}
