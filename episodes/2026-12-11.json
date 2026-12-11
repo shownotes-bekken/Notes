@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-11",
+  "title": "Bekken – fredag 11. desember 2026",
+  "description": "I går var den høyeste spotprisen i Sør-Norge 233,88 øre/kWh, og 100 % av eksporten kom fra vannmagasiner. Benjamin Bringsås skriver på X at Miljøpartiet De Grønne fikk gjennom en økning i bistandsbudsjettet på 850 millioner kroner, blant annet to milliarder til Klimainvesteringsfondet. Norgespris må bestilles på nytt for 2027, og bestillingen åpner 5. januar. Dessuten: vindkrafthøring, en dom for æresvold i Grenland, lovforslaget TRACE Act i USA, en gjennomgang av JBS og National Beef, Mileis sentralbankreform og Stortinget i går.",
+  "links": {},
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.94,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-10_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-10_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-10_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-10_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-10_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 10. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "15 296",
+            "9 181",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "14 667",
+            "8 483",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "13 988",
+            "7 822",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 428",
+            "7 486",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "13 208",
+            "7 568",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 321",
+            "7 935",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "14 941",
+            "9 443",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "18 913",
+            "13 352",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "22 087",
+            "16 402",
+            "1 164",
+            "1 164"
+          ],
+          [
+            "09",
+            "22 039",
+            "16 564",
+            "857",
+            "857"
+          ],
+          [
+            "10",
+            "20 334",
+            "14 925",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "18 593",
+            "13 254",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "18 587",
+            "13 273",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "18 641",
+            "13 148",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "18 630",
+            "13 035",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "18 872",
+            "13 256",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "19 761",
+            "14 040",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "20 996",
+            "15 214",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "20 976",
+            "15 135",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "19 504",
+            "13 525",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "18 365",
+            "12 172",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "17 349",
+            "11 369",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "16 674",
+            "10 840",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "15 665",
+            "10 240",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "424 833",
+            "287 660",
+            "2 021",
+            "2 021"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "MDG fikk økt bistand i budsjettforliket",
+      "start": 42.12,
+      "sources": [
+        {
+          "name": "X: @benjabrin",
+          "url": "https://x.com/benjabrin/status/2130722608156901580"
+        },
+        {
+          "name": "Panorama nyheter",
+          "url": "https://www.panoramanyheter.no/arbeiderpartiet-mdg-rodt/budsjettdramaet-ga-850-millioner-kroner-ekstra-til-internasjonal-bistand-og-klima/437302"
+        },
+        {
+          "name": "Energi og Klima",
+          "url": "https://www.energiogklima.no/nyhet/2-milliarder-mer-til-fornybar-i-u-land-behovet-er-stort"
+        },
+        {
+          "name": "VG",
+          "url": "https://www.vg.no/nyheter/i/GPaLrQ/fn-ba-norge-om-hjelp-i-katastrofal-situasjon"
+        },
+        {
+          "name": "MDG",
+          "url": "https://mdg.no/politikk/aktuelt/nyhet/budsjett-2027"
+        }
+      ]
+    },
+    {
+      "title": "Norgespris må bestilles på nytt",
+      "start": 154.11,
+      "sources": [
+        {
+          "name": "Regjeringen",
+          "url": "https://www.regjeringen.no/no/aktuelt/norgespris-for-2027-kan-bestilles-fra-5.-januar/id3186516/"
+        },
+        {
+          "name": "Elhub",
+          "url": "https://elhub.no/stromkunde/norgespris"
+        },
+        {
+          "name": "NTB",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19165840/norgespris-gar-ut-ved-nyttar-du-ma-velje-pa-nytt"
+        }
+      ]
+    },
+    {
+      "title": "Høring om kommunenes nei til vindkraft",
+      "start": 197.13,
+      "sources": [
+        {
+          "name": "Regjeringen",
+          "url": "https://www.regjeringen.no/no/dokumenter/Horing-av-forslag-til-lovendringer-vindkraft-pa-and-innsigelsesordningen-i-energi--og-vassdragssaker-mv/id3190736/"
+        },
+        {
+          "name": "Regjeringen",
+          "url": "https://www.regjeringen.no/no/aktuelt/skal-kunne-si-nei-til-vindkraft/id3193492/"
+        },
+        {
+          "name": "Europower",
+          "url": "https://www.europower.no/vindkraft/kraftpakken-vil-gjore-kommunens-krav-juridisk-bindende/2-1-2084981"
+        }
+      ]
+    },
+    {
+      "title": "Ungdomsstraff for æresvold i Grenland",
+      "start": 235.85,
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "url": "https://www.ta.no/18-aring-fra-grenland-domt-for-aresvold-mot-storesoster-domt-for-aresvold-trua-med-a-knuse-sosterens-hode-18-aring-domt-til-ungdomsstraff-for-aresvold-mot-soster/s/80-50-107402"
+        }
+      ]
+    },
+    {
+      "title": "TRACE Act om registrering av KI-modeller",
+      "start": 256.9,
+      "sources": [
+        {
+          "name": "Representantenes hus",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+        },
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use"
+        }
+      ]
+    },
+    {
+      "title": "Gjennomgang av JBS og National Beef",
+      "start": 301.75,
+      "sources": [
+        {
+          "name": "USDA",
+          "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/09/secretary-rollins-announces-full-scale-compliance-review-jbs-and-national-beef-upcoming-oversight"
+        }
+      ]
+    },
+    {
+      "title": "Milei undertegnet reform av sentralbanken",
+      "start": 326.67,
+      "sources": [
+        {
+          "name": "Boletín Oficial",
+          "url": "https://www.boletinoficial.gov.ar/detalleAviso/primera/351465/20261209"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 359.05,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/dagsorden?moteid=11698"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200417"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200468"
+        }
+      ]
+    }
+  ]
+}
