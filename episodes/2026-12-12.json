@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-12",
+  "title": "Bekken – lørdag 12. desember 2026",
+  "description": "I går var den høyeste spotprisen i Sør-Norge 221,97 øre/kWh, og 100 % av eksporten kom fra vannmagasiner. Sachsen-Anhalts nye landsregering, ledet av AfD, har innført budsjettsperre. En person ble skutt og drept utenfor et islamsk senter i Milwaukee i USA, og Maryland har erklært unntakstilstand etter dataangrep mot offentlige systemer. Barack Obama uttalte seg om regulering av sosiale medier og kunstig intelligens, og Federal Reserve hevet renten med et kvart prosentpoeng. Dessuten: hampbransjen i Kentucky og Stortinget i går, der datasenterforliket ble vedtatt.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 4.21,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-11_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-11_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-11_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-11_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-11_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 11. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Nettoutvekslingen avvek 7,9 % fra Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "16 150",
+            "10 947",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "15 856",
+            "10 882",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "15 257",
+            "10 421",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "15 048",
+            "10 324",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "14 642",
+            "10 003",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "14 744",
+            "10 146",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "15 634",
+            "11 048",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "19 127",
+            "14 658",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "21 804",
+            "17 374",
+            "359",
+            "359"
+          ],
+          [
+            "09",
+            "20 479",
+            "16 262",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "18 335",
+            "14 367",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "16 671",
+            "12 971",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "15 981",
+            "12 476",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "15 613",
+            "12 167",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "16 668",
+            "13 226",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "18 943",
+            "15 394",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "20 534",
+            "16 854",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "21 734",
+            "17 946",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "21 766",
+            "18 026",
+            "334",
+            "334"
+          ],
+          [
+            "19",
+            "21 336",
+            "17 581",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "20 722",
+            "16 712",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "19 746",
+            "15 755",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "20 058",
+            "16 076",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "19 048",
+            "15 162",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "435 896",
+            "336 777",
+            "692",
+            "692"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Sachsen-Anhalt innfører budsjettsperre",
+      "start": 44.6,
+      "sources": [
+        {
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-regierung-finanzminister-kurth,landeshaushalt-haushaltssperre-100.html"
+        },
+        {
+          "name": "Finansdepartementet i Sachsen-Anhalt",
+          "url": "https://mf.sachsen-anhalt.de/news/article/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
+        },
+        {
+          "name": "Ostdeutsche Zeitung",
+          "url": "https://ostdeutsche-zeitung.de/magdeburg/politik/sachsen-anhalt-einstellungsstopp-ausnahmen-referendare-13274"
+        },
+        {
+          "name": "X: @GFreiNews",
+          "url": "https://x.com/GFreiNews/status/2131237549431501116"
+        }
+      ]
+    },
+    {
+      "title": "Skyting utenfor islamsk senter i Milwaukee",
+      "start": 121.51,
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2131551023689093609"
+        }
+      ]
+    },
+    {
+      "title": "Maryland erklærer unntakstilstand etter dataangrep",
+      "start": 183.09,
+      "sources": [
+        {
+          "name": "Guvernøren i Maryland",
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/11/wes-moore-declares-state-of-emergency-in-response-to-ai-cyberattacks-01207252"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+        },
+        {
+          "name": "WBAL",
+          "url": "https://www.wbaltv.com/article/maryland-unemployment-portal-cyberattack-governor-responds/74675403"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2131576938846458318"
+        }
+      ]
+    },
+    {
+      "title": "Obama om regulering av sosiale medier og KI",
+      "start": 239.87,
+      "sources": [
+        {
+          "name": "The Ezra Klein Show",
+          "url": "https://www.youtube.com/watch?v=yIUOejRifIQ"
+        },
+        {
+          "name": "Obama Foundation",
+          "url": "https://bnonews.com/whpool/6p0N18hT"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/6275541-obama-democracy-forum-trust/"
+        }
+      ]
+    },
+    {
+      "title": "Federal Reserve hever renten",
+      "start": 352.02,
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/makro/2026/12/09/8402236/fed-hever-renten-varsler-to-nye-hevinger"
+        },
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/tdn/2026/12/10/06623180/usa-fed-prognoser-peker-mot-to-rentehevinger-i-2027"
+        },
+        {
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/okonomi/i/0vKaro/usas-sentralbank-oeker-styringsrenta"
+        },
+        {
+          "name": "X: @RealPNavarro",
+          "url": "https://x.com/RealPNavarro/status/2131095719415300248"
+        }
+      ]
+    },
+    {
+      "title": "Kentucky lar hampbransjen fortsette",
+      "start": 396.63,
+      "sources": [
+        {
+          "name": "Guvernøren i Kentucky",
+          "url": "https://content.govdelivery.com/accounts/KYGOV/bulletins/43615ae"
+        },
+        {
+          "name": "WLKY",
+          "url": "https://www.wlky.com/article/hemp-ban-kentucky-governor-beshear-executive-order/74680382"
+        },
+        {
+          "name": "WDRB",
+          "url": "https://www.wdrbwave.com/2026/12/11/kentucky-gov-andy-beshear-signs-executive-order-protect-state-hemp-industry-amid-federal-ban/"
+        },
+        {
+          "name": "WKYT",
+          "url": "https://www.wkyt.com/2026/12/11/beshear-signs-executive-order-protect-kentucky-hemp-farmers-federal-regulations/"
+        },
+        {
+          "name": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/kentucky-governor-signs-executive-order-to-keep-hemp-industry-operating-within-state-as-federal-thc-ban-takes-effect/"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/i/status/2131529238343786996"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 433.77,
+      "sources": [
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/dagsorden?moteid=11699"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200424"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200405"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200519"
+        },
+        {
+          "name": "TU",
+          "url": "https://www.tu.no/industri/datasenter-forlik-pa-stortinget-dette-ble-de-enige-om/7191426"
+        },
+        {
+          "name": "Digi",
+          "url": "https://www.digi.no/datasenter/fra-hasteforslag-om-datasenterstans-til-forlik-dette-skjer-na/7191885"
+        },
+        {
+          "name": "Stortinget",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-019/"
+        },
+        {
+          "name": "Regjeringen",
+          "url": "https://www.regjeringen.no/id/PRP202620270012000DDDEPIS"
+        }
+      ]
+    }
+  ]
+}
