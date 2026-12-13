@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-13",
+  "title": "Bekken – søndag 13. desember 2026",
+  "description": "I går, lørdag, var den høyeste spotprisen i Norge 240,35 øre/kWh i Midt-Norge, og 100 % av eksporten kom fra vannmagasiner. Statkraft har stanset arbeidet med Vågfjellet vindkraftverk i Hattfjelldal, og Statnett setter ned eksportkapasiteten på kabelen North Sea Link til Storbritannia. Vadsø kommune i Finnmark står på Robek-listen. BBC har fjernet 110 navn fra listen over journalister som er drept i Gaza, og sangen «Touched by the BBC» har kommet inn på den britiske singellisten. Dessuten: lovforslaget TRACE Act om kinesiske KI-modeller, David Sacks om Anthropic, Dario Amodei om AI-lovgivning, James Hansens analyse av El Niño og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.71,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-12_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-12_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-12_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-12_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-12_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 12. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Nettoutvekslingen avvek 13,5 % fra Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "19 078",
+            "15 084",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "18 740",
+            "14 718",
+            "41",
+            "41"
+          ],
+          [
+            "02",
+            "17 695",
+            "13 753",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "16 528",
+            "12 720",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "16 079",
+            "12 356",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "15 852",
+            "12 065",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "16 172",
+            "12 317",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "18 599",
+            "14 656",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "20 541",
+            "16 696",
+            "856",
+            "856"
+          ],
+          [
+            "09",
+            "20 608",
+            "16 629",
+            "610",
+            "610"
+          ],
+          [
+            "10",
+            "19 767",
+            "15 696",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "18 513",
+            "14 406",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "17 928",
+            "13 801",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "17 815",
+            "13 555",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "18 505",
+            "14 098",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "19 114",
+            "14 488",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "19 841",
+            "15 050",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "19 840",
+            "14 830",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "19 584",
+            "14 484",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "19 278",
+            "14 008",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "18 215",
+            "12 672",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "17 438",
+            "11 718",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "16 917",
+            "10 982",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "16 499",
+            "10 488",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "439 146",
+            "331 268",
+            "1 506",
+            "1 506"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Statkraft stanser vindkraftverk i Hattfjelldal",
+      "start": 37.44,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/statkraft-skrinlegg-vindkraftplanar-i-hattfjelldal-jubel-hos-reindrift-og-naturvernarar-1535829"
+        },
+        {
+          "name": "Helgelendingen",
+          "url": "https://www.helg.no/statkraft-skroter-vindkraftplaner-i-hattfjelldal-det-har-ligget-i-kortene/s/80-24-39972"
+        },
+        {
+          "name": "Naturvernforbundet (NTB)",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19173380/seier-for-natur-og-reindrift-i-hattfjelldal?lang=no"
+        },
+        {
+          "name": "Motvind Norge",
+          "url": "https://www.motvind.org/post/seier-i-hattfjelldal-statkraft-trekker-seg"
+        },
+        {
+          "name": "X: @MotvindN",
+          "url": "https://x.com/i/status/2131373685961355283"
+        }
+      ]
+    },
+    {
+      "title": "Nedsatt eksportkapasitet på North Sea Link",
+      "start": 104.52,
+      "sources": [
+        {
+          "name": "Statnett",
+          "url": "https://www.statnett.no/en/for-stakeholders-in-the-power-industry/news-for-the-power-industry/Reduces-export-capacity-on-the-interconnector-to-Great-Britain/"
+        },
+        {
+          "name": "X: Kathryn Porter",
+          "url": "https://x.com/i/status/2131409425487274377"
+        }
+      ]
+    },
+    {
+      "title": "Vadsø kommune på Robek-listen",
+      "start": 163.59,
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/nyheter/vadso-fikk-bosettingspris-sa-flyttet-90-prosent/s/80-95-100928"
+        },
+        {
+          "name": "NRK Troms og Finnmark",
+          "url": "https://www.nrk.no/tromsogfinnmark/kraftig-reduksjon-i-flyktningtall-gir-millionsmell-for-vadso-1.18067258"
+        },
+        {
+          "name": "IMDi: tilskudd",
+          "url": "https://arkiv.imdi.no/statistikk/K5607/tilskudd"
+        },
+        {
+          "name": "IMDi: anmodning 2027",
+          "url": "https://www.imdi.no/bosetting/bosettingstall/oversikt-over-anmodningen-i-fylkene-2027/"
+        },
+        {
+          "name": "Regjeringen: om Robek",
+          "url": "https://www.regjeringen.no/no/tema/kommuner-og-regioner/kommuneokonomi/robek-2/om-ROBEK/id488944/"
+        },
+        {
+          "name": "X: @JanHerdal",
+          "url": "https://x.com/i/status/2131384928751296986"
+        }
+      ]
+    },
+    {
+      "title": "BBC fjerner navn fra Gaza-listen over drepte journalister",
+      "start": 253.5,
+      "sources": [
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/11/bbc-removes-terrorists-gaza-journalist-list/"
+        },
+        {
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-world/bbc-cuts-gaza-journalist-death-list"
+        },
+        {
+          "name": "Statement",
+          "url": "https://statement.com/1388398/bbc-drops-110-from-gaza-journalist-list"
+        }
+      ]
+    },
+    {
+      "title": "«Touched by the BBC» på den britiske singellisten",
+      "start": 327.36,
+      "sources": [
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/11/bbc-refuses-to-play-anti-bbc-song/"
+        },
+        {
+          "name": "Official Charts",
+          "url": "https://www.officialcharts.com/songs/crewkerne-gazette-touched-by-the-bbc/"
+        }
+      ]
+    },
+    {
+      "title": "TRACE Act og kinesiske KI-modeller",
+      "start": 361.99,
+      "sources": [
+        {
+          "name": "Congress.gov: H.R. 11301",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+        },
+        {
+          "name": "X: @RyanLeeMiniMax",
+          "url": "https://x.com/i/status/2131217573538922671"
+        }
+      ]
+    },
+    {
+      "title": "David Sacks om Anthropic og «regulatory capture»",
+      "start": 421.26,
+      "sources": [
+        {
+          "name": "OfficeChai",
+          "url": "https://officechai.com/ai/anthropic-has-achieved-regulatory-capture-of-us-govt-think-tanks-and-media-former-us-ai-czar-david-sacks/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/top-media-outlets-fail-disclose-bankrolling-ai-reporters"
+        },
+        {
+          "name": "X: @jayplemons",
+          "url": "https://x.com/i/status/2131585698214146296"
+        }
+      ]
+    },
+    {
+      "title": "Dario Amodei om AI-lovgivning",
+      "start": 518.09,
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+        },
+        {
+          "name": "X: @superalesha",
+          "url": "https://x.com/i/status/2131382795482050945"
+        }
+      ]
+    },
+    {
+      "title": "James Hansen: «Denne super-El Niñoen er ikke naturlig»",
+      "start": 555.24,
+      "sources": [
+        {
+          "name": "James Hansen (Substack)",
+          "url": "https://jimehansen.substack.com/p/this-super-el-nino-is-not-natural"
+        },
+        {
+          "name": "Environmental Research Letters",
+          "url": "https://doi.org/10.1088/1748-9326/aec3c1"
+        },
+        {
+          "name": "Journal of Climate",
+          "url": "https://journals.ametsoc.org/view/journals/clim/31/23/jcli-d-18-0159.1.xml"
+        },
+        {
+          "name": "X: @ChrisMartzWX",
+          "url": "https://x.com/i/status/2131439271152087448"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 640.96,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: høringer",
+          "url": "https://data.stortinget.no/eksport/horinger?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: skriftlige spørsmål",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
