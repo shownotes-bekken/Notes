@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-14",
+  "title": "Bekken – mandag 14. desember 2026",
+  "description": "I går, søndag, var den høyeste spotprisen i Norge 219,73 øre/kWh i Sørvest-Norge, og 100 % av eksporten kom fra vannmagasiner. Østerrike har blitt et fristed for ukrainere som er mistenkt eller etterlyst for korrupsjon, og sjefen for Ukrainas medisinske styrker sier at psykiske og nevrologiske lidelser er den vanligste grunnen til at mobiliserte sendes hjem. Erich Vad uttaler seg om krigen i Ukraina, og forskeren Moss Robeson gjennomgår utsagn fra bataljonssjef Andrij Kuprijanov. Dessuten: Gina Raimondo om AI-brikker til Kina, New York Post om Tarbell og TIME, Dario Amodei og hesten Calypso, e-poster om Imran Ahmed og CCDH, Blacklights gjennomgang av tall som ligner tilfeldighetsgeneratorer i forskningsartikler, Casey Handmers søk etter gjenbrukte bilder i Alzheimer-forskning, havvindparkers virkning på hav og vind, kuttene i Volkswagen og Volvo Cars og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.58,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-13_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-13_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-13_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-13_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-13_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 13. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Nettoutvekslingen avvek 5,3 % fra Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "15 047",
+            "9 040",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "14 556",
+            "8 567",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "14 236",
+            "8 228",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "14 133",
+            "8 124",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "14 269",
+            "8 256",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "14 741",
+            "8 771",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "14 847",
+            "9 030",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "15 410",
+            "9 583",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "16 193",
+            "10 383",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "17 604",
+            "11 815",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "18 766",
+            "12 917",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "19 186",
+            "13 307",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "20 176",
+            "14 315",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "21 327",
+            "15 330",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "22 327",
+            "16 236",
+            "483",
+            "483"
+          ],
+          [
+            "15",
+            "23 072",
+            "16 836",
+            "1 142",
+            "1 142"
+          ],
+          [
+            "16",
+            "23 804",
+            "17 522",
+            "1 573",
+            "1 573"
+          ],
+          [
+            "17",
+            "24 659",
+            "18 259",
+            "2 330",
+            "2 330"
+          ],
+          [
+            "18",
+            "24 730",
+            "18 378",
+            "2 287",
+            "2 287"
+          ],
+          [
+            "19",
+            "24 570",
+            "18 296",
+            "2 261",
+            "2 261"
+          ],
+          [
+            "20",
+            "24 080",
+            "17 922",
+            "1 878",
+            "1 878"
+          ],
+          [
+            "21",
+            "22 840",
+            "16 746",
+            "951",
+            "951"
+          ],
+          [
+            "22",
+            "21 528",
+            "15 561",
+            "104",
+            "104"
+          ],
+          [
+            "23",
+            "19 818",
+            "14 216",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "461 916",
+            "317 638",
+            "13 010",
+            "13 010"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Østerrike som fristed for ukrainere mistenkt for korrupsjon",
+      "start": 34.57,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/et-paradis-for-korrupte-ukrainere-1534650"
+        }
+      ]
+    },
+    {
+      "title": "Ukrainas medisinske styrker: hvorfor mobiliserte sendes hjem",
+      "start": 93.45,
+      "sources": [
+        {
+          "name": "Liga.net",
+          "url": "https://news.liga.net/en/politics/news/the-commander-of-the-medical-forces-acknowledged-problems-with-the-medical-examination-commission-and-listed-common-illnesses-among-those-mobilized"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.ua/rubric-society/4193956-u-medsilah-nazvali-tri-oblasti-z-najbilsou-kilkistu-nedoobstezenih-mobilizovanih.html"
+        }
+      ]
+    },
+    {
+      "title": "Erich Vad om krigen i Ukraina",
+      "start": 126.83,
+      "sources": [
+        {
+          "name": "Weltwoche",
+          "url": "https://weltwoche.ch/daily/video/die-deutschen-sind-keine-schweizer-ex-merkel-berater-erich-vad-ueber-selenskyjs-kalkuel-merkels-nein-in-bukarest-und-warum-deutschland-einen-krieg-nicht-ueberleben-wuerde/"
+        }
+      ]
+    },
+    {
+      "title": "Moss Robeson om Azov-sjefen Andrij Kuprijanov",
+      "start": 177.81,
+      "sources": [
+        {
+          "name": "Moss Robeson (Substack)",
+          "url": "https://azovlobby.substack.com/p/i-am-a-nazi-zelensky-is-a-jew-diary"
+        }
+      ]
+    },
+    {
+      "title": "Gina Raimondo om AI-brikker til Kina",
+      "start": 231.34,
+      "sources": [
+        {
+          "name": "ABC News: This Week",
+          "url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731"
+        }
+      ]
+    },
+    {
+      "title": "New York Post om TIME, Tarbell og Anthropic",
+      "start": 287.37,
+      "sources": [
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2026/12/12/us-news/effective-altruism-planted-journalist-behind-times-dario-amodei-person-of-the-year-cover/"
+        }
+      ]
+    },
+    {
+      "title": "Dario Amodei og hesten Calypso",
+      "start": 359.01,
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+        }
+      ]
+    },
+    {
+      "title": "E-poster fra utenriksdepartementet om CCDH",
+      "start": 383.35,
+      "sources": [
+        {
+          "name": "Reclaim The Net: GEC-filene",
+          "url": "https://reclaimthenet.org/gec-files/state1-015297"
+        }
+      ]
+    },
+    {
+      "title": "Blacklight: forskningsdata som ligner tilfeldighetsgeneratorer",
+      "start": 443.47,
+      "sources": [
+        {
+          "name": "Blacklight",
+          "url": "https://blacklight.science/posts/papers-report-rng-data/"
+        }
+      ]
+    },
+    {
+      "title": "Casey Handmer og gjenbrukte bilder i Alzheimer-forskning",
+      "start": 502.62,
+      "sources": [
+        {
+          "name": "Casey Handmer",
+          "url": "https://blog.caseyhandmer.com/2026/12/10/i-found-dozens-of-re-used-images-in-alzheimers-papers/"
+        }
+      ]
+    },
+    {
+      "title": "Havvindparkers virkning på hav og vind",
+      "start": 540.47,
+      "sources": [
+        {
+          "name": "Communications Earth & Environment",
+          "url": "https://www.nature.com/articles/s43247-026-03186-8"
+        },
+        {
+          "name": "Communications Engineering (referanse)",
+          "url": "https://www.nature.com/articles/s44172-026-00684-7_reference.pdf"
+        },
+        {
+          "name": "Sea Letters",
+          "url": "https://sealetters.substack.com/p/climate-impacts-of-large-offshore"
+        }
+      ]
+    },
+    {
+      "title": "Volkswagen og Volvo Cars kutter stillinger",
+      "start": 599.67,
+      "sources": [
+        {
+          "name": "Volkswagen Group",
+          "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-nine-month-results-underline-urgent-need-for-action-20799"
+        },
+        {
+          "name": "Volvo Cars",
+          "url": "https://www.volvocars.com/intl/media/press-releases/4291EEEC7003CDC6/"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 658.35,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: høringer",
+          "url": "https://data.stortinget.no/eksport/horinger?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: skriftlige spørsmål",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
