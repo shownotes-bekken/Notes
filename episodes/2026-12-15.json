@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-15",
+  "title": "Bekken – tirsdag 15. desember 2026",
+  "description": "I går, mandag, var den høyeste spotprisen i Norge 269,13 øre/kWh i Midt-Norge, og 100 % av eksporten kom fra vannmagasiner. En mann i førtiårene er siktet for drapet på en mann i sekstiårene i Sveio og ble pågrepet i Tysvær. Politiet har ikke navngitt noen av dem, men ifølge Uten Filter og iNyheter heter den siktede Baciu Cosmin, og ifølge iNyheter var den avdøde Leif Tore Haukås, medlem av kommunestyret i Sveio for Fremskrittspartiet. Dessuten: Bane Nor og forlikene om signalsystemet ERTMS, NVEs anslag for nettleien, Stegra-byggeplassen i Boden, EU-sanksjoner mot russisk påvirkning, nedbetalingen av NextGenerationEU, interne møtereferater fra CCDH, angrepet på det islamske senteret i Milwaukee, Sky News om britisk eksport av AI-utstyr til Hongkong, et gammelt BBC-notat om Peter Mandelson, studier om varme- og kulde-dødsfall, flom og grønnere jord, ACT-tall for amerikanske avgangselever og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.49,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-14_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-14_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-14_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-14_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-14_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 14. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Nettoutvekslingen avvek 9,6 % fra Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "19 109",
+            "13 759",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "18 410",
+            "13 171",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "17 656",
+            "12 519",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "17 374",
+            "12 365",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "17 046",
+            "12 075",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "17 786",
+            "12 771",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "21 615",
+            "16 374",
+            "995",
+            "995"
+          ],
+          [
+            "07",
+            "26 314",
+            "20 338",
+            "4 097",
+            "4 097"
+          ],
+          [
+            "08",
+            "26 442",
+            "20 408",
+            "3 759",
+            "3 759"
+          ],
+          [
+            "09",
+            "26 024",
+            "20 001",
+            "3 273",
+            "3 273"
+          ],
+          [
+            "10",
+            "25 966",
+            "19 883",
+            "3 277",
+            "3 277"
+          ],
+          [
+            "11",
+            "26 006",
+            "19 791",
+            "3 496",
+            "3 496"
+          ],
+          [
+            "12",
+            "26 505",
+            "19 938",
+            "4 076",
+            "4 076"
+          ],
+          [
+            "13",
+            "26 174",
+            "19 565",
+            "3 812",
+            "3 812"
+          ],
+          [
+            "14",
+            "25 628",
+            "19 068",
+            "3 597",
+            "3 597"
+          ],
+          [
+            "15",
+            "25 956",
+            "19 292",
+            "3 619",
+            "3 619"
+          ],
+          [
+            "16",
+            "26 117",
+            "19 321",
+            "3 516",
+            "3 516"
+          ],
+          [
+            "17",
+            "26 596",
+            "19 726",
+            "4 227",
+            "4 227"
+          ],
+          [
+            "18",
+            "24 793",
+            "17 948",
+            "3 175",
+            "3 175"
+          ],
+          [
+            "19",
+            "23 492",
+            "16 757",
+            "2 489",
+            "2 489"
+          ],
+          [
+            "20",
+            "21 195",
+            "14 722",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "19 331",
+            "12 945",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "18 148",
+            "11 945",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "17 378",
+            "11 564",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "541 061",
+            "396 247",
+            "47 407",
+            "47 407"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Drapssaken i Sveio",
+      "start": 35.99,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/drapet-i-sveio-mann-pagrepet-i-tysvar-1535909"
+        },
+        {
+          "name": "VG: Drapssiktet pågrepet",
+          "url": "https://www.vg.no/nyheter/i/wd8e8G/drapssiktet-paagrepet"
+        },
+        {
+          "name": "VG: Overnattet i arresten forrige uke",
+          "url": "https://www.vg.no/nyheter/i/AR3l0E/sveio-drapet-overnattet-i-arresten-forrige-uke"
+        },
+        {
+          "name": "Dagsavisen (NTB)",
+          "url": "https://www.dagsavisen.no/nyheter/sveio-drapet-etterlyst-mann-pagrepet-i-tysvaer/10683550"
+        },
+        {
+          "name": "iNyheter",
+          "url": "https://inyheter.no/14/12/2026/frp-politiker-leif-tore-haukas-drept-i-sveio/"
+        },
+        {
+          "name": "Uten Filter",
+          "url": "https://www.utenfilter.no/2026/12/14/muslimske-baciu-cosmin-pagrepet-etter-sveio-drapet/"
+        }
+      ]
+    },
+    {
+      "title": "Bane Nor og forlikene om signalsystemet ERTMS",
+      "start": 139.33,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/milliardprosjektet-som-sporet-av-bane-nor-inngikk-hemmelige-forlik-med-alle-hovedleverandorene-1531648"
+        }
+      ]
+    },
+    {
+      "title": "Nettleien øker, og Norgespris foreslås økt",
+      "start": 181.55,
+      "sources": [
+        {
+          "name": "NVE/NTB: Nettleien vil øke betydelig i årene fremover",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19174777/nettleien-vil-oke-betydelig-i-arene-fremover?lang=no&publisherId=89280"
+        }
+      ]
+    },
+    {
+      "title": "Stegra-byggeplassen i Boden",
+      "start": 222.6,
+      "sources": [
+        {
+          "name": "Affärsvärlden",
+          "url": "https://www.affarsvarlden.se/artikel/stegra-kallor-larmar-dysfunktionell-arbetsplats"
+        }
+      ]
+    },
+    {
+      "title": "EU-sanksjoner mot russisk påvirkning og desinformasjon",
+      "start": 262.0,
+      "sources": [
+        {
+          "name": "Rådet for EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+        }
+      ]
+    },
+    {
+      "title": "NextGenerationEU og nedbetalingen",
+      "start": 301.4,
+      "sources": [
+        {
+          "name": "Europakommisjonen: NextGenerationEU",
+          "url": "https://commission.europa.eu/strategy-and-policy/eu-budget/eu-borrower-investor-relations/nextgenerationeu_en"
+        },
+        {
+          "name": "Europakommisjonen: spørsmål og svar om neste langtidsbudsjett",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_25_1848"
+        }
+      ]
+    },
+    {
+      "title": "Interne møtereferater fra CCDH",
+      "start": 330.62,
+      "sources": [
+        {
+          "name": "Children's Health Defense",
+          "url": "https://childrenshealthdefense.org/defender/group-behind-disinformation-dozen-kill-musks-twitter-black-ops-rfk-jr/"
+        }
+      ]
+    },
+    {
+      "title": "Angrepet på det islamske senteret i Milwaukee",
+      "start": 372.74,
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+        },
+        {
+          "name": "CBS 58",
+          "url": "https://www.cbs58.com/news/source-several-volunteer-armed-guards-at-mosque-during-islamic-dawah-center-shooting-volunteer-guard-and-shot-and-killed-shooting-suspect"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+        }
+      ]
+    },
+    {
+      "title": "Sky News om britisk eksport av AI-utstyr til Hongkong",
+      "start": 406.55,
+      "sources": [
+        {
+          "name": "Resultsense (om Sky News-analysen)",
+          "url": "https://www.resultsense.com/news/2026-12-11-uk-ai-chip-exports-hong-kong-sky-analysis/"
+        }
+      ]
+    },
+    {
+      "title": "BBC-notatet om Peter Mandelson fra 1998",
+      "start": 439.92,
+      "sources": [
+        {
+          "name": "The Independent, 31. oktober 1998",
+          "url": "https://www.independent.co.uk/news/mandelson-claim-banned-on-bbc-1181648.html"
+        }
+      ]
+    },
+    {
+      "title": "Varme- og kulde-dødsfall i Europa: Nature Health og Lomborg",
+      "start": 469.52,
+      "sources": [
+        {
+          "name": "Nature Health",
+          "url": "https://www.nature.com/articles/s44360-026-00209-8"
+        },
+        {
+          "name": "Lomborg i Risk Analysis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835479/"
+        }
+      ]
+    },
+    {
+      "title": "Lomborg og PNAS-studien om flom",
+      "start": 510.36,
+      "sources": [
+        {
+          "name": "PNAS",
+          "url": "https://doi.org/10.1073/pnas.2627100123"
+        }
+      ]
+    },
+    {
+      "title": "Jorda blir grønnere: Nature Climate Change",
+      "start": 538.24,
+      "sources": [
+        {
+          "name": "Nature Climate Change (Zhu m.fl., 2016)",
+          "url": "https://www.nature.com/articles/nclimate3004"
+        }
+      ]
+    },
+    {
+      "title": "ACT: avgangskullets beredskap for høyere utdanning",
+      "start": 564.11,
+      "sources": [
+        {
+          "name": "ACT: 2026 Graduating Class",
+          "url": "https://www.act.org/content/act/en/newsroom/newsroom-archive/act-2026-graduating-class-data-10142026.html"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 587.09,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200439)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200439"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200440)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200440"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200441)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200441"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200450)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200450"
+        }
+      ]
+    }
+  ]
+}
