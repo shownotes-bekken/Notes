@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-16",
+  "title": "Bekken – onsdag 16. desember 2026",
+  "description": "Kurser og Oljefondet kl. 06. I går, tirsdag, var den høyeste spotprisen i Norge 208,10 øre/kWh i Sørvest-Norge, og Norge eksporterte ikke strøm. Nettavisen skriver om olje og gass ved iskantsonen i Barentshavet, som ifølge Rystad Energy kan inneholde rundt 2,7 milliarder fat. Dessuten: effekten av årets influensavaksine, EU-landenes ja til Teslas førerstøttesystem, Mark Carney og Putin på G20-toppmøtet og hendelser i oppløpet til invasjonen av Ukraina, Trump og Zelenskyj etter toppmøtet, en ukrainsk mann pågrepet i Burgas i Bulgaria, åtte menn siktet i London i Ontario, siktelsen mot en grensepolitiagent for drapet på Alex Pretti i Minneapolis, prøveløslatelser i Virginia og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Kurser og Oljefondet",
+      "start": 4.86,
+      "sources": [
+        {
+          "name": "Yahoo Finance (USD/NOK, USD/SEK)",
+          "url": "https://finance.yahoo.com/quote/USDNOK=X"
+        },
+        {
+          "name": "CoinGecko (bitcoin)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "name": "Norges Bank Investment Management (Oljefondet)",
+          "url": "https://www.nbim.no/no/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 27.53,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-15_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-15_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-15_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-15_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-15_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 15. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Norge eksporterte ikke strøm 15. desember; Statnett viser netto import. Nettoutvekslingen avvek 5,6 % fra Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "16 233",
+            "10 652",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "15 302",
+            "9 847",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "14 431",
+            "9 141",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 604",
+            "8 324",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "13 089",
+            "7 913",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 111",
+            "7 846",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "15 031",
+            "9 581",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "17 807",
+            "12 296",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "20 223",
+            "14 405",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "19 905",
+            "14 118",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "18 536",
+            "12 809",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "17 114",
+            "11 351",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "16 137",
+            "10 395",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "15 464",
+            "9 645",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "16 516",
+            "10 626",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "18 098",
+            "12 234",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "19 560",
+            "13 458",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "19 088",
+            "12 778",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "18 994",
+            "12 586",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "17 807",
+            "11 478",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "16 975",
+            "10 569",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "15 284",
+            "8 934",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "14 439",
+            "8 345",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "13 940",
+            "8 333",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "396 688",
+            "257 663",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Olje og gass ved iskantsonen i Barentshavet",
+      "start": 50.2,
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/okonomi/olje-og-gass-ved-iskanten-verdt-2300-milliarder-det-er-galskap/s/80-95-336608"
+        }
+      ]
+    },
+    {
+      "title": "Effekten av årets influensavaksine",
+      "start": 100.18,
+      "sources": [
+        {
+          "name": "Folkehelseinstituttet: influensavaksine",
+          "url": "https://www.fhi.no/va/voksenvaksinasjon/vaksiner-mot-sykdommene-a-a/vaksiner-i-voksenvaksinasjonsprogrammet/influensavaksine/"
+        },
+        {
+          "name": "Folkehelseinstituttet: sesongvurdering 3. desember",
+          "url": "https://www.fhi.no/publ/2026/utsikter-for-luftveisvirus-sesongen-2026-27-influensa-covid-19-og-rs-virusinfeksjoner/"
+        },
+        {
+          "name": "UKHSA: Flu vaccine effectiveness this winter",
+          "url": "https://ukhsa.blog.gov.uk/2026/12/10/flu-vaccine-effectiveness-this-winter-what-the-early-figures-show/"
+        },
+        {
+          "name": "SVT",
+          "url": "https://www.svt.se/nyheter/inrikes/samre-influensavaccin-an-vantat-oroar-folkhalsomyndigheten"
+        },
+        {
+          "name": "ABC Nyheter",
+          "url": "https://www.abcnyheter.no/nyheter/influensavaksinen-beskytter-darligere-enn-ventet/1762826"
+        }
+      ]
+    },
+    {
+      "title": "EU åpner for godkjenning av Teslas førerstøttesystem",
+      "start": 156.12,
+      "sources": [
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/128793/6"
+        }
+      ]
+    },
+    {
+      "title": "Carney og Putin på G20-toppmøtet, og opptakten til invasjonen av Ukraina",
+      "start": 201.29,
+      "sources": [
+        {
+          "name": "iPolitics",
+          "url": "https://www.ipolitics.ca/2026/12/14/g20-summit-carney-lays-out-demand-for-putin-to-respect-un-charter/"
+        },
+        {
+          "name": "The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/politics/article-mark-carney-vladimir-putin-g20-summit-russia-war-in-ukraine/"
+        },
+        {
+          "name": "Sir Oliver Pollock på X",
+          "url": "https://x.com/sircensorlot/status/2132836288474550460"
+        }
+      ]
+    },
+    {
+      "title": "Trump og Zelenskyj etter G20-toppmøtet",
+      "start": 343.27,
+      "sources": [
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/"
+        },
+        {
+          "name": "Fox News (om Reuters-intervjuet)",
+          "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election"
+        }
+      ]
+    },
+    {
+      "title": "Ukrainsk mann pågrepet i Burgas i Bulgaria",
+      "start": 380.43,
+      "sources": [
+        {
+          "name": "BNT",
+          "url": "https://bntnews.bg/news/ministry-of-interior-and-the-state-agency-for-national-security-detain-24-year-old-ukrainian-national-over-suspected-sab-1427553news.html"
+        }
+      ]
+    },
+    {
+      "title": "Åtte menn siktet i London, Ontario",
+      "start": 418.68,
+      "sources": [
+        {
+          "name": "London Police Service",
+          "url": "https://www.londonpolice.ca/news/posts/eight-men-charged-in-human-trafficking-investigation/"
+        }
+      ]
+    },
+    {
+      "title": "Grensepolitiagent siktet for drapet på Alex Pretti i Minneapolis",
+      "start": 443.2,
+      "sources": [
+        {
+          "name": "Hennepin County Attorney",
+          "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+        }
+      ]
+    },
+    {
+      "title": "Prøveløslatelser i Virginia",
+      "start": 470.21,
+      "sources": [
+        {
+          "name": "WJLA",
+          "url": "https://wjla.com/news/local/virginia-parole-board-felon-early-releases-crime-state-prison-granted-spanberger-youngkin-governor"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 510.71,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200442)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200442"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200447)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200447"
+        },
+        {
+          "name": "Stortinget: referat 15. desember",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2026-2027/refs-202627-12-15"
+        },
+        {
+          "name": "Stortinget: Innst. 11 S",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-011s/"
+        }
+      ]
+    }
+  ]
+}
