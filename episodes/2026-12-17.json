@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-17",
+  "title": "Bekken – torsdag 17. desember 2026",
+  "description": "I går, onsdag, var den høyeste spotprisen i Norge 203,34 øre/kWh i Øst-Norge, og Norge eksporterte ikke strøm. Fremskrittspartiet får 35,1 prosent i Norstats desembermåling, det høyeste Norstat noen gang har målt for partiet. Dessuten: Politihøgskolen gjennomgår opptakskravene til politiutdanningen, Statkraft og Hafslund kritiserer Statnetts kutt i eksportkapasiteten på strømkabelen North Sea Link, Fornebubanen får kritikk for bruk av hjemmekontor, Friedrich Merz kaller nedleggelsen av Tysklands atomkraftverk en bemerkelsesverdig ødeleggelse av økonomiske verdier og vil satse på fusjonskraft, Melania Trump lanserer et utdanningsinitiativ om atomkraft sammen med IAEA, granskingen av overgrepsgjengene i England og Wales har startet sine høringer, Representantenes hus stemte ned et krav om vandelssjekk av de ansatte, nobelprisvinner David Baker beklager feil i en artikkel i Nature, og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.9,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-16_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-16_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-16_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-16_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-16_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 16. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Norge eksporterte ikke strøm 16. desember; Statnett viser netto import.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "13 502",
+            "8 153",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "13 112",
+            "7 691",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "12 931",
+            "7 288",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 516",
+            "7 738",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "13 220",
+            "7 358",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 020",
+            "7 141",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "14 094",
+            "7 987",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "16 091",
+            "9 986",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "17 015",
+            "10 878",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "16 998",
+            "11 012",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "16 563",
+            "10 632",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "16 624",
+            "10 668",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "15 448",
+            "9 660",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "15 272",
+            "9 546",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "15 393",
+            "9 665",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "16 628",
+            "11 020",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "17 337",
+            "11 658",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "17 875",
+            "12 254",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "17 518",
+            "12 027",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "16 534",
+            "11 188",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "15 637",
+            "10 386",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "15 298",
+            "10 273",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "14 821",
+            "9 952",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "14 333",
+            "9 601",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "368 778",
+            "233 762",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Norstats desembermåling: Frp 35,1 prosent",
+      "start": 27.44,
+      "sources": [
+        {
+          "name": "NRK",
+          "url": "https://www.nrk.no/artikkel/ny-styringssmekk-for-store-under-symbolsk-grense-1536011"
+        },
+        {
+          "name": "Vårt Land",
+          "url": "https://www.vl.no/nyheter/arets-siste-maling-roper-symboltunge-endringer-i-2026/10683859"
+        },
+        {
+          "name": "Poll of polls",
+          "url": "https://www.pollofpolls.no/?cmd=Maling&gallupid=5758"
+        }
+      ]
+    },
+    {
+      "title": "Politihøgskolen gjennomgår opptakskravene",
+      "start": 61.2,
+      "sources": [
+        {
+          "name": "Khrono",
+          "url": "https://www.khrono.no/politihogskolen-vil-ha-flere-med-minoritetsbakgrunn-kvoter-kan-vaere-et-alternativ/1106788"
+        },
+        {
+          "name": "Politihøgskolen",
+          "url": "https://www.politihogskolen.no/nyheter/skal-gjennomga-opptaket.html"
+        }
+      ]
+    },
+    {
+      "title": "Statkraft og Hafslund kritiserer kuttet på North Sea Link",
+      "start": 126.1,
+      "sources": [
+        {
+          "name": "EnergiWatch",
+          "url": "https://energiwatch.no/nyheter/nett_teknologi/article19926691.ece"
+        },
+        {
+          "name": "EnergyWatch",
+          "url": "https://energywatch.com/EnergyNews/grid/article19929623.ece"
+        },
+        {
+          "name": "Statnett",
+          "url": "https://www.statnett.no/for-aktorer-i-kraftbransjen/nyhetsarkiv/setter-ned-eksportkapasiteten-pa-kabelforbindelsen-til-storbritannia/"
+        }
+      ]
+    },
+    {
+      "title": "Fornebubanen og bruk av hjemmekontor",
+      "start": 176.48,
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "url": "https://www.finansavisen.no/bygg-og-anlegg/2026/12/13/8402753/hjemmekontor-kostet-200-mill.-slo-alarm-fortsatte-i-stor-stil"
+        },
+        {
+          "name": "Teknisk Ukeblad",
+          "url": "https://www.tu.no/samferdsel/ineffektive-hjemmekontor-kan-ha-kostet-fornebubanen-200-millioner/7194139"
+        }
+      ]
+    },
+    {
+      "title": "Merz om atomkraft og fusjon på G20-toppmøtet",
+      "start": 236.88,
+      "sources": [
+        {
+          "name": "dpa via Yahoo",
+          "url": "https://de.finance.yahoo.com/nachrichten/g20-gipfel-merz-will-kernfusion-181042615.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/trump-windkraft-deutschland-merkel-merz-atomausstieg-g20-10705917"
+        },
+        {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/usa-news/merz-says-germany-aims-to-build-worlds-first-fusion-power-plant-says-nuclear-exit-cannot-be-reversed/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+        }
+      ]
+    },
+    {
+      "title": "Melania Trump og IAEA: utdanningsinitiativ om atomkraft",
+      "start": 304.03,
+      "sources": [
+        {
+          "name": "Det hvite hus",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/"
+        },
+        {
+          "name": "World Nuclear News",
+          "url": "https://world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students"
+        }
+      ]
+    },
+    {
+      "title": "Granskingen av overgrepsgjengene i England og Wales",
+      "start": 343.9,
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm0rkl178540o"
+        }
+      ]
+    },
+    {
+      "title": "Representantenes hus stemte ned krav om vandelssjekk",
+      "start": 409.43,
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/house/6283177-house-rejects-measure-to-require-staffer-background-checks-foreign-ties-disclosure/"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/house-rejects-background-check-staff-mandate"
+        },
+        {
+          "name": "Congress.gov: H.Res.1696",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
+        }
+      ]
+    },
+    {
+      "title": "David Baker beklager feil i Nature-artikkel",
+      "start": 459.51,
+      "sources": [
+        {
+          "name": "Institute for Protein Design, University of Washington",
+          "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+        },
+        {
+          "name": "GeekWire",
+          "url": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 518.83,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: Innst. 111 S (Nobelkomiteen)",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-111s/?all=true"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200446)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200446"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200444)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200444"
+        },
+        {
+          "name": "Reuters via Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/norways-parliament-formally-ousts-head-of-nobel-peace-prize-body"
+        }
+      ]
+    }
+  ]
+}
