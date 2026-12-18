@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-18",
+  "title": "Bekken – fredag 18. desember 2026",
+  "description": "I går, torsdag, var den høyeste spotprisen i Norge 218,62 øre/kWh i Sør-Norge, og magasinfyllingen i Sørvest-Norge (NO2) er nede i 45,0 prosent. Regjeringen har foreslått å forby fossil gass til oppvarming i fjøs og veksthus fra 2028. Dessuten: Gates-stiftelsen har finansiert britiske medier etter nedbyggingen av USAID, Kongressen overprøvde Trumps veto mot en ny Epstein-lov, en senatshøring tok opp korona-vaksiner, ivermektin og meslingtall, Storbritannia vil innføre en tvungen medieavgift på 150 pund for alle husstander, statsminister Andy Burnham vil avskaffe Overhuset innen 2030, Sachsen-Anhalt vedtok å be om oppsigelse av medie-statsavtalene for allmennkringkastingen, Nederland deltar i det hemmelige cybernettverket «Legoland» mot Russland, Science Audit har registrert over 12 500 omstridte forskningsartikler på tretti dager, og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 4.25,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-17_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-17_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-17_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-17_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-17_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 17. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "14 011",
+            "9 280",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "13 839",
+            "9 225",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "13 478",
+            "9 020",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 130",
+            "8 793",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "12 837",
+            "8 644",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 178",
+            "9 034",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "15 680",
+            "11 420",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "18 330",
+            "13 917",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "19 809",
+            "15 301",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "19 320",
+            "14 882",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "19 219",
+            "14 684",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "18 947",
+            "14 329",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "18 730",
+            "14 165",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "19 403",
+            "14 828",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "22 039",
+            "17 300",
+            "1 954",
+            "1 954"
+          ],
+          [
+            "15",
+            "24 075",
+            "19 174",
+            "3 825",
+            "3 825"
+          ],
+          [
+            "16",
+            "24 628",
+            "19 447",
+            "3 994",
+            "3 994"
+          ],
+          [
+            "17",
+            "24 481",
+            "19 046",
+            "3 940",
+            "3 940"
+          ],
+          [
+            "18",
+            "24 179",
+            "18 601",
+            "3 911",
+            "3 911"
+          ],
+          [
+            "19",
+            "23 048",
+            "17 330",
+            "3 277",
+            "3 277"
+          ],
+          [
+            "20",
+            "21 836",
+            "16 047",
+            "1 707",
+            "1 707"
+          ],
+          [
+            "21",
+            "20 385",
+            "14 743",
+            "275",
+            "275"
+          ],
+          [
+            "22",
+            "18 778",
+            "13 156",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "17 015",
+            "11 527",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "450 375",
+            "333 896",
+            "22 883",
+            "22 883"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Rekordlav magasinfylling i NO2 og høyeste strømpriser i Nord-Europa",
+      "start": 38.7,
+      "sources": [
+        {
+          "name": "NVE: magasinstatistikk",
+          "url": "https://www.nve.no/energi/analyser-og-statistikk/magasinstatistikk/"
+        },
+        {
+          "name": "Nord Pool: day-ahead prices",
+          "url": "https://data.nordpoolgroup.com/auction/day-ahead/prices"
+        }
+      ]
+    },
+    {
+      "title": "Forslag om forbud mot fossil gass i fjøs og veksthus",
+      "start": 88.06,
+      "sources": [
+        {
+          "name": "Nationen: Tyske fjøs skal varmes opp av norsk gass",
+          "url": "https://www.nationen.no/tyske-fjos-skal-varmes-opp-av-norsk-gass-vil-forby-det-samme-i-norge/s/80-148-86201"
+        },
+        {
+          "name": "Nationen: Forbud mot gass til oppvarming",
+          "url": "https://www.nationen.no/forbud-mot-gass-til-oppvarming-bonden-kan-fa-regning-pa-14-millioner/s/80-148-91910"
+        },
+        {
+          "name": "Norsk Fjørfelag",
+          "url": "https://nfl.no/2026/12/06/nytt-forbud-kan-koste-eirik-voll-14-millioner-dette-er-seigpining/"
+        },
+        {
+          "name": "Bondebladet",
+          "url": "https://www.bondebladet.no/foreslar-forbud-mot-gassfyring-frykter-milliardregning-for-kyllingbonder/s/80-150-24010"
+        },
+        {
+          "name": "Statsforvalteren i Rogaland",
+          "url": "https://www.statsforvalteren.no/nn/rogaland/naringorganisasjon/landbruksforetak/nyheiter/2026/10/tilrar-meir-tid-til-utfasing-av-fossil-gass-i-landbruksbygg/"
+        }
+      ]
+    },
+    {
+      "title": "Gates-stiftelsens finansiering av britiske medier",
+      "start": 131.2,
+      "sources": [
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/elon-musk-bill-gates-aid-cuts-deaths-b3096817.html"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/fox-news-tech/gates-musk-feud-erupts-doge-cuts-usaid-media-funding"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2026/12/07/business/gates-foundation-takes-heat-from-critics-including-bill-ackman-for-funding-media-like-npr-cnn/"
+        }
+      ]
+    },
+    {
+      "title": "Trumps veto mot ny Epstein-lov overprøvd av Kongressen",
+      "start": 193.38,
+      "sources": [
+        {
+          "name": "Det hvite hus",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        },
+        {
+          "name": "Congress.gov: H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        }
+      ]
+    },
+    {
+      "title": "Senatshøring om korona-vaksiner, ivermektin og meslingtall",
+      "start": 242.61,
+      "sources": [
+        {
+          "name": "U.S. Senate HSGAC: høring 15.12.2026",
+          "url": "https://www.hsgac.senate.gov/subcommittees/investigations/hearings/medical-freedom-how-we-lost-it-and-how-to-reclaim-it/"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: ny tvungen medieavgift på 150 pund",
+      "start": 314.61,
+      "sources": [
+        {
+          "name": "GOV.UK: BBC Royal Charter Review White Paper",
+          "url": "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cq782p35yp4ko"
+        }
+      ]
+    },
+    {
+      "title": "Andy Burnham vil avskaffe Overhuset innen 2030",
+      "start": 366.11,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+        }
+      ]
+    },
+    {
+      "title": "Sachsen-Anhalt vedtar oppsigelse av medie-statsavtalene",
+      "start": 409.56,
+      "sources": [
+        {
+          "name": "Landtag Sachsen-Anhalt",
+          "url": "https://www.landtag.sachsen-anhalt.de/artikel/rundfunkstaatsvertraege-werden-ende-2029-gekuendigt"
+        },
+        {
+          "name": "Tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+        }
+      ]
+    },
+    {
+      "title": "Nederland og det hemmelige cybernettverket «Legoland»",
+      "start": 450.82,
+      "sources": [
+        {
+          "name": "NOS: Volkskrant-avsløringen",
+          "url": "https://nos.nl/artikel/2644036-volkskrant-nederland-voert-met-andere-landen-online-sabotageacties-uit-tegen-rusland"
+        },
+        {
+          "name": "DutchNews",
+          "url": "https://www.dutchnews.nl/2026/12/yesilgoz-dismisses-russian-warmongering-claims/"
+        },
+        {
+          "name": "NOS: Yeşilgöz over Russische verwijten",
+          "url": "https://nos.nl/artikel/2644232-yesilgoz-over-russische-verwijten-wij-zijn-geen-makke-lammetjes"
+        }
+      ]
+    },
+    {
+      "title": "Science Audit: omstridte forskningsartikler",
+      "start": 503.67,
+      "sources": [
+        {
+          "name": "Science Audit",
+          "url": "https://scienceaudit.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 539.79,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: dagsorden (møte 11703)",
+          "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Dagsorden/Dagsorden/?meid=11703"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200443)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200443"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200445)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200445"
+        }
+      ]
+    }
+  ]
+}
