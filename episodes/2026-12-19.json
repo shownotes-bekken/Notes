@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-19",
+  "title": "Bekken – lørdag 19. desember 2026",
+  "description": "I går, fredag, var den høyeste spotprisen i Norge 196,14 øre/kWh i Sør-Norge, og Norge eksporterte ikke strøm. Det rødgrønne budsjettforliket for 2027 gjør at 650 000 nordmenn mister det foreslåtte kuttet i marginalskatten, og Enova tildeler 1,35 milliarder kroner til seks nullutslippsskip. Dessuten: 23,7 prosent av norsk bistand i 2021–2025 ble utbetalt i desember, britiske varslere slår alarm om strømnettoperatøren NESO, Tysklands forbundsråd vil utrede tiltak mot AfD, Ukrainas riksadvokatembete blokkerte rettsanmodninger om svindel-callsentre, FNs generalforsamling vedtok Russlands resolusjon mot glorifisering av nazisme med 123 mot 52 stemmer, SpaceX-aksjer deles ut til amerikanske barn via Trump Accounts, USA varsler våpensalg til Israel for rundt sju milliarder dollar, debatt om El Niño i Stillehavet, og Stortinget i går.",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris",
+      "start": 3.04,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-18_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 18. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "15 790",
+            "10 370",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "14 916",
+            "9 525",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "13 455",
+            "8 025",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 062",
+            "7 494",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "13 052",
+            "7 303",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 194",
+            "7 430",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "14 454",
+            "8 724",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "17 731",
+            "11 946",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "18 995",
+            "13 277",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "18 748",
+            "12 997",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "18 720",
+            "12 406",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "17 983",
+            "11 556",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "17 754",
+            "11 443",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "17 755",
+            "11 391",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "18 012",
+            "11 506",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "18 991",
+            "12 394",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "19 245",
+            "12 560",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "19 169",
+            "12 622",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "19 099",
+            "12 585",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "17 756",
+            "11 140",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "16 712",
+            "10 042",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "15 273",
+            "8 729",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "14 700",
+            "8 200",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "13 828",
+            "7 389",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "398 396",
+            "251 054",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Budsjettforliket: 650 000 mister skattekutt og debatt om boligskatt",
+      "start": 26.31,
+      "sources": [
+        {
+          "name": "Finansavisen: Rødgrønt budsjettforlik – 650.000 personer mistet skattekutt",
+          "url": "https://www.finansavisen.no/politikk/2026/12/16/8403585/rodgront-budsjettforlik-650.000-personer-mistet-skattekutt"
+        },
+        {
+          "name": "Finansavisen: Skattekommisjonen – full forvirring om boligbeskatning",
+          "url": "https://www.finansavisen.no/skatt/2026/06/24/8361028/skattekommisjonen-full-forvirring-om-boligbeskatning"
+        }
+      ]
+    },
+    {
+      "title": "Enova gir 1,35 milliarder kroner til seks nullutslippsskip",
+      "start": 96.52,
+      "sources": [
+        {
+          "name": "Enova / NTB: Mulig gjennombrudd for utslippsfrie hydrogen- og ammoniakkskip",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19181615/mulig-gjennombrudd-for-utslippsfrie-hydrogen-og-ammoniakkskip?lang=no"
+        }
+      ]
+    },
+    {
+      "title": "23,7 prosent av norsk bistand utbetalt i desember",
+      "start": 167.42,
+      "sources": [
+        {
+          "name": "Benjamin Bringsås på X (gjennomgang av UD-utbetalinger 2021–2025)",
+          "url": "https://x.com/benjabrin/status/2133876188984521163"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: Varslere slår alarm om strømnettoperatøren NESO",
+      "start": 199.7,
+      "sources": [
+        {
+          "name": "Andrew Bowie MP på X",
+          "url": "https://x.com/AndrewBowie_MP/status/2133472278545637499"
+        },
+        {
+          "name": "The Telegraph: Scandal-hit grid operator axes bosses' bonuses",
+          "url": "https://www.telegraph.co.uk/business/2026/12/16/scandal-hit-grid-operator-axes-bosses-bonuses/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o"
+        }
+      ]
+    },
+    {
+      "title": "Tyskland: Forbundsrådet stemmer for arbeidsgruppe om AfD-forbud",
+      "start": 251.32,
+      "sources": [
+        {
+          "name": "Tagesschau: Bundesrat stimmt für Prüfung von AfD-Verbotsverfahren",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
+        }
+      ]
+    },
+    {
+      "title": "Ukraina: Riksadvokatembetet blokkerte rettsanmodninger om svindel-callsentre",
+      "start": 318.84,
+      "sources": [
+        {
+          "name": "Quartz / CNN: Ukraine prosecutor office blocked scam center requests",
+          "url": "https://qz.com/ukraine-prosecutor-office-blocked-scam-center-requests-121726"
+        },
+        {
+          "name": "CNN Español",
+          "url": "https://cnnespanol.cnn.com/2026/12/17/"
+        }
+      ]
+    },
+    {
+      "title": "FN: Generalforsamlingen vedtar Russlands resolusjon mot glorifisering av nazisme",
+      "start": 381.31,
+      "sources": [
+        {
+          "name": "UN Meetings Coverage GA/12828",
+          "url": "https://press.un.org/en/2026/ga12828.doc.htm"
+        }
+      ]
+    },
+    {
+      "title": "USA: SpaceX-aksjer til amerikanske barn gjennom Trump Accounts",
+      "start": 441.94,
+      "sources": [
+        {
+          "name": "CNBC: Trump Accounts – SpaceX shares",
+          "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html"
+        }
+      ]
+    },
+    {
+      "title": "USA varsler våpensalg til Israel for rundt sju milliarder dollar",
+      "start": 480.85,
+      "sources": [
+        {
+          "name": "Al-Monitor / The New York Times: Trump administration moved to send $7 billion arms to Israel",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/trumps-7-billion-israel-arms-push-packs-40000-bombs-20000-warheads-and-1-billion-in-missiles-despite-congressional-objections/articleshow/136867397.cms"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-918679"
+        }
+      ]
+    },
+    {
+      "title": "Klimadebatt om sterk El Niño i Stillehavet",
+      "start": 520.85,
+      "sources": [
+        {
+          "name": "Chris Martz på X (ENSO-indeks 1850–2026)",
+          "url": "https://x.com/ChrisMartzWX/status/2133216833691881717"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 563.08,
+      "sources": [
+        {
+          "name": "Stortinget: møter",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: dagsorden (møte 11704)",
+          "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Dagsorden/Dagsorden/?meid=11704"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200438)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200438"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200437)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200437"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200451)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200451"
+        },
+        {
+          "name": "Stortinget: voteringer (sak 200537)",
+          "url": "https://data.stortinget.no/eksport/voteringer?sakid=200537"
+        }
+      ]
+    }
+  ]
+}
