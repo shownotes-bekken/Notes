@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-20",
+  "title": "Bekken – søndag 20. desember 2026",
+  "description": "I går, lørdag, var den høyeste spotprisen i Norge 184,44 øre/kWh i Øst-Norge, og Norge eksporterte ikke strøm. Norske døgnpriser lå over Tyskland, Danmark og Nederland, mens Statnetts systemdriftskostnader nådde 6,1 milliarder kroner i 2025. Dessuten: dronning Mette-Marits krav i 2016 om sletting av politieskortens vaktjournaler, 6 238 virksomheter fakturert med over 100 000 kroner i tvangsmulkt fra Brønnøysundregistrene, tidligere Hamar-ordfører Einar Busterud til CTS Nordics, Nøkleby skole i Fredrikstad bruker Google Translate, uro rundt Fattighuset i Oslo, 11,4 milliarder kroner i norsk bistand til Sør-Sudan siden 2011, debatt om identifisering av Odd Nerdrum og Oliver Lovrenski, Storbritannias nye veiledning om informasjonsdeling om barn, grooming-gransking og togdom i England, CNN-gransking og NABU/SAPO-avtaler i Ukraina, Kongressens overprøving av Trumps Epstein-veto samt Ted Lieu og Reid Hoffman, Howard Lutnick om Nvidia-brikker og SpaceX-brev om bredbåndsprogrammet BEAD, Blacklight Science flagger 500 forskningsartikler, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 671.28,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og eksport fra vannmagasiner",
+      "start": 4.08,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-19_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-19_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-19_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-19_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-19_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 19. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Valideringsmerknad: netto utveksling avvek 5,51 % fra Statnett (rett over 5 %-grensen) og 95 kvarter for pumpekraft manglet (satt til 0). Produksjon (-0,85 %) og forbruk (-1,11 %) stemmer godt med Statnett, og døgnet var et rent importdøgn (0 MWh eksport).",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "12 525",
+            "6 021",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "12 201",
+            "5 783",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "11 634",
+            "5 151",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "11 335",
+            "5 089",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "10 859",
+            "4 660",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "10 892",
+            "4 543",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "11 036",
+            "4 725",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "11 532",
+            "5 315",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "12 130",
+            "5 851",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "12 731",
+            "6 457",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "13 285",
+            "7 027",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "14 001",
+            "7 804",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "13 798",
+            "7 806",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "14 089",
+            "8 390",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "14 043",
+            "8 626",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "14 456",
+            "9 228",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "15 130",
+            "9 916",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "15 712",
+            "10 470",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "15 997",
+            "10 646",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "15 623",
+            "10 302",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "15 194",
+            "9 891",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "14 802",
+            "9 521",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "14 609",
+            "9 376",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "13 904",
+            "8 695",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "321 518",
+            "181 290",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Norsk strømpris mot Europa og Statnetts systemdriftskostnader",
+      "start": 29.85,
+      "sources": [
+        {
+          "name": "X (@eisalen): Nord Pool døgnpriser 19.12.2026",
+          "url": "https://x.com/eisalen/status/2134190015802491388"
+        },
+        {
+          "name": "X (@eisalen): RME årsrapporter om Statnetts systemdriftskostnader",
+          "url": "https://x.com/eisalen/status/2134160270016889067"
+        }
+      ]
+    },
+    {
+      "title": "Dronning Mette-Marit og sletting av politiets vaktjournaler",
+      "start": 80.17,
+      "sources": [
+        {
+          "name": "X (@Bardar11): Omtale av NRK/Aftenposten-saken om vaktjournalene",
+          "url": "https://x.com/Bardar11/status/2133976827152539912"
+        }
+      ]
+    },
+    {
+      "title": "Brønnøysundregistrene: Tvangsmulkt på over 100 000 kr mot 6 238 virksomheter",
+      "start": 134.55,
+      "sources": [
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=131709",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131709"
+        },
+        {
+          "name": "Finansavisen: Dagbøter for 1,67 milliarder – bare 92 millioner er betalt",
+          "url": "https://www.finansavisen.no/jus/2026/12/18/8404717/dagboter-for-1-67-milliarder-bare-92-millioner-er-betalt"
+        },
+        {
+          "name": "SMB Norge (NTB): Frykter konkursbølge etter milliardkrav mot norske bedrifter",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19181973/frykter-konkursbolge-etter-milliardkrav-mot-norske-bedrifter?lang=no"
+        }
+      ]
+    },
+    {
+      "title": "Tidligere Hamar-ordfører Einar Busterud til datasenter-selskap",
+      "start": 175.25,
+      "sources": [
+        {
+          "name": "Dagens Næringsliv: Gikk rett fra ordførerverv til datasenter-gigant",
+          "url": "https://www.dn.no/politikk/gikk-rett-fra-ordforerverv-til-datasenter-gigant-fremdeles-aktiv-i-lokalpolitikken/2-1-2080895"
+        }
+      ]
+    },
+    {
+      "title": "Nøkleby skole i Fredrikstad bruker Google Translate",
+      "start": 211.02,
+      "sources": [
+        {
+          "name": "Nettavisen: Lærerne bruker Google Translate – kjempebekymret",
+          "url": "https://www.nettavisen.no/nyheter/larerne-bruker-google-translate-kjempebekymret/s/80-95-252653"
+        }
+      ]
+    },
+    {
+      "title": "Fattighuset i Oslo: Revisor trakk seg og kommunen avslo tilskudd",
+      "start": 241.5,
+      "sources": [
+        {
+          "name": "Vårt Oslo: Fattighusets revisjonsfirma trakk seg",
+          "url": "https://www.vartoslo.no/anbefalt-bydel-gamle-oslo-fattighuset/fattighusets-revisjonsfirma-trakk-seg-betydelige-bankuttak-er-ikke-dokumentert/1372826"
+        },
+        {
+          "name": "Dagbladet: Full storm rundt Fattighuset – folk gråter på jobb",
+          "url": "https://www.dagbladet.no/nyheter/full-storm-rundt-fattighuset-folk-grater-pa-jobb/85559807"
+        },
+        {
+          "name": "Nettavisen: Fattighuset i Oslo stanser økonomisk støtte og tannlegestøtte",
+          "url": "https://www.nettavisen.no/okonomi/fattighuset-i-oslo-stanser-okonomisk-stotte-og-tannlegestotte/s/80-95-351436"
+        }
+      ]
+    },
+    {
+      "title": "Norsk bistand til Sør-Sudan: 11,4 milliarder kroner siden 2011",
+      "start": 268.49,
+      "sources": [
+        {
+          "name": "Norad: Bistandstall for Sør-Sudan",
+          "url": "https://resultater.norad.no/bistands-tall/geografi/afrika/soer-sudan?fordeling=geography&show=bistand"
+        },
+        {
+          "name": "KI48 / iNyheter: Hva har vi fått for 11,4 milliarder?",
+          "url": "https://ki48.no/langt-fra-bare-nodhjelp-hva-har-vi-fatt-for-11-4-m-20261218/"
+        },
+        {
+          "name": "Aftenposten: FN har avdekket massiv korrupsjon i Sør-Sudan",
+          "url": "https://www.aftenposten.no/verden/i/3MrmjA/fn-har-avdekket-massiv-korrupsjon-i-soer-sudan"
+        }
+      ]
+    },
+    {
+      "title": "Mediedebatt om identifisering: Odd Nerdrum og Oliver Lovrenski",
+      "start": 303.98,
+      "sources": [
+        {
+          "name": "X (@OleOestlid): Debatt om identifisering i straffesaker",
+          "url": "https://x.com/OleOestlid/status/2134191351382126722"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: Ny lovfestet veiledning om informasjonsdeling om barn",
+      "start": 337.13,
+      "sources": [
+        {
+          "name": "X (@Artemisfornow): UK Government statutory guidance (Children's Wellbeing and Schools Act 2026)",
+          "url": "https://x.com/Artemisfornow/status/2134276351917949118"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: Nasjonal grooming-gransking og togdom i England",
+      "start": 363.49,
+      "sources": [
+        {
+          "name": "X: Statutory Independent Inquiry into Grooming Gangs (vitnet C81)",
+          "url": "https://x.com/i/status/2133881664744964593"
+        },
+        {
+          "name": "X: BBC News om togdommen mot Rahimi og Sadat",
+          "url": "https://x.com/i/status/2134068298945868023"
+        }
+      ]
+    },
+    {
+      "title": "Ukraina: CNN-gransking om overgrepsmateriale og NABU/SAPO-avtaler",
+      "start": 409.84,
+      "sources": [
+        {
+          "name": "X: CNN-gransking og Verdensbanken om Ukraina",
+          "url": "https://x.com/i/status/2134251096046551213"
+        },
+        {
+          "name": "X: NABU/SAPO-avtaler med 1. Azov-korps og 3. armékorps",
+          "url": "https://x.com/i/status/2134316125651439748"
+        }
+      ]
+    },
+    {
+      "title": "USA: Epstein-veto overprøvd, Ted Lieu, Ed Buck og Reid Hoffman",
+      "start": 464.16,
+      "sources": [
+        {
+          "name": "X: Kongressens veto-overprøving, Todd Blanche og Ted Lieu / Ed Buck",
+          "url": "https://x.com/i/status/2134063405984108913"
+        },
+        {
+          "name": "X (@kevinnbass): Reid Hoffman i Epstein-dokumentene",
+          "url": "https://x.com/kevinnbass/status/2133949281790783955"
+        }
+      ]
+    },
+    {
+      "title": "USA: Howard Lutnick om Nvidia-brikker og SpaceX-brev om BEAD",
+      "start": 547.69,
+      "sources": [
+        {
+          "name": "X (@kevinnbass): Howard Lutnick i Senatets bankkomité om H800/H20",
+          "url": "https://x.com/kevinnbass/status/2134135344790474940"
+        },
+        {
+          "name": "X: 13 senatorer og SpaceX-svarbrev om BEAD-programmet",
+          "url": "https://x.com/i/status/2134080920768430110"
+        }
+      ]
+    },
+    {
+      "title": "Blacklight Science flagger 500 forskningsartikler med AI",
+      "start": 623.08,
+      "sources": [
+        {
+          "name": "X: Blacklight Science-skanning av over 1 million artikler",
+          "url": "https://x.com/i/status/2134020946532897149"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 657.8,
+      "sources": [
+        {
+          "name": "Stortinget: møter (sesjon 2026–2027, ingen møter lørdag 19.12)",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
