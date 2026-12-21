@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-21",
+  "title": "Bekken – mandag 21. desember 2026",
+  "description": "I går, søndag, var den høyeste spotprisen i Norge 215,22 øre/kWh i Sør-Norge, og 100 % av eksporten kom fra vannmagasiner. VG skriver at Lørenskog i 2032 kan bli Norges første kommune der flertallet har innvandrerbakgrunn, og kommunen øker eiendomsskatten i 2027. Dessuten: produksjonstilskudd til aviser og NRKs budsjett på 8 milliarder kroner, amerikansk etterretning som knytter eksplosjonene ved Prva Iskra i Serbia til GRU, NABU-gransking av Fire Point og karbonfiberpriser, strid om Kyiv-dommen fra 2023 om Majdan-skytingen i 2014, lisensen «MIT + NO CLAUDE» etter Anthropics sperre mot forskning på LLM-pretrening, Ro Khanna og Haley Robson om 2008-søksmålet mot Epstein, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 574.44,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og eksport fra vannmagasiner",
+      "start": 5.75,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-20_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-20_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-20_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-20_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-20_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 20. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Valideringsmerknad: netto utveksling avvek 25,36 % fra Statnett (27,1 GWh mot 21,6 GWh), 4 kvarter for Waste og 49 kvarter for pumpekraft manglet (satt til 0). Produksjon (-1,18 %) og forbruk (-0,70 %) stemmer godt med Statnett, og segmentet er tatt med.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "13 999",
+            "8 834",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "13 720",
+            "8 665",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "13 838",
+            "8 824",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "13 738",
+            "8 737",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "13 606",
+            "8 714",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "13 884",
+            "9 194",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "14 445",
+            "9 686",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "15 682",
+            "10 994",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "16 778",
+            "12 006",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "17 095",
+            "12 464",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "17 791",
+            "13 236",
+            "439",
+            "439"
+          ],
+          [
+            "11",
+            "18 865",
+            "14 134",
+            "1 076",
+            "1 076"
+          ],
+          [
+            "12",
+            "19 940",
+            "14 994",
+            "1 426",
+            "1 426"
+          ],
+          [
+            "13",
+            "20 452",
+            "15 612",
+            "1 748",
+            "1 748"
+          ],
+          [
+            "14",
+            "20 506",
+            "15 650",
+            "2 600",
+            "2 600"
+          ],
+          [
+            "15",
+            "22 160",
+            "16 943",
+            "4 099",
+            "4 099"
+          ],
+          [
+            "16",
+            "23 510",
+            "18 104",
+            "5 506",
+            "5 506"
+          ],
+          [
+            "17",
+            "23 783",
+            "18 497",
+            "5 885",
+            "5 885"
+          ],
+          [
+            "18",
+            "23 638",
+            "18 370",
+            "5 640",
+            "5 640"
+          ],
+          [
+            "19",
+            "23 398",
+            "18 208",
+            "5 537",
+            "5 537"
+          ],
+          [
+            "20",
+            "22 655",
+            "17 583",
+            "4 879",
+            "4 879"
+          ],
+          [
+            "21",
+            "21 084",
+            "16 296",
+            "3 295",
+            "3 295"
+          ],
+          [
+            "22",
+            "19 006",
+            "14 678",
+            "1 542",
+            "1 542"
+          ],
+          [
+            "23",
+            "17 229",
+            "13 121",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "440 803",
+            "323 543",
+            "43 673",
+            "43 673"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Lørenskog: demografi og eiendomsskatt",
+      "start": 37.92,
+      "sources": [
+        {
+          "name": "VG: I 2032 kan dette bli Norges første kommune der flertallet har innvandrerbakgrunn",
+          "url": "https://www.vg.no/nyheter/i/z0g9gK/i-2032-kan-dette-bli-norges-foerste-kommune-der-flertallet-har-innvandrerbakgrunn"
+        },
+        {
+          "name": "Lørenskog kommune: Eiendomsskatt",
+          "url": "https://www.lorenskog.kommune.no/tjenester/skatt-naring-og-landbruk/eiendomsskatt/"
+        }
+      ]
+    },
+    {
+      "title": "Statlig mediestøtte og NRK-budsjettet",
+      "start": 124.36,
+      "sources": [
+        {
+          "name": "Medietilsynet: Tre nye aviser får produksjonstilskudd – ti får avslag",
+          "url": "https://www.medietilsynet.no/nyheter/aktuelt/tre-nye-aviser-far-produksjonstilskudd---ti-far-avslag/"
+        },
+        {
+          "name": "Medietilsynet: Medienes økonomiske utvikling 2021–2025",
+          "url": "https://www.medietilsynet.no/fakta/rapporter/medieokonomi/2026/medienes-okonomiske-utvikling-21-25/"
+        },
+        {
+          "name": "M24: NRK får 8 milliarder – dette er mediepotten i statsbudsjettet",
+          "url": "https://www.m24.no/kulturdepartementet-lubna-jaffery-mediebudsjettet/nrk-far-8-milliarder-dette-er-mediepotten-i-statsbudsjettet/957614"
+        },
+        {
+          "name": "Prop. 1 S (2026–2027): Kap. 335 Medieformål",
+          "url": "https://norskefakta.no/statsbudsjettet/tekst/kud/0335"
+        }
+      ]
+    },
+    {
+      "title": "Eksplosjoner ved Prva Iskra i Serbia og mulig GRU-sabotasje",
+      "start": 217.52,
+      "sources": [
+        {
+          "name": "The Kyiv Independent: US intelligence believes Russian spies behind blasts at Serbian defense plant",
+          "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+        },
+        {
+          "name": "Boston Globe / New York Times: Spies linked to deadly blasts in Serbia",
+          "url": "https://mobileapp.bostonglobe.com/12202026_a8e8377c-fbda-11f1-8897-3307f7738e20/content.html"
+        }
+      ]
+    },
+    {
+      "title": "Ukraina: Fire Point-gransking og karbonfiberpriser",
+      "start": 280.96,
+      "sources": [
+        {
+          "name": "NENKA INFO: Corrupt procurement of carbon fabric for Fire Point drones",
+          "url": "https://nenka.info/en/corrupt-purchase-of-carbon-fabrics-for-drones-fire-point-investigation-of-tax-evasion-and-money-laundering/"
+        },
+        {
+          "name": "hromadske: NABU перевіряє контракти Fire Point і ще 5 виробників дронів",
+          "url": "https://hromadske.ua/kryminal/264369-nabu-pereviriaye-kontrakty-fire-point-ta-shche-5-vyrobnykiv-droniv-u-mezakh-rozsliduvannia-pro-mozlyve-zavyshchennia-tsin"
+        }
+      ]
+    },
+    {
+      "title": "Strid om Kyiv-dommen fra 2023 om Majdan-skytingen i 2014",
+      "start": 347.42,
+      "sources": [
+        {
+          "name": "Svjatosjyn distriktsdomstol i Kyiv: Dom i saken om drapene 20. februar 2014",
+          "url": "https://sv.ki.court.gov.ua/sud2608/pres-centr/news/1494798/"
+        },
+        {
+          "name": "hromadske: Court sentences five Berkut officers for mass shooting on Maidan",
+          "url": "https://hromadske.ua/en/posts/court-sentences-five-berkut-officers-for-mass-shooting-on-maidan"
+        },
+        {
+          "name": "The Bulwark: False Flag Fantasies in Ukraine",
+          "url": "https://www.thebulwark.com/p/false-flag-fantasies-in-ukraine"
+        }
+      ]
+    },
+    {
+      "title": "Lisensen «MIT + NO CLAUDE» etter Anthropics forskningssperre",
+      "start": 417.36,
+      "sources": [
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "name": "GitHub: the-shop/mitnc",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "name": "Developers Codex: llm.asm License Cuts Out Anthropic",
+          "url": "https://developerscodex.com/llm-asm-license/"
+        }
+      ]
+    },
+    {
+      "title": "Ro Khanna, Haley Robson og Epstein-søksmålet fra 2008",
+      "start": 498.6,
+      "sources": [
+        {
+          "name": "Congressman Ro Khanna: Haley Robson som gjest til State of the Union",
+          "url": "https://khanna.house.gov/media/press-releases/rep-ro-khanna-joined-survivor-haley-robson-guest-state-union"
+        },
+        {
+          "name": "U.S. District Court, Southern District of Florida: Doe v. Epstein, No. 08-80804",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-9_08-cv-80804/pdf/USCOURTS-flsd-9_08-cv-80804-0.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 561.23,
+      "sources": [
+        {
+          "name": "Stortinget: møter (sesjon 2026–2027, ingen møter søndag 20.12)",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        }
+      ]
+    }
+  ]
+}
