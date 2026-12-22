@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-22",
+  "title": "Bekken – tirsdag 22. desember 2026",
+  "description": "I går, mandag, var den høyeste spotprisen i Norge 226,62 øre/kWh i Sørvest-Norge, og 100 % av eksporten kom fra vannmagasiner. Dagbladet skriver at politiet har mottatt tre anmeldelser knyttet til Fattighuset i Oslo, og at én underslagssak er under etterforskning. Dessuten: ankedomstolen i Grenoble bekrefter at elleve unge menn skal stilles for retten for drapet på Thomas Perotto i Crépol, EU-landene ble ikke enige om utslippskrav for biler og industriell akselerasjon, Romania anklager Russland for droneangrep på handelsskip i Svartehavet, kjemikeren Reza Shahrabi Farahani ble drept i en bileksplosjon vest for Teheran, Høyesterett i USA vil begrense justisdepartementets Dobbs-gransking, FinCEN vedtar siste regel for varslerbelønninger, SpaceX-aksjer er satt inn på Trump-kontoer for barn, fire av navnene Ro Khanna leste opp kom fra en tilfeldig FBI-fotokonfrontasjon, Nvidia og SpaceX/xAI er med i Frontier Model Forum, CBS 60 Minutes om Nvidia-brikker via Singapore til Kina, NESO har sendt 8 varsler om lav kapasitetsmargin i vinter, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 562.704,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og eksport fra vannmagasiner",
+      "start": 4.12,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-21_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-21_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-21_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-21_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-21_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 21. desember 2026 (MWh)",
+        "source": "Energy-Charts (ENTSO-E), kontrollert mot Statnett. Valideringsmerknad: netto utveksling avvek 16,1 % fra Statnett (PhysicalFlowNetExchange 39,7 GWh). Produksjon (-1,61 %) og forbruk (-1,08 %) stemmer godt med Statnett, og segmentet er tatt med.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "15 471",
+            "11 414",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "15 098",
+            "10 972",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "14 602",
+            "10 500",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "14 460",
+            "10 521",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "14 919",
+            "10 972",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "15 400",
+            "11 445",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "18 311",
+            "14 510",
+            "1 140",
+            "1 140"
+          ],
+          [
+            "07",
+            "21 366",
+            "17 311",
+            "3 055",
+            "3 055"
+          ],
+          [
+            "08",
+            "22 707",
+            "18 477",
+            "3 588",
+            "3 588"
+          ],
+          [
+            "09",
+            "23 466",
+            "19 278",
+            "4 135",
+            "4 135"
+          ],
+          [
+            "10",
+            "23 281",
+            "19 130",
+            "3 876",
+            "3 876"
+          ],
+          [
+            "11",
+            "22 668",
+            "18 670",
+            "3 394",
+            "3 394"
+          ],
+          [
+            "12",
+            "22 312",
+            "18 274",
+            "3 199",
+            "3 199"
+          ],
+          [
+            "13",
+            "22 955",
+            "18 838",
+            "3 902",
+            "3 902"
+          ],
+          [
+            "14",
+            "23 415",
+            "19 043",
+            "4 133",
+            "4 133"
+          ],
+          [
+            "15",
+            "23 575",
+            "19 120",
+            "4 382",
+            "4 382"
+          ],
+          [
+            "16",
+            "23 720",
+            "19 204",
+            "4 151",
+            "4 151"
+          ],
+          [
+            "17",
+            "23 729",
+            "19 065",
+            "4 346",
+            "4 346"
+          ],
+          [
+            "18",
+            "22 580",
+            "18 002",
+            "4 077",
+            "4 077"
+          ],
+          [
+            "19",
+            "21 902",
+            "17 529",
+            "4 000",
+            "4 000"
+          ],
+          [
+            "20",
+            "20 703",
+            "16 255",
+            "2 426",
+            "2 426"
+          ],
+          [
+            "21",
+            "18 746",
+            "14 307",
+            "328",
+            "328"
+          ],
+          [
+            "22",
+            "18 834",
+            "14 370",
+            "715",
+            "715"
+          ],
+          [
+            "23",
+            "16 115",
+            "11 582",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "480 338",
+            "378 789",
+            "54 847",
+            "54 847"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Fattighuset i Oslo: innsynsdokumenter og politianmeldelser",
+      "start": 39.71,
+      "sources": [
+        {
+          "name": "Dagbladet: Skal hjelpe byens fattigste: Beskyldningene hagler",
+          "url": "https://www.dagbladet.no/nyheter/skal-hjelpe-byens-fattigste-beskyldningene-hagler/85527887"
+        },
+        {
+          "name": "Dagbladet: Fattighuset i Oslo anmeldt: Donerte varer skal ha blitt solgt på Finn.no",
+          "url": "https://www.dagbladet.no/nyheter/ga-gaver-til-fattighuset-fant-dem-pa-finnno/85563154"
+        },
+        {
+          "name": "X (@HeleneTveit1): Innsynsdokumenter fra Oslo kommune om Fattighuset",
+          "url": "https://x.com/HeleneTveit1/status/2134992796612243953"
+        },
+        {
+          "name": "X (@HeleneTveit1): Skattelistene 2018 og 2025",
+          "url": "https://x.com/HeleneTveit1/status/2134764405061501309"
+        }
+      ]
+    },
+    {
+      "title": "Frankrike: Crépol-drapet på Thomas Perotto",
+      "start": 114.29,
+      "sources": [
+        {
+          "name": "France 3: Crépol – la justice confirme le renvoi de onze jeunes hommes aux assises",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/crepol-la-justice-confirme-le-renvoi-de-onze-jeunes-hommes-aux-assises-pour-meurtre-aggrave-par-le-racisme-3468410.html"
+        },
+        {
+          "name": "franceinfo: Meurtre de Thomas à Crépol – la circonstance aggravante de racisme retenue",
+          "url": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html"
+        },
+        {
+          "name": "Le Dauphiné: Meurtre de Thomas Perotto – la circonstance aggravante de racisme anti-Blancs retenue",
+          "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/18/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-anti-blancs-retenue"
+        }
+      ]
+    },
+    {
+      "title": "EU: uenighet om utslippskrav for biler og industriell akselerasjon",
+      "start": 150.38,
+      "sources": [
+        {
+          "name": "Agence Europe: Car CO2 emissions – without agreement, file passes to incoming Lithuanian Presidency",
+          "url": "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council"
+        },
+        {
+          "name": "Agence Europe: Lithuanian Presidency tasked with finding solution on draft Industrial Accelerator Act",
+          "url": "https://agenceurope.eu/en/bulletin/article/14008/9/lithuanian-presidency-of-eu-council-tasked-with-finding-miracle-solution-on-draft-industrial-accelerator-act"
+        }
+      ]
+    },
+    {
+      "title": "Romania: russiske droneangrep på handelsskip i Svartehavet",
+      "start": 193.15,
+      "sources": [
+        {
+          "name": "AP: Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        },
+        {
+          "name": "The Washington Times: NATO deploys anti-drone systems to Romania",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/"
+        }
+      ]
+    },
+    {
+      "title": "Iran: kjemikeren Reza Shahrabi Farahani drept vest for Teheran",
+      "start": 221.34,
+      "sources": [
+        {
+          "name": "Axios: Assassinated scientist led Iran's chemical weapons effort, sources say",
+          "url": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons"
+        },
+        {
+          "name": "Iran International: Iranian chemist’s killing puts suspected chemical weapons program in focus",
+          "url": "https://www.iranintl.com/en/202612217216"
+        }
+      ]
+    },
+    {
+      "title": "USA: Høyesterett vil begrense justisdepartementets Dobbs-gransking",
+      "start": 250.38,
+      "sources": [
+        {
+          "name": "The New York Times: Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
+        },
+        {
+          "name": "Fox News: Supreme Court moves to limit Dobbs leak investigation, hires Beth Wilkinson",
+          "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
+        }
+      ]
+    },
+    {
+      "title": "USA: FinCEN vedtar siste regel for varslerbelønninger",
+      "start": 292.41,
+      "sources": [
+        {
+          "name": "FinCEN: Treasury Takes Final Step to Begin Whistleblower Awards",
+          "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-takes-final-step-begin-whistleblower-awards/"
+        },
+        {
+          "name": "X (@SecScottBessent): FinCEN-regelen om varslerbelønninger",
+          "url": "https://x.com/SecScottBessent/status/2135074851941503127"
+        }
+      ]
+    },
+    {
+      "title": "USA: SpaceX-aksjer på Trump-kontoer for barn",
+      "start": 328.88,
+      "sources": [
+        {
+          "name": "AP: 2 SpaceX shares arrive in millions of Trump Accounts for children",
+          "url": "https://apnews.com/article/trump-accounts-spacex-61b3e0651c152c93bdcd662261932d46"
+        },
+        {
+          "name": "CNBC: SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+        },
+        {
+          "name": "The Guardian: Elon Musk and SpaceX donate shares worth billions to Trump accounts for children",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
+        }
+      ]
+    },
+    {
+      "title": "USA: Ro Khanna og fire tilfeldige navn fra FBI-fotokonfrontasjon",
+      "start": 355.10,
+      "sources": [
+        {
+          "name": "The Guardian: Four men in unredacted files named by Ro Khanna have no ties to Epstein",
+          "url": "https://www.theguardian.com/us-news/2026/feb/13/four-men-unredacted-epstein-files-no-ties-ro-khanna"
+        }
+      ]
+    },
+    {
+      "title": "Teknologi: Nvidia og SpaceX/xAI i Frontier Model Forum og Nvidia NOCA",
+      "start": 400.12,
+      "sources": [
+        {
+          "name": "Frontier Model Forum: NVIDIA and SpaceXSI join the Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+        },
+        {
+          "name": "NVIDIA NOCA: dokumentasjon",
+          "url": "https://docs.nvidia.com/noca"
+        },
+        {
+          "name": "GitHub: NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA"
+        }
+      ]
+    },
+    {
+      "title": "Teknologi: CBS 60 Minutes om Nvidia-brikker via Singapore til Kina",
+      "start": 435.99,
+      "sources": [
+        {
+          "name": "CBS News: Singapore prepared to change the law where necessary to protect U.S. chips",
+          "url": "https://www.cbsnews.com/news/singapore-nvidia-us-chips-60-minutes/"
+        },
+        {
+          "name": "CBS News: 60 Minutes Transcript – Singapore, the U.S., China and Nvidia AI chips",
+          "url": "https://www.cbsnews.com/news/singapore-the-us-china-and-nvidia-ai-chips-60-minutes-transcript/"
+        },
+        {
+          "name": "Nvidia Form 10-K for fiscal 2025: geografisk omsetning etter fakturaadresse",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: NESO med 8 varsler om lav kapasitetsmargin i vinter",
+      "start": 478.59,
+      "sources": [
+        {
+          "name": "UK Grid News: Electricity Margin Notices – every NESO supply warning since 2023",
+          "url": "https://www.ukgridnews.com/grid/supply-warnings/"
+        },
+        {
+          "name": "Elexon BMRS: SYSWARN",
+          "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/SYSWARN"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går",
+      "start": 508.39,
+      "sources": [
+        {
+          "name": "Stortinget: møter (sesjon 2026–2027, ingen møter mandag 21.12)",
+          "url": "https://data.stortinget.no/eksport/moter?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: skriftlige spørsmål",
+          "url": "https://data.stortinget.no/eksport/skriftligesporsmal?sesjonid=2026-2027"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132846",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132846"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132817",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132817"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132815",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132815"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132789",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132789"
+        }
+      ]
+    }
+  ]
+}
