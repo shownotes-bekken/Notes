@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-23",
+  "title": "Bekken – onsdag 23. desember 2026",
+  "description": "Kl. 06:00 kostet 1 SEK 0,94 kr, 1 USD 9,96 kr og 1 bitcoin 470 000 kr, mens Oljefondet var verdt 22 166 milliarder kroner. I går, tirsdag, var den høyeste spotprisen i Norge 215,40 øre/kWh i Sørvest-Norge, og 100 % av eksporten kom fra vannmagasiner (12,9 % av døgnforbruket). Dessuten: den ukrainske droneprodusenten Skyfall ber Norge vurdere å finansiere over 500 000 droner, Kamzy Gunaratnam og Statens vegvesen om bekymringer rundt Tesla Assisted Driving, lærerassistent i Lørenskog slått av elev og følte saken ble dysset ned, Ukrainas statsgjeld passerer 100 % av BNP, amerikansk droneangrep ved motorveien Bagdad–Basra nær Nasiriyah i Irak, tidligere Anthropic-forsker Mrinank Sharmas edsvorne erklæring i Rhode Island og aksjefall etter Nasdaq 100-inkludering, oppmerksomhet rundt FTX/Alameda-finansieringen av Anthropic og 40 millioner dollar til Public First Action, Senatshøring fra 2024 med John Kennedy og Christopher Wray om Epstein samt Merrick Garland, Elsevier trekker tilbake 12 artikler med Anna Min Du ved Edinburgh Napier University, Pielke jr. og Weinkle om normaliserte amerikanske orkanskader 1900–2026, Copernicus melder om laveste globale brannutslipp på 24 år, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 667.56,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Kurser og Oljefondet kl. 06:00",
+      "start": 4.35,
+      "sources": [
+        {
+          "name": "Yahoo Finance (SEKNOK / USDNOK kl. 06:00)",
+          "url": "https://finance.yahoo.com/quote/USDNOK=X/"
+        },
+        {
+          "name": "CoinGecko (BTC/NOK)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin/nok"
+        },
+        {
+          "name": "Norges Bank Investment Management (Oljefondet live-teller)",
+          "url": "https://www.nbim.no/no/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris og eksport fra vannmagasiner",
+      "start": 25.26,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-22_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-22_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-22_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-22_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-22_NO5.json"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 22. desember 2026 (MWh)",
+        "source": "Energy-Charts (Fraunhofer ISE / ENTSO-E), kryssjekket mot Statnett. Validering bestått (avvik mot Statnett: produksjon −1,72 %, forbruk −0,60 %, nettoutveksling −0,83 %; 89 manglende kvarter for pumpekraft satt til 0).",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "14 870",
+            "10 226",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "14 875",
+            "10 189",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "14 693",
+            "10 128",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "14 582",
+            "10 063",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "14 316",
+            "9 680",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "14 873",
+            "9 982",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "16 859",
+            "11 844",
+            "43",
+            "43"
+          ],
+          [
+            "07",
+            "20 317",
+            "15 109",
+            "2 437",
+            "2 437"
+          ],
+          [
+            "08",
+            "21 904",
+            "16 514",
+            "2 995",
+            "2 995"
+          ],
+          [
+            "09",
+            "22 692",
+            "17 208",
+            "3 213",
+            "3 213"
+          ],
+          [
+            "10",
+            "22 567",
+            "16 903",
+            "3 111",
+            "3 111"
+          ],
+          [
+            "11",
+            "22 057",
+            "15 833",
+            "2 656",
+            "2 656"
+          ],
+          [
+            "12",
+            "21 983",
+            "15 848",
+            "2 689",
+            "2 689"
+          ],
+          [
+            "13",
+            "21 912",
+            "15 930",
+            "2 925",
+            "2 925"
+          ],
+          [
+            "14",
+            "22 524",
+            "16 544",
+            "3 561",
+            "3 561"
+          ],
+          [
+            "15",
+            "24 430",
+            "18 598",
+            "4 543",
+            "4 543"
+          ],
+          [
+            "16",
+            "25 198",
+            "19 395",
+            "5 557",
+            "5 557"
+          ],
+          [
+            "17",
+            "24 642",
+            "18 916",
+            "5 344",
+            "5 344"
+          ],
+          [
+            "18",
+            "24 850",
+            "19 019",
+            "5 821",
+            "5 821"
+          ],
+          [
+            "19",
+            "24 102",
+            "18 223",
+            "5 125",
+            "5 125"
+          ],
+          [
+            "20",
+            "22 730",
+            "16 882",
+            "4 101",
+            "4 101"
+          ],
+          [
+            "21",
+            "20 354",
+            "14 537",
+            "1 867",
+            "1 867"
+          ],
+          [
+            "22",
+            "19 284",
+            "13 657",
+            "880",
+            "880"
+          ],
+          [
+            "23",
+            "17 468",
+            "12 087",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "484 084",
+            "353 316",
+            "56 867",
+            "56 867"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Skyfall ber Norge vurdere over 500 000 droner til Ukraina",
+      "start": 59.74,
+      "sources": [
+        {
+          "name": "E24: Ber Stoltenberg om over 500.000 droner",
+          "url": "https://e24.no/internasjonal-oekonomi/i/JnE6db/ber-stoltenberg-om-over-500-000-droner"
+        },
+        {
+          "name": "X (@JanHerdal): Omtale av E24-saken",
+          "url": "https://x.com/JanHerdal/status/2135280544690950316"
+        }
+      ]
+    },
+    {
+      "title": "Tesla Assisted Driving: Gunaratnam og Statens vegvesen om bekymringer",
+      "start": 109.31,
+      "sources": [
+        {
+          "name": "X (@FSDEurope): Om norsk vurdering av Tesla Assisted Driving",
+          "url": "https://x.com/FSDEurope/status/2135119568523968845"
+        }
+      ]
+    },
+    {
+      "title": "Lørenskog: Lærerassistent slått av elev, følte saken ble dysset ned",
+      "start": 172.72,
+      "sources": [
+        {
+          "name": "NRK: Utsatt for grov vold fra elev – opplevde å få munnkurv",
+          "url": "https://www.nrk.no/artikkel/utsatt-for-grov-vold-fra-elev-opplevde-a-fa-munnkurv-1536002"
+        },
+        {
+          "name": "X (@JanHerdal): Omtale av NRK-saken",
+          "url": "https://x.com/JanHerdal/status/2135282696326705537"
+        }
+      ]
+    },
+    {
+      "title": "Ukrainas statsgjeld passerer 100 % av BNP",
+      "start": 221.52,
+      "sources": [
+        {
+          "name": "X (@BowesChay): Omtale av Ukrainas statsgjeld",
+          "url": "https://x.com/BowesChay/status/2134992975125995763"
+        }
+      ]
+    },
+    {
+      "title": "Amerikansk droneangrep ved motorveien Bagdad–Basra nær Nasiriyah i Irak",
+      "start": 268.45,
+      "sources": [
+        {
+          "name": "X (@TheIranWatcher): Om droneangrepet nær Nasiriyah",
+          "url": "https://x.com/TheIranWatcher/status/2135105013710303257"
+        },
+        {
+          "name": "X (@TheIranWatcher): Video fra angrepet",
+          "url": "https://x.com/TheIranWatcher/status/2135057276801093972"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic: Mrinank Sharmas edsvorne erklæring i Rhode Island og aksjefall",
+      "start": 316.81,
+      "sources": [
+        {
+          "name": "X (@PoliticsOnX): Om Sharmas erklæring og Anthropic-aksjen",
+          "url": "https://x.com/PoliticsOnX/status/2135091493186724287"
+        },
+        {
+          "name": "X (@PoliticsOnX): Sitert innlegg om erklæringen",
+          "url": "https://x.com/PoliticsOnX/status/2134816049488879965"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic: Tidlige FTX/Alameda-penger og 40 millioner dollar til Public First Action",
+      "start": 399.18,
+      "sources": [
+        {
+          "name": "X (@mark_k): Om FTX/Alameda-investeringen i Anthropic",
+          "url": "https://x.com/mark_k/status/2135092595126665567"
+        }
+      ]
+    },
+    {
+      "title": "Epstein: Senatshøring 2024 med John Kennedy og Christopher Wray, og Merrick Garland",
+      "start": 445.82,
+      "sources": [
+        {
+          "name": "X (@mazemoore): Klipp fra Senatshøringen 4. juni 2024",
+          "url": "https://x.com/mazemoore/status/2134456830449385653"
+        }
+      ]
+    },
+    {
+      "title": "Elsevier trekker tilbake 12 forskningsartikler med Anna Min Du",
+      "start": 498.92,
+      "sources": [
+        {
+          "name": "X (@chrisbrunet): Om tilbaketrekkingen av 12 RIBAF-artikler",
+          "url": "https://x.com/chrisbrunet/status/2135082317840560380"
+        },
+        {
+          "name": "Chris Brunet: Third editor fired in Elsevier's citation cartel",
+          "url": "https://www.chrisbrunet.com/p/third-editor-fired-in-elseviers-citation"
+        }
+      ]
+    },
+    {
+      "title": "Normaliserte amerikanske orkanskader 1900–2026 (Pielke jr. & Weinkle)",
+      "start": 549.8,
+      "sources": [
+        {
+          "name": "X (@wattsupwiththat): Om analysen av orkanskader 1900–2026",
+          "url": "https://x.com/wattsupwiththat/status/2135315941042933830"
+        }
+      ]
+    },
+    {
+      "title": "Copernicus: Laveste globale brannutslipp på 24 år",
+      "start": 593.53,
+      "sources": [
+        {
+          "name": "X (@Bardar11): Omtale av Copernicus-tallene",
+          "url": "https://x.com/Bardar11/status/2135310285741129923"
+        },
+        {
+          "name": "X (@BjornLomborg): Sitert innlegg om globale brannutslipp",
+          "url": "https://x.com/BjornLomborg/status/2134623341889650809"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går: Skriftlige spørsmål til Vågslid, Aasland og Gunaratnam",
+      "start": 620.81,
+      "sources": [
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132790 (V til Vågslid – Islam Net)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132790"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=131737 (H til Vågslid – barn i sosiale medier)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131737"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132778 (FrP til Aasland – tungtransport/anlegg)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132778"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=131732 (H til Gunaratnam – bompengeprosjekter)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131732"
+        }
+      ]
+    }
+  ]
+}
