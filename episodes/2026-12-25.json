@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-25",
+  "title": "Bekken – fredag 25. desember 2026",
+  "description": "I går, julaften, var den høyeste spotprisen i Norge 158,10 øre/kWh i Sørvest-Norge mellom kl. 17 og 18. Det ble brukt ca. 410 GWh strøm i Norge, og Norge eksporterte ikke strøm i går. Dessuten: Geelmuyden om mulig sideskifte i Senterpartiet etter Vedums nei til gjenvalg, sju pålegg fra Arbeidstilsynet til en skole i Stavanger, kunstbudsjettet for de nye sykehusene i Oslo etter innsynsklage, forslaget om å tredoble bomtakstene i Oslopakke 3 ved dårlig luft, julevåpenhvilen mellom Russland og Ukraina og anklager om brudd, Ukrainska Pravdas gransking av «Monaco-gruppen», striden om Starlink i Ukraina, Kaja Kallas utenfor EUs forhandlingsgruppe, slettede data i Sachsen-Anhalt før AfD overtok, Clara Herrmanns pensjon som 41-åring, dommen i Kalisz om statens ansvar for vaksineskade, LSE-rapporten om storfe og sau i Storbritannia, NHS-betalt nedfrysing av egg, dommeren i Boston som stanset utvisning av somaliske flyktninger, Sheng Thao dømt for korrupsjon i Oakland, USAIDs avtaler før innsettelsen, Epstein-dokumentene om Bruce Reinhart og en forberedt tiltale i 2009, forskning om fotosyntese i skog, kulde- og varmedødsfall i Sør-Korea og feil i forskningsartikler, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 777.792,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og eksport fra vannmagasiner",
+      "start": 4.37,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-24_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-24_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-24_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-24_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-24_NO5.json"
+        },
+        {
+          "name": "Nord Pool Data Portal (produksjon)",
+          "url": "https://data.nordpoolgroup.com/"
+        },
+        {
+          "name": "Statnett driftsdata (forbruk og netto utveksling)",
+          "url": "https://driftsdata.statnett.no/"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 24. desember 2026 (MWh)",
+        "source": "Nord Pool Data Portal (produksjon og produksjon fra magasin) og Statnett driftsdata (forbruk og netto utveksling), brukt fordi Energy-Charts svarte 503. Validering bestått: 24 hele timer, total produksjon 297 097 MWh (Nord Pool) mot 291 070 MWh (Statnett), avvik +2,1 %. Eksport er netto eksport per time; alle 24 timer hadde netto import, så eksporten er 0. Brutto eksport på utenlandsforbindelsene var 2 786 MWh, men det er ikke målet Bekken bruker.",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "11 754",
+            "7 516",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "11 380",
+            "7 124",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "10 974",
+            "6 690",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "10 879",
+            "6 688",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "10 666",
+            "6 556",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "10 774",
+            "6 728",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "11 022",
+            "6 946",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "11 608",
+            "7 430",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "12 363",
+            "8 222",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "12 969",
+            "8 829",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "13 129",
+            "9 029",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "13 247",
+            "9 188",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "13 232",
+            "9 151",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "13 181",
+            "8 993",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "13 356",
+            "9 081",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "13 414",
+            "9 243",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "13 735",
+            "9 663",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "13 389",
+            "9 388",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "12 931",
+            "8 774",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "12 907",
+            "8 449",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "12 637",
+            "7 806",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "12 688",
+            "7 491",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "12 661",
+            "7 132",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "12 204",
+            "6 464",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "297 097",
+            "192 579",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Senterpartiet: Geelmuyden om mulig sideskifte etter Vedums nei til gjenvalg",
+      "start": 29.07,
+      "sources": [
+        {
+          "name": "Nettavisen: Hans Geelmuyden – Senterpartiets sideskifte kan gå fort",
+          "url": "https://www.nettavisen.no/norsk-debatt/hans-geelmuyden-senterpartiets-sideskifte-kan-ga-fort/o/80-95-359566"
+        },
+        {
+          "name": "X (@JanHerdal): Omtale av Geelmuyden-kommentaren",
+          "url": "https://x.com/JanHerdal/status/2135642448604942547"
+        }
+      ]
+    },
+    {
+      "title": "Stavanger: Arbeidstilsynet gir skole sju pålegg etter vold og trusler mot lærere",
+      "start": 74.19,
+      "sources": [
+        {
+          "name": "X (@HeleneTveit1): Om Arbeidstilsynets pålegg til skole i Stavanger",
+          "url": "https://x.com/HeleneTveit1/status/2135851851975438579"
+        },
+        {
+          "name": "X (@HeleneTveit1): Videoklipp knyttet til saken",
+          "url": "https://x.com/HeleneTveit1/status/2135472321821581582"
+        }
+      ]
+    },
+    {
+      "title": "Oslo: Kunstbudsjettet for nye sykehus på Aker og Rikshospitalet etter innsynsklage",
+      "start": 111.98,
+      "sources": [
+        {
+          "name": "X (@benjabrin): Om kunstbudsjettet for de nye sykehusene",
+          "url": "https://x.com/benjabrin/status/2135366248028348910"
+        }
+      ]
+    },
+    {
+      "title": "Statens vegvesen foreslår å tredoble bomtakstene i Oslopakke 3 ved dårlig luft",
+      "start": 154.06,
+      "sources": [
+        {
+          "name": "X (@JanHerdal): Om forslaget om tredoblede bomtakster",
+          "url": "https://x.com/JanHerdal/status/2135434230784205296"
+        }
+      ]
+    },
+    {
+      "title": "Ukraina: Julevåpenhvilen og anklager om brudd",
+      "start": 186.88,
+      "sources": [
+        {
+          "name": "X (@BowesChay): Om julevåpenhvilen",
+          "url": "https://x.com/BowesChay/status/2136003945130828098"
+        },
+        {
+          "name": "X (@BowesChay): Om Russlands forsvarsdepartements tall for brudd",
+          "url": "https://x.com/BowesChay/status/2136026828078809415"
+        },
+        {
+          "name": "X (@Lukyluke311): Om brudd på våpenhvilen",
+          "url": "https://x.com/Lukyluke311/status/2136019886820512150"
+        },
+        {
+          "name": "X (@Lukyluke311): Om droneangrep under våpenhvilen",
+          "url": "https://x.com/Lukyluke311/status/2136153485741584686"
+        }
+      ]
+    },
+    {
+      "title": "Ukrainska Pravda om «Monaco-gruppen», Arakhamija og privatfly",
+      "start": 227.88,
+      "sources": [
+        {
+          "name": "X (@Panchenko_X): Om Ukrainska Pravdas gransking av «Monaco-gruppen»",
+          "url": "https://x.com/Panchenko_X/status/2136177672216514745"
+        }
+      ]
+    },
+    {
+      "title": "Starlink i Ukraina: SpaceX, Panetta og Musk",
+      "start": 264.05,
+      "sources": [
+        {
+          "name": "X (@lamps_apple): Om Starlink i Ukraina, Panetta og Musk",
+          "url": "https://x.com/lamps_apple/status/2136180459562508321"
+        }
+      ]
+    },
+    {
+      "title": "EU: Kaja Kallas står utenfor forhandlingsgruppen",
+      "start": 305.38,
+      "sources": [
+        {
+          "name": "X (@BowesChay): Om Kaja Kallas og EUs forhandlingsgruppe",
+          "url": "https://x.com/BowesChay/status/2136104608779145559"
+        }
+      ]
+    },
+    {
+      "title": "Sachsen-Anhalt: Ansatte slettet data før AfD overtok",
+      "start": 336.44,
+      "sources": [
+        {
+          "name": "X (@reisburgerin): Om slettede data i Sachsen-Anhalt",
+          "url": "https://x.com/reisburgerin/status/2135853564148789271"
+        },
+        {
+          "name": "X (@UlrichSiegmund): Om slettede data i sosialdepartementet",
+          "url": "https://x.com/UlrichSiegmund/status/2135857290263847172"
+        },
+        {
+          "name": "X (@welt): Die Welt om saken",
+          "url": "https://x.com/welt/status/2135844508541633005"
+        }
+      ]
+    },
+    {
+      "title": "Berlin: Clara Herrmanns pensjon som 41-åring",
+      "start": 380.15,
+      "sources": [
+        {
+          "name": "X (@JanHerdal): Om Clara Herrmanns pensjon",
+          "url": "https://x.com/JanHerdal/status/2135663704905757035"
+        }
+      ]
+    },
+    {
+      "title": "Polen: Domstol i Kalisz om statens ansvar for vaksineskade",
+      "start": 406.86,
+      "sources": [
+        {
+          "name": "X (@Resistance_SM): Om dommen i Kalisz",
+          "url": "https://x.com/Resistance_SM/status/2135950456438366621"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: LSE-rapport om storfe og sau",
+      "start": 447.34,
+      "sources": [
+        {
+          "name": "X (@Artemisfornow): Om LSE-rapporten og storfe og sau",
+          "url": "https://x.com/Artemisfornow/status/2136009596586099119"
+        }
+      ]
+    },
+    {
+      "title": "The Telegraph om NHS-betalt nedfrysing av egg",
+      "start": 480.28,
+      "sources": [
+        {
+          "name": "The Telegraph: Trans men and NHS egg freezing",
+          "url": "https://www.telegraph.co.uk/news/2026/12/24/trans-men-nhs-egg-freezing-women-england/"
+        },
+        {
+          "name": "X (@Telegraph): Om NHS-betalt nedfrysing av egg",
+          "url": "https://x.com/Telegraph/status/2136197778149617889"
+        }
+      ]
+    },
+    {
+      "title": "USA: Dommer i Boston stanser utvisning av somaliske flyktninger",
+      "start": 511.15,
+      "sources": [
+        {
+          "name": "X (@KatieMiller): Om dommerens stans av utvisningsplanen",
+          "url": "https://x.com/KatieMiller/status/2135815392966898091"
+        },
+        {
+          "name": "X (@kyledcheney): Om dommerens avgjørelse",
+          "url": "https://x.com/kyledcheney/status/2135807854892454113"
+        }
+      ]
+    },
+    {
+      "title": "Oakland: Tidligere ordfører Sheng Thao dømt for korrupsjon",
+      "start": 530.83,
+      "sources": [
+        {
+          "name": "X (@meadsjn): Om dommen mot Sheng Thao",
+          "url": "https://x.com/meadsjn/status/2136230410376093715"
+        }
+      ]
+    },
+    {
+      "title": "USAID: Avtaler for nesten 1,5 milliarder dollar før innsettelsen",
+      "start": 564.71,
+      "sources": [
+        {
+          "name": "X (@kevinnbass): Om USAID-avtalene før innsettelsen",
+          "url": "https://x.com/kevinnbass/status/2135920719884153193"
+        },
+        {
+          "name": "X (@kevinnbass): Om notatet fra stabssjefen i Det hvite hus",
+          "url": "https://x.com/kevinnbass/status/2135950278730154161"
+        },
+        {
+          "name": "X (@kevinnbass): Om USAIDs finansiering",
+          "url": "https://x.com/kevinnbass/status/2135567140040159492"
+        }
+      ]
+    },
+    {
+      "title": "Epstein-dokumentene: Bruce Reinharts faktura",
+      "start": 608.74,
+      "sources": [
+        {
+          "name": "X (@lamps_apple): Om Epstein-dokumentene og Bruce Reinhart",
+          "url": "https://x.com/lamps_apple/status/2136310732639682578"
+        },
+        {
+          "name": "USAs justisdepartement: Epstein-dokument EFTA00603084 (Reinharts sluttfaktura, juli 2010)",
+          "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00603084.pdf"
+        },
+        {
+          "name": "PolitiFact (26.9.2022): Judge who allowed Mar-a-Lago search represented Epstein's alleged accomplices, not Epstein",
+          "url": "https://www.politifact.com/factchecks/2022/sep/26/facebook-posts/judge-who-allowed-mar-lago-search-represented-epst/"
+        }
+      ]
+    },
+    {
+      "title": "Epstein-dokumentene: Forberedt tiltale i juni 2009",
+      "start": 641.64,
+      "sources": [
+        {
+          "name": "X (@lamps_apple): Om tidslinjen fra juni 2009",
+          "url": "https://x.com/lamps_apple/status/2136129202537537875"
+        },
+        {
+          "name": "X (@lamps_apple): Om Epstein-dokumentene",
+          "url": "https://x.com/lamps_apple/status/2136004413135188154"
+        }
+      ]
+    },
+    {
+      "title": "Forskning: Fotosyntesen i skog økte 25 % fra 1901 til 2014",
+      "start": 665.74,
+      "sources": [
+        {
+          "name": "X (@Sci_or_Fic): Om studien i Science Advances",
+          "url": "https://x.com/Sci_or_Fic/status/2135966830397124625"
+        }
+      ]
+    },
+    {
+      "title": "Forskning: Kulde- og varmedødsfall i Sør-Korea",
+      "start": 695.16,
+      "sources": [
+        {
+          "name": "X (@wattsupwiththat): Om studien av kulde- og varmedødsfall i Sør-Korea",
+          "url": "https://x.com/wattsupwiththat/status/2136101044648124916"
+        }
+      ]
+    },
+    {
+      "title": "Forskning: Jack Yuan om feil i forskningsartikler",
+      "start": 717.61,
+      "sources": [
+        {
+          "name": "X (@JackYuan35): Om feil i forskningsartikler",
+          "url": "https://x.com/JackYuan35/status/2136080701468406001"
+        },
+        {
+          "name": "X (@JackYuan35): Om Brown University-studien fra 2019",
+          "url": "https://x.com/JackYuan35/status/2133540212085317820"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går: Julaften uten møte; skriftlige spørsmål onsdag om Sjøforsvarets fartøy og togmangel i Kongsberg",
+      "start": 745.24,
+      "sources": [
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132829",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132829"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132828",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132828"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132766",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132766"
+        },
+        {
+          "name": "Stortinget: data.stortinget.no",
+          "url": "https://data.stortinget.no/"
+        }
+      ]
+    }
+  ]
+}
