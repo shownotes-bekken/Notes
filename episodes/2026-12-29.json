@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-29",
+  "title": "Bekken – tirsdag 29. desember 2026",
+  "description": "I går, mandag, var den høyeste spotprisen i Norge 163,34 øre/kWh i Øst-Norge mellom kl. 16 og 17. Det ble brukt ca. 433 GWh strøm i Norge, og Norge eksporterte ikke strøm i går. Dessuten: oljepengebruken i det oppdaterte statsbudsjettet og Norges Banks styringsrente, Ole Henrik Ellestads klimakronikk, USAs angrep på militære mål i Havana og feiringen i Miami, bakgrunnen for forholdet mellom Cuba og USA, USAs melding om at en iransk sjødrone er ødelagt i Hormuzstredet, George Clooneys tale om flyktninger på Vatikanets julekonsert, dødsfall som skyldes røyk fra matlaging, nye sperrer i AI-modeller mot å knekke kryptering, David Sacks om Anthropic, tilskudd fra Coefficient Giving til organisasjoner knyttet til Patrisse Cullors, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 610.848,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og forbruk/eksport fra vannmagasiner (mandag 28. desember)",
+      "start": 4.88,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-28_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-28_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-28_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-28_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-28_NO5.json"
+        },
+        {
+          "name": "Nord Pool Data Portal (produksjon)",
+          "url": "https://data.nordpoolgroup.com/"
+        },
+        {
+          "name": "Statnett driftsdata (forbruk og netto utveksling)",
+          "url": "https://driftsdata.statnett.no/"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 28. desember 2026 (MWh)",
+        "source": "Nord Pool Data Portal (produksjon og produksjon fra magasin) og Statnett driftsdata (forbruk og netto utveksling), brukt fordi Energy-Charts ikke svarte. Validering bestått: 24 hele timer, total produksjon 288 599 MWh (Nord Pool) mot 293 622 MWh (Statnett), avvik −1,7 %. Eksport er netto eksport per time; alle 24 timer hadde netto import (mellom −4 552 og −6 594 MWh i timen), så eksporten er 0. Brutto eksport på utenlandsforbindelsene var ca. 2 631 MWh (Statnett), men det er ikke målet Bekken bruker. Forbruk 433 127 MWh (Statnett).",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "10 179",
+            "5 188",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "9 886",
+            "4 986",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "9 924",
+            "5 093",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "9 494",
+            "4 849",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "9 638",
+            "5 011",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "9 648",
+            "4 953",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "10 203",
+            "5 453",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "10 806",
+            "5 953",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "11 617",
+            "6 761",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "12 220",
+            "7 214",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "12 537",
+            "7 579",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "12 786",
+            "7 738",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "12 441",
+            "7 448",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "12 698",
+            "7 616",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "12 872",
+            "7 713",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "13 592",
+            "8 397",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "13 906",
+            "8 605",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "14 253",
+            "8 660",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "14 326",
+            "8 850",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "13 967",
+            "8 331",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "13 601",
+            "8 005",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "13 132",
+            "7 646",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "12 713",
+            "7 353",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "12 160",
+            "7 041",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "288 599",
+            "166 444",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Oljepengebruk i statsbudsjettet og Norges Banks styringsrente",
+      "start": 30.43,
+      "sources": [
+        {
+          "name": "Regjeringen: Oppdaterte budsjettall for 2026",
+          "url": "https://www.regjeringen.no/no/aktuelt/oppdaterte-budsjettall-for-2026/id3194806/"
+        },
+        {
+          "name": "E24: Regjeringen vil bruke 608,4 milliarder oljekroner neste år",
+          "url": "https://e24.no/norsk-oekonomi/i/R5rrg2/regjeringen-vil-bruke-608-4-milliarder-oljekroner-neste-aar."
+        },
+        {
+          "name": "Norges Bank: Pressemelding 17. desember 2026",
+          "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/"
+        },
+        {
+          "name": "NRK: Norges Bank holder styringsrenta uendret",
+          "url": "https://www.nrk.no/nyheter/norges-bank-holder-styringsrenta-uendret-1.18097326"
+        },
+        {
+          "name": "X (@HeleneTveit1): Oljepengebruk i statsbudsjettet og Norges Banks styringsrente",
+          "url": "https://x.com/HeleneTveit1/status/2136900819718943196"
+        }
+      ]
+    },
+    {
+      "title": "Klimakronikk av Ole Henrik Ellestad i iNyheter",
+      "start": 76.92,
+      "sources": [
+        {
+          "name": "iNyheter: Ole Henrik Ellestad – Kloden blir grønnere, avlingene øker og færre dør – hvor er klimakrisen?",
+          "url": "https://inyheter.no/26/12/2026/kloden-blir-gronnere-avlingene-oker-og-faerre-dor-hvor-er-klimakrisen/"
+        },
+        {
+          "name": "X (@JanHerdal): Klimakronikk av Ole Henrik Ellestad i iNyheter",
+          "url": "https://x.com/JanHerdal/status/2137449698369613883"
+        }
+      ]
+    },
+    {
+      "title": "USA angriper militære mål i Havana; eksilcubanere feirer i Miami",
+      "start": 139.87,
+      "sources": [
+        {
+          "name": "AP via ABC News: Trump – USA angrep Cubas drone- og missilprogram",
+          "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
+        },
+        {
+          "name": "AP via PBS: Feiring i Little Havana i Miami",
+          "url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba"
+        },
+        {
+          "name": "Reuters: US strikes Cuba – what we know so far",
+          "url": "https://www.reuters.com/world/americas/us-strikes-cuba-what-we-know-so-far-2026-12-28/"
+        },
+        {
+          "name": "X (@Breaking911): USA angriper militære mål i Havana; eksilcubanere feirer i Miami",
+          "url": "https://x.com/Breaking911/status/2137536829284896991"
+        }
+      ]
+    },
+    {
+      "title": "Bakgrunn: det anspente forholdet mellom Cuba og USA",
+      "start": 222.05,
+      "sources": [
+        {
+          "name": "Wikipedia: Sinking of tugboat 13 de Marzo",
+          "url": "https://en.wikipedia.org/wiki/Sinking_of_tugboat_13_de_Marzo"
+        },
+        {
+          "name": "IACHR: Rapport om forliset av slepebåten «13 de Marzo»",
+          "url": "https://www.refworld.org/jurisprudence/caselaw/iachr/1996/17078"
+        },
+        {
+          "name": "AP via ABC News: Trump – USA angrep Cubas drone- og missilprogram",
+          "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
+        },
+        {
+          "name": "X (@japan_nobunaga): Bakgrunn: det anspente forholdet mellom Cuba og USA",
+          "url": "https://x.com/japan_nobunaga/status/2137551644254675140"
+        }
+      ]
+    },
+    {
+      "title": "Hormuzstredet: USA sier det har ødelagt en iransk sjødrone",
+      "start": 288.66,
+      "sources": [
+        {
+          "name": "Times of Israel: US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
+          "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-destroyed-iranian-sea-drone-suspected-of-trying-to-mine-hormuz/"
+        },
+        {
+          "name": "gCaptain: US destroys another Iranian mine-laying drone",
+          "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+        },
+        {
+          "name": "X (@BowesChay): Hormuzstredet: USA sier det har ødelagt en iransk sjødrone",
+          "url": "https://x.com/BowesChay/status/2137735353985532026"
+        }
+      ]
+    },
+    {
+      "title": "George Clooney talte om flyktninger på Vatikanets julekonsert",
+      "start": 326.73,
+      "sources": [
+        {
+          "name": "Vatican Report: George Clooney på Vatikanets julekonsert",
+          "url": "https://www.vaticanreport.com/flash/d2743841-9c22-4b57-9466-26a699758dfd?lang=en"
+        },
+        {
+          "name": "X (@SimoPillon): George Clooney talte om flyktninger på Vatikanets julekonsert",
+          "url": "https://x.com/SimoPillon/status/2137445459576693067"
+        }
+      ]
+    },
+    {
+      "title": "WHO: Røyk fra matlaging tar livet av millioner av mennesker",
+      "start": 368.04,
+      "sources": [
+        {
+          "name": "WHO: Household air pollution",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health"
+        },
+        {
+          "name": "X (@BjornLomborg): WHO: Røyk fra matlaging tar livet av millioner av mennesker",
+          "url": "https://x.com/BjornLomborg/status/2137521321831489703"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind og Anthropic innfører sperrer mot å knekke kryptering",
+      "start": 401.4,
+      "sources": [
+        {
+          "name": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "dlgt.io: Does Claude refuse number theory?",
+          "url": "https://dlgt.io/blog/does-claude-refuse-number-theory"
+        },
+        {
+          "name": "Anish Prashun: Anthropic cryptanalysis usage policy",
+          "url": "https://www.anishprashun.me/blog/anthropic-cryptanalysis-usage-policy-cyber-safeguards"
+        },
+        {
+          "name": "Science: Cryptographers sound alarm on AI firms' limits",
+          "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models"
+        },
+        {
+          "name": "X (@superalesha): Google DeepMind og Anthropic innfører sperrer mot å knekke kryptering",
+          "url": "https://x.com/superalesha/status/2137289366854848910"
+        }
+      ]
+    },
+    {
+      "title": "David Sacks om Anthropic; nye regler mot grusom oppførsel mot Claude",
+      "start": 466.75,
+      "sources": [
+        {
+          "name": "OfficeChai: David Sacks om Anthropic",
+          "url": "https://officechai.com/ai/anthropic-is-the-riskiest-ai-company-but-has-bought-washington-to-get-it-to-focus-on-open-models-former-ai-czar-david-sacks/"
+        },
+        {
+          "name": "The Verge: Anthropic's new usage policy on abuse of Claude",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude"
+        },
+        {
+          "name": "X (@spencerpratt): David Sacks om Anthropic; nye regler mot grusom oppførsel mot Claude",
+          "url": "https://x.com/spencerpratt/status/2137556833220894912"
+        },
+        {
+          "name": "X (@DavidSacks): David Sacks om Anthropic; nye regler mot grusom oppførsel mot Claude",
+          "url": "https://x.com/DavidSacks/status/2137275693809676505"
+        }
+      ]
+    },
+    {
+      "title": "Coefficient Giving ga tilskudd til organisasjoner knyttet til Patrisse Cullors",
+      "start": 531.89,
+      "sources": [
+        {
+          "name": "InfluenceWatch: Reform L.A. Jails",
+          "url": "https://www.influencewatch.org/non-profit/reform-l-a-jails/"
+        },
+        {
+          "name": "Washington Post: Los Angeles criminal justice reform money",
+          "url": "https://www.washingtonpost.com/opinions/2021/03/16/los-angeles-criminal-justice-reform-money/"
+        },
+        {
+          "name": "X (@kevinnbass): Coefficient Giving ga tilskudd til organisasjoner knyttet til Patrisse Cullors",
+          "url": "https://x.com/kevinnbass/status/2137348710774267918"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går: Mandag i juleferien, uten møte og uten besvarte skriftlige spørsmål",
+      "start": 593.06,
+      "sources": [
+        {
+          "name": "Stortinget: data.stortinget.no",
+          "url": "https://data.stortinget.no/"
+        }
+      ]
+    }
+  ]
+}
