@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-30",
+  "title": "Bekken – onsdag 30. desember 2026",
+  "description": "Kl. 06:00 var én svensk krone verdt 0,95 kroner, én amerikansk dollar kostet 10,00 kroner, og én bitcoin kostet 479 000 kroner. Oljefondet var verdt 22 464 milliarder kroner. I går, tirsdag, var den høyeste spotprisen i Norge 168,87 øre/kWh i Øst-Norge mellom kl. 12 og 13. Det ble brukt ca. 449 GWh strøm i Norge, og Norge eksporterte ikke strøm i går. Dessuten: Nye Veier nådde bare ett av fire hovedmål, demonstrasjoner i USA mot det amerikanske angrepet på Cuba og National Network on Cuba, cubanske militære droner og internasjonale reaksjoner på angrepet, Trumps uttalelse om Iran, tidligere rådgivere for Kongressens ledere som jobber med Anthropic, David Baker og mulige problemer i flere publikasjoner, NIH om mulig forskningsfusk og stengingen av Harvard Dataverse, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 424.512,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Kurser og Oljefondet kl. 06:00",
+      "start": 4.72,
+      "sources": [
+        {
+          "name": "Yahoo Finance (SEKNOK / USDNOK kl. 06:00)",
+          "url": "https://finance.yahoo.com/quote/USDNOK=X/"
+        },
+        {
+          "name": "CoinGecko (BTC/NOK)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin/nok"
+        },
+        {
+          "name": "Norges Bank Investment Management (Oljefondet live-teller)",
+          "url": "https://www.nbim.no/no/"
+        }
+      ]
+    },
+    {
+      "title": "Gårsdagens høyeste strømpris og forbruk/eksport fra vannmagasiner (tirsdag 29. desember)",
+      "start": 22.26,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-29_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-29_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-29_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-29_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-29_NO5.json"
+        },
+        {
+          "name": "Nord Pool Data Portal (produksjon)",
+          "url": "https://data.nordpoolgroup.com/"
+        },
+        {
+          "name": "Statnett driftsdata (forbruk og netto utveksling)",
+          "url": "https://driftsdata.statnett.no/"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 29. desember 2026 (MWh)",
+        "source": "Nord Pool Data Portal (produksjon og produksjon fra magasin) og Statnett driftsdata (forbruk og netto utveksling), brukt fordi Energy-Charts ikke svarte. Validering bestått: 24 hele timer, total produksjon 323 283 MWh (Nord Pool) mot 330 147 MWh (Statnett), avvik −2,1 %. Eksport er netto eksport per time; alle 24 timer hadde netto import (mellom −4 075 og −5 782 MWh i timen), så eksporten er 0. Brutto eksport på utenlandsforbindelsene var ca. 6 011 MWh (Statnett), men det er ikke målet Bekken bruker. Forbruk 449 187 MWh (Statnett).",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "11 843",
+            "6 838",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "11 383",
+            "6 677",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "11 289",
+            "6 619",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "11 145",
+            "6 474",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "11 072",
+            "6 478",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "11 247",
+            "6 543",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "11 482",
+            "6 623",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "12 569",
+            "7 666",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "13 782",
+            "8 798",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "14 339",
+            "9 237",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "14 353",
+            "9 431",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "14 430",
+            "9 811",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "14 381",
+            "9 632",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "14 364",
+            "9 560",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "14 634",
+            "9 779",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "14 721",
+            "9 826",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "15 333",
+            "10 432",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "15 268",
+            "10 552",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "15 527",
+            "10 917",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "15 243",
+            "10 832",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "14 826",
+            "10 512",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "13 587",
+            "9 513",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "13 402",
+            "9 409",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "13 063",
+            "9 215",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "323 283",
+            "211 374",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Nye Veier nådde i fjor bare ett av fire hovedmål",
+      "start": 47.93,
+      "sources": [
+        {
+          "name": "X (@JanHerdal): Nye Veier nådde ett av fire hovedmål (DN)",
+          "url": "https://x.com/JanHerdal/status/2137451556887003277"
+        },
+        {
+          "name": "Nye Veier: Årsrapport 2025",
+          "url": "https://www.nyeveier.no/media/pz3nmjkk/a-rsrapport-2025_komprimert.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Demonstrasjoner i USA mot angrepet på Cuba og National Network on Cuba",
+      "start": 81.67,
+      "sources": [
+        {
+          "name": "Just the News: DSA-linked network launches US protests after Havana strikes",
+          "url": "https://justthenews.com/government/security/dsa-linked-network-launches-us-protests-after-havana-strikes-testing-democrats"
+        },
+        {
+          "name": "National Network on Cuba: Portland 2026",
+          "url": "https://nnoc.org/portland2026/"
+        },
+        {
+          "name": "International Action Center: National Network on Cuba organizes to defend Cuba's sovereignty",
+          "url": "https://iacenter.org/2026/11/28/national-network-on-cuba-organizes-to-defend-cubas-sovereignty/"
+        },
+        {
+          "name": "Resumen: The National Network on Cuba annual meeting in the US",
+          "url": "https://resumen-english.org/2026/11/the-national-network-on-cuba-annual-meeting-in-the-us-celebrating-35-years-of-solidarity-with-cuba/"
+        },
+        {
+          "name": "X (@lamps_apple): Demonstrasjoner mot angrepet på Cuba og National Network on Cuba",
+          "url": "https://x.com/lamps_apple/status/2137731918753882274"
+        }
+      ]
+    },
+    {
+      "title": "Cubanske militære droner og internasjonale reaksjoner på angrepet",
+      "start": 143.93,
+      "sources": [
+        {
+          "name": "Axios: Cuba acquired more than 300 military drones, US intelligence finds",
+          "url": "https://www.axios.com/2026/05/17/us-military-drones-cuba"
+        },
+        {
+          "name": "Mediaite: MS NOW reported back in May that Cuba could be preparing to use drones against US",
+          "url": "https://www.mediaite.com/media/tv/ms-now-reported-back-in-may-that-cuba-could-be-preparing-to-use-drones-against-us/"
+        },
+        {
+          "name": "BBC: US strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"
+        },
+        {
+          "name": "X (@mazemoore): Axios og MS NOW om cubanske droner",
+          "url": "https://x.com/mazemoore/status/2137661749272695178"
+        },
+        {
+          "name": "X (@FloppingAces): Macrons reaksjon på angrepet",
+          "url": "https://x.com/FloppingAces/status/2138083677334818897"
+        }
+      ]
+    },
+    {
+      "title": "Trump: USA er én yard fra mål med Iran",
+      "start": 190.51,
+      "sources": [
+        {
+          "name": "Business Today: Iran is desperate to make a deal, Trump blames Democrats for delay in ending war",
+          "url": "https://www.businesstoday.in/world/story/iran-is-desperate-to-make-a-deal-trump-blames-democrats-for-delay-in-ending-war-576280-2026-12-29"
+        },
+        {
+          "name": "X (@iranidaturan): Trump om Iran",
+          "url": "https://x.com/iranidaturan/status/2138097128601739332"
+        }
+      ]
+    },
+    {
+      "title": "Tidligere rådgivere for Kongressens ledere jobber med Anthropic",
+      "start": 213.17,
+      "sources": [
+        {
+          "name": "Anthropic: Introducing the Anthropic National Security and Public Sector Advisory Council",
+          "url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council"
+        },
+        {
+          "name": "X (@kevinnbass): Tidligere rådgivere for Kongressens ledere hos Anthropic",
+          "url": "https://x.com/kevinnbass/status/2137729845488480734"
+        },
+        {
+          "name": "X (@kevinnbass): Anthropics lobbyister",
+          "url": "https://x.com/kevinnbass/status/2138087454754386122"
+        }
+      ]
+    },
+    {
+      "title": "David Baker: mulige problemer i flere publikasjoner",
+      "start": 291.47,
+      "sources": [
+        {
+          "name": "GeekWire: UW Nobel laureate David Baker identifies 3 additional papers with potentially concerning data",
+          "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/"
+        },
+        {
+          "name": "Nacionale: Will David Baker Nature paper be retracted?",
+          "url": "https://www.nacionale.com/en/articles/will-david-baker-nature-paper-be-retracted-what-happens-next-blacklight-random-numbers"
+        },
+        {
+          "name": "X (@JanHerdal): David Baker og Nature-artikkelen",
+          "url": "https://x.com/JanHerdal/status/2137818877966917650"
+        }
+      ]
+    },
+    {
+      "title": "NIH om mulig forskningsfusk, og Harvard Dataverse stengt",
+      "start": 330.53,
+      "sources": [
+        {
+          "name": "The Harvard Crimson: Harvard research shutdown over cybersecurity",
+          "url": "https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/"
+        },
+        {
+          "name": "X (@calleymeans): Harvard Dataverse stengt",
+          "url": "https://x.com/calleymeans/status/2137668840062406916"
+        },
+        {
+          "name": "X (@NIHDirector_Jay): NIH om mulig forskningsfusk",
+          "url": "https://x.com/NIHDirector_Jay/status/2137653554777096649"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går: Tirsdag i juleferien, sju skriftlige svar fra justisministeren",
+      "start": 384.41,
+      "sources": [
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=131745 (R, Stenvaag til Aas-Hansen – eiendom nær infrastruktur i Troms)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131745"
+        },
+        {
+          "name": "Stortinget: Skriftlig spørsmål qnid=132793 (Sp, Bentzen til Aas-Hansen – politihus og Samvirkesenter Nord i Bodø)",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=132793"
+        },
+        {
+          "name": "Stortinget: data.stortinget.no",
+          "url": "https://data.stortinget.no/"
+        }
+      ]
+    }
+  ]
+}
