@@ -1,0 +1,526 @@
+{
+  "date": "2027-01-01",
+  "title": "Bekken – fredag 1. januar 2027",
+  "description": "I går, torsdag, var den høyeste spotprisen i Norge 178,43 øre/kWh i Øst-Norge mellom kl. 18 og 19. Det ble brukt ca. 463 GWh strøm i Norge, og Norge eksporterte ikke strøm i går. Dessuten: norsk bistand til kontorer for oljedepartementet i Sør-Sudan, fem menn dømt for voldtekt av en 14-åring i Sverige, det ukrainske angrepet på Lgov i Russland og nyttårsvåpenhvilen, ukrainske soldater som kjempet med RSF i Sudan, USAs forbud mot pengeoverføringer til Somalia, innsynsloven i Massachusetts, EU-tilskudd til Cuba, gamle klipp av Obama og Schumer om Cuba, New Mexicos rapport om Epstein og Zorro Ranch, Moskovitz og Tunas bidrag til demokratene, Claude-appen som sendte samtaletitler til Sift, lovforslaget mot konverteringsterapi i Storbritannia, angrep på kristne landsbyer i Nigeria, WMO om 2026 og dødsfall av varme og kulde i Japan, påstander om feil i forskningsdata, Oncotarget-gjennomgangen om kreft etter koronavaksine eller koronasmitte, og Stortinget i går.",
+  "audio": "podcast.mp3",
+  "duration_seconds": 838.368,
+  "language": "nb",
+  "topics": [
+    {
+      "title": "Gårsdagens høyeste strømpris og forbruk/eksport fra vannmagasiner (torsdag 31. desember)",
+      "start": 3.78,
+      "sources": [
+        {
+          "name": "Hva koster strømmen (NO1)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-31_NO1.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO2)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-31_NO2.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO3)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-31_NO3.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO4)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-31_NO4.json"
+        },
+        {
+          "name": "Hva koster strømmen (NO5)",
+          "url": "https://www.hvakosterstrommen.no/api/v1/prices/2026/12-31_NO5.json"
+        },
+        {
+          "name": "Nord Pool Data Portal (produksjon)",
+          "url": "https://data.nordpoolgroup.com/"
+        },
+        {
+          "name": "Statnett driftsdata (forbruk og netto utveksling)",
+          "url": "https://driftsdata.statnett.no/"
+        }
+      ],
+      "table": {
+        "caption": "Strøm og eksport 31. desember 2026 (MWh)",
+        "source": "Nord Pool Data Portal (produksjon og produksjon fra magasin) og Statnett driftsdata (forbruk og netto utveksling), brukt fordi Energy-Charts ikke svarte. Validering bestått: 24 hele timer, total produksjon 330 508 MWh (Nord Pool) mot 335 891 MWh (Statnett), avvik −1,6 %. Eksport er netto eksport per time; alle 24 timer hadde netto import (netto import 127 101 MWh), så eksporten er 0. Forbruk 462 842 MWh (Statnett). Sumraden er døgnsummen; summen av de avrundede timetallene er 330 509 / 235 561 (avrunding på 1 MWh).",
+        "columns": [
+          "time",
+          "total produksjon (MWh)",
+          "produksjon fra magasin (MWh)",
+          "eksport (MWh)",
+          "eksport fra magasin (MWh)"
+        ],
+        "rows": [
+          [
+            "00",
+            "12 230",
+            "7 960",
+            "0",
+            "0"
+          ],
+          [
+            "01",
+            "12 545",
+            "8 347",
+            "0",
+            "0"
+          ],
+          [
+            "02",
+            "12 253",
+            "8 175",
+            "0",
+            "0"
+          ],
+          [
+            "03",
+            "11 882",
+            "7 873",
+            "0",
+            "0"
+          ],
+          [
+            "04",
+            "11 722",
+            "7 914",
+            "0",
+            "0"
+          ],
+          [
+            "05",
+            "11 852",
+            "8 220",
+            "0",
+            "0"
+          ],
+          [
+            "06",
+            "12 036",
+            "8 423",
+            "0",
+            "0"
+          ],
+          [
+            "07",
+            "12 300",
+            "8 768",
+            "0",
+            "0"
+          ],
+          [
+            "08",
+            "12 900",
+            "9 274",
+            "0",
+            "0"
+          ],
+          [
+            "09",
+            "13 792",
+            "9 954",
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "14 563",
+            "10 638",
+            "0",
+            "0"
+          ],
+          [
+            "11",
+            "15 014",
+            "11 031",
+            "0",
+            "0"
+          ],
+          [
+            "12",
+            "14 854",
+            "10 899",
+            "0",
+            "0"
+          ],
+          [
+            "13",
+            "14 783",
+            "10 795",
+            "0",
+            "0"
+          ],
+          [
+            "14",
+            "15 235",
+            "11 119",
+            "0",
+            "0"
+          ],
+          [
+            "15",
+            "15 792",
+            "11 616",
+            "0",
+            "0"
+          ],
+          [
+            "16",
+            "16 266",
+            "12 018",
+            "0",
+            "0"
+          ],
+          [
+            "17",
+            "16 204",
+            "12 081",
+            "0",
+            "0"
+          ],
+          [
+            "18",
+            "15 958",
+            "11 913",
+            "0",
+            "0"
+          ],
+          [
+            "19",
+            "15 208",
+            "11 141",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "14 279",
+            "10 304",
+            "0",
+            "0"
+          ],
+          [
+            "21",
+            "13 708",
+            "9 862",
+            "0",
+            "0"
+          ],
+          [
+            "22",
+            "12 821",
+            "8 942",
+            "0",
+            "0"
+          ],
+          [
+            "23",
+            "12 312",
+            "8 294",
+            "0",
+            "0"
+          ],
+          [
+            "sum",
+            "330 508",
+            "235 562",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Norge brukte over 18 millioner bistandskroner på kontorer til oljedepartementet i Sør-Sudan",
+      "start": 29.81,
+      "sources": [
+        {
+          "name": "X (@benjabrin): Bistand til Sør-Sudans oljedepartement",
+          "url": "https://x.com/benjabrin/status/2138657147835597134"
+        },
+        {
+          "name": "iNyheter: Norge brukte 18 bistandsmillioner på 55 kontorplasser i Sør-Sudans oljedepartement",
+          "url": "https://inyheter.no/31/12/2026/norge-brukte-18-bistandsmillioner-pa-55-kontorplasser-i-sor-sudans-oljedepartement/"
+        }
+      ]
+    },
+    {
+      "title": "Sverige: fem menn dømt for voldtekt av en 14 år gammel jente",
+      "start": 100.72,
+      "sources": [
+        {
+          "name": "X (@visegrad24): Voldtektsdom i Sverige",
+          "url": "https://x.com/visegrad24/status/2138338726820389120"
+        },
+        {
+          "name": "Expressen: Fem män våldtog 14-årig flicka – döms till fängelse",
+          "url": "https://www.expressen.se/nyheter/sverige/fem-man-valdtog-14-arig-flicka-doms-till-fangelse/"
+        },
+        {
+          "name": "Sveriges Radio: Våldtog 14-åring – fem män döms till fleråriga fängelsestraff",
+          "url": "https://www.sverigesradio.se/artikel/valdtog-14-aring-fem-man-doms-till-flerariga-fangelsestraff"
+        }
+      ]
+    },
+    {
+      "title": "Russland: ukrainsk angrep på Lgov i Kursk-regionen, og nyttårsvåpenhvilen",
+      "start": 153.3,
+      "sources": [
+        {
+          "name": "X (@BowesChay): Angrepet på Lgov",
+          "url": "https://x.com/BowesChay/status/2138588475377004715"
+        },
+        {
+          "name": "Meduza: Ukrainian strike on Russia's Kursk region kills at least 10 people",
+          "url": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
+        },
+        {
+          "name": "Meduza: Moscow and Kyiv begin New Year's truce a day after Ukrainian strike kills 23 in Russian city",
+          "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+        },
+        {
+          "name": "Kommersant (sørgedag 2. januar)",
+          "url": "https://www.kommersant.ru/doc/9227588"
+        }
+      ]
+    },
+    {
+      "title": "Wall Street Journal: ukrainske soldater kjempet sammen med RSF i Sudan",
+      "start": 194.02,
+      "sources": [
+        {
+          "name": "X (@anatoliisharii): Ukrainske soldater i Sudan",
+          "url": "https://x.com/anatoliisharii/status/2138570645600383343"
+        },
+        {
+          "name": "Wall Street Journal: How Ukrainian special forces ended up aiding Sudanese rebels accused of massacre",
+          "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+        },
+        {
+          "name": "Meduza: Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+          "url": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports"
+        }
+      ]
+    },
+    {
+      "title": "USA forbyr pengeoverføringer til Somalia",
+      "start": 249.0,
+      "sources": [
+        {
+          "name": "X (@SecScottBessent): Forbud mot pengeoverføringer til Somalia",
+          "url": "https://x.com/SecScottBessent/status/2138463680110985624"
+        },
+        {
+          "name": "X (@lamps_apple): Ayanna Pressley om forbudet",
+          "url": "https://x.com/lamps_apple/status/2138710662012453269"
+        },
+        {
+          "name": "Al Jazeera: Trump signs order banning money transfers to Somalia from or through US",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
+        }
+      ]
+    },
+    {
+      "title": "Massachusetts: revisor DiZoglio ber guvernør Healey legge ned veto mot innsynsloven",
+      "start": 316.56,
+      "sources": [
+        {
+          "name": "X (@lamps_apple): Massachusetts og innsynsloven",
+          "url": "https://x.com/lamps_apple/status/2138411278733639718"
+        },
+        {
+          "name": "X (@lamps_apple): Massachusetts og innsynsloven",
+          "url": "https://x.com/lamps_apple/status/2138710662012453269"
+        },
+        {
+          "name": "NBC Boston: Auditor protests lawmakers' effort to curtail voter-backed records law",
+          "url": "https://www.nbcboston.com/news/local/auditor-protests-lawmakers-effort-to-curtail-voter-backed-records-law/4070037/"
+        }
+      ]
+    },
+    {
+      "title": "The Telegraph: EU har gitt Cuba rundt 200 millioner euro i tilskudd",
+      "start": 360.31,
+      "sources": [
+        {
+          "name": "X (@ginamilan_): EU-tilskudd til Cuba",
+          "url": "https://x.com/ginamilan_/status/2138396418389762379"
+        },
+        {
+          "name": "The Telegraph (via Yahoo): EU props up Cuban regime with 200m",
+          "url": "https://uk.news.yahoo.com/eu-props-cuban-regime-200m-210000206.html"
+        }
+      ]
+    },
+    {
+      "title": "Gamle klipp av Obama og Schumer om frihet på Cuba deles på nytt",
+      "start": 393.67,
+      "sources": [
+        {
+          "name": "X (@GuntherEagleman): Obama og Schumer om Cuba",
+          "url": "https://x.com/GuntherEagleman/status/2138416422548045931"
+        },
+        {
+          "name": "X (@Forbes): Schumer om protestene på Cuba, 2021",
+          "url": "https://x.com/Forbes/status/1415140241380286466"
+        }
+      ]
+    },
+    {
+      "title": "New Mexico: sluttrapporten om Jeffrey Epstein og Zorro Ranch",
+      "start": 422.85,
+      "sources": [
+        {
+          "name": "X (@ginamilan_): New Mexico-rapporten om Epstein",
+          "url": "https://x.com/ginamilan_/status/2138417288520819043"
+        },
+        {
+          "name": "Source NM: New Mexico Epstein commission publishes final report after nearly yearlong Zorro Ranch investigation",
+          "url": "https://sourcenm.com/2026/12/30/new-mexico-epstein-commission-publishes-final-report-after-nearly-yearlong-zorro-ranch-investigation/"
+        },
+        {
+          "name": "IBTimes UK: Maurene Comey og New Mexicos vitneavhør",
+          "url": "https://www.ibtimes.co.uk/maurene-comey-epstein-new-mexico-witness-interviews-report-1842114"
+        }
+      ]
+    },
+    {
+      "title": "Hakeem Jeffries om milliardærgivere, og Moskovitz og Tunas bidrag til demokratene",
+      "start": 472.89,
+      "sources": [
+        {
+          "name": "X (@kevinnbass): Moskovitz og Tunas valgkampbidrag",
+          "url": "https://x.com/kevinnbass/status/2138425746083262958"
+        },
+        {
+          "name": "X (@RepJeffries): Om milliardærgivere",
+          "url": "https://x.com/RepJeffries/status/2138290721161613312"
+        },
+        {
+          "name": "Follow the Weights: Moskovitz og Tuna",
+          "url": "https://followtheweights.org/investigation/moskovitz-tuna/"
+        }
+      ]
+    },
+    {
+      "title": "Claude-appen for Mac sendte samtaletitler til svindelfirmaet Sift",
+      "start": 528.82,
+      "sources": [
+        {
+          "name": "X (@HealthRanger): Claude-appen og Sift",
+          "url": "https://x.com/HealthRanger/status/2138695286356947413"
+        },
+        {
+          "name": "The Outpost: Claude's Mac app sent users' private chat titles to fraud firm Sift",
+          "url": "https://theoutpost.ai/news-story/claude-s-mac-app-sent-users-private-chat-titles-to-fraud-firm-sift-39010/"
+        }
+      ]
+    },
+    {
+      "title": "Storbritannia: to Labour-grupper advarer mot lovforslaget mot konverteringsterapi",
+      "start": 559.76,
+      "sources": [
+        {
+          "name": "X (@thetimes): Lovforslaget mot konverteringsterapi",
+          "url": "https://x.com/thetimes/status/2138356081906565138"
+        },
+        {
+          "name": "The Times: Conversion practices bill and lesbians",
+          "url": "https://www.thetimes.com/uk/politics/article/conversion-practices-bill-lesbians-wj58lnttn"
+        },
+        {
+          "name": "GB News: Labour groups say conversion therapy ban could criminalise lesbians",
+          "url": "https://www.gbnews.com/news/labour-groups-conversion-therapy-ban-criminalise-lesbians-trans-women"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria: angrep på kristne landsbyer i delstaten Plateau",
+      "start": 602.98,
+      "sources": [
+        {
+          "name": "X (@FaraiMazhindu): Angrep i Plateau, Nigeria",
+          "url": "https://x.com/FaraiMazhindu/status/2135275817693331559"
+        },
+        {
+          "name": "Evangelical Focus: Over 130 killed in attacks on Christian communities in Nigeria",
+          "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive"
+        }
+      ]
+    },
+    {
+      "title": "Klima: WMO om 2026, og dødsfall av varme og kulde i Japan",
+      "start": 645.85,
+      "sources": [
+        {
+          "name": "X (@JunkScience): WMO om 2026",
+          "url": "https://x.com/JunkScience/status/2138292952078463438"
+        },
+        {
+          "name": "X (@BjornLomborg): Varme- og kuldedødsfall i Japan",
+          "url": "https://x.com/BjornLomborg/status/2138245578408546557"
+        },
+        {
+          "name": "WMO State of the Climate Update (referat)",
+          "url": "https://icwwm.com/wmo-2026-one-of-four-warmest-years-on-record/"
+        },
+        {
+          "name": "X (@WMO): State of the Climate Update",
+          "url": "https://x.com/WMO/status/2138282237195886648"
+        },
+        {
+          "name": "CIGS Working Paper 26-041J (Sugiyama)",
+          "url": "https://cigs.canon/article/20261216_10803.html"
+        }
+      ]
+    },
+    {
+      "title": "Forskning: påstander om mulige feil i studier om korona, Moderna-vaksinen og hjerteinfarkt",
+      "start": 696.11,
+      "sources": [
+        {
+          "name": "X (@QuentinCody): eLife-studien",
+          "url": "https://x.com/QuentinCody/status/2137959694182363220"
+        },
+        {
+          "name": "X (@AmericanDebunk): NEJM-studien om Modernas vaksine",
+          "url": "https://x.com/AmericanDebunk/status/2138360549029114140"
+        },
+        {
+          "name": "X (@LiveAncestral): Hjerteinfarktstudien",
+          "url": "https://x.com/LiveAncestral/status/2137918677387251908"
+        },
+        {
+          "name": "eLife: studien fra 2021",
+          "url": "https://elifesciences.org/articles/68563"
+        }
+      ]
+    },
+    {
+      "title": "Oncotarget: gjennomgang av kreft rapportert etter koronavaksine eller koronasmitte",
+      "start": 776.52,
+      "sources": [
+        {
+          "name": "X (@P_McCulloughMD): Oncotarget-gjennomgangen",
+          "url": "https://x.com/P_McCulloughMD/status/2138678240763879919"
+        },
+        {
+          "name": "X (@VigilantFox): Oncotarget-gjennomgangen",
+          "url": "https://x.com/VigilantFox/status/2138631023692812337"
+        },
+        {
+          "name": "Oncotarget: gjennomgangen",
+          "url": "https://www.oncotarget.com/article/28824/"
+        }
+      ]
+    },
+    {
+      "title": "Stortinget i går: Nyttårsaften, intet møte",
+      "start": 821.66,
+      "sources": [
+        {
+          "name": "Stortinget: data.stortinget.no",
+          "url": "https://data.stortinget.no/"
+        }
+      ]
+    }
+  ]
+}
